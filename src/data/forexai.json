@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-01 14:42",
+ "izvozeno": "2026-12-01 17:45",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-01",
@@ -499,6 +499,62 @@
  },
  "straza": [
   {
+   "cas": "2026-12-01 17:10",
+   "besedilo": "JPY šibkejši od košarice (-3,1σ v 60 min) brez objave – možna nova zgodba, preveri novice"
+  },
+  {
+   "cas": "2026-12-01 16:40",
+   "besedilo": "USDCAD ↓ -0,11 % v 15 min (3,2× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 16:30",
+   "besedilo": "SOFR jun. 2027: 4,750 % (+3,0 bp danes, +4,0 bp v 60 min) – podatek 1. 12. 16:20, zamik 5,0 min"
+  },
+  {
+   "cas": "2026-12-01 16:19",
+   "besedilo": "DXY-filter: dosežen cilj (52-t vrh) 104,590"
+  },
+  {
+   "cas": "2026-12-01 16:19",
+   "besedilo": "EURUSD-K1: dosežen cilj 1 1,08670"
+  },
+  {
+   "cas": "2026-12-01 16:19",
+   "besedilo": "USD JOLTS Job Openings: 7,739 (pričak. 7,46, prej. 7,523, rev. 7,525)"
+  },
+  {
+   "cas": "2026-12-01 16:19",
+   "besedilo": "USD ISM Manufacturing Prices Paid: 70,2 (pričak. 71,0, prej. 75,2)"
+  },
+  {
+   "cas": "2026-12-01 16:19",
+   "besedilo": "USD ISM Manufacturing PMI: 55,4 (pričak. 55,0, prej. 55,5)"
+  },
+  {
+   "cas": "2026-12-01 16:19",
+   "besedilo": "USD ISM Manufacturing New Orders Index: 56,9 (pričak. ❓, prej. 55,5)"
+  },
+  {
+   "cas": "2026-12-01 16:19",
+   "besedilo": "USD ISM Manufacturing Employment Index: 54,2 (pričak. ❓, prej. 52,4)"
+  },
+  {
+   "cas": "2026-12-01 16:07",
+   "besedilo": "Vir twelvedata nedosegljiv: vir nedosegljiv"
+  },
+  {
+   "cas": "2026-12-01 16:07",
+   "besedilo": "Vir yahoo nedosegljiv: vir nedosegljiv"
+  },
+  {
+   "cas": "2026-12-01 16:07",
+   "besedilo": "Vir fxstreet nedosegljiv: vir nedosegljiv"
+  },
+  {
+   "cas": "2026-12-01 14:45",
+   "besedilo": "CAD močnejši od košarice (+2,7σ v 60 min) brez objave – možna nova zgodba, preveri novice"
+  },
+  {
    "cas": "2026-12-01 11:08",
    "besedilo": "EURUSD-K1: približevanje coni prodajna cona 1,09350–1,09900 (oddaljenost 0,00127, 0,22 ATR)"
   },
@@ -654,56 +710,6 @@
  },
  "koledar": [
   {
-   "title": "RBA Governor Bullock speech",
-   "country": "AUD",
-   "date": "2026-12-01",
-   "time": "09:20",
-   "impact": "High",
-   "estimate": null,
-   "previous": null,
-   "actual": null
-  },
-  {
-   "title": "Core Harmonized Index of Consumer Prices (MoM)",
-   "country": "EUR",
-   "date": "2026-12-01",
-   "time": "11:00",
-   "impact": "High",
-   "estimate": null,
-   "previous": "0.3%",
-   "actual": "-0.7%"
-  },
-  {
-   "title": "Core Harmonized Index of Consumer Prices (YoY)",
-   "country": "EUR",
-   "date": "2026-12-01",
-   "time": "11:00",
-   "impact": "High",
-   "estimate": "2.6%",
-   "previous": "2.6%",
-   "actual": "2.4%"
-  },
-  {
-   "title": "Harmonized Index of Consumer Prices (MoM)",
-   "country": "EUR",
-   "date": "2026-12-01",
-   "time": "11:00",
-   "impact": "High",
-   "estimate": "-0.4%",
-   "previous": "0.5%",
-   "actual": "-0.6%"
-  },
-  {
-   "title": "Harmonized Index of Consumer Prices (YoY)",
-   "country": "EUR",
-   "date": "2026-12-01",
-   "time": "11:00",
-   "impact": "High",
-   "estimate": "3.9%",
-   "previous": "4.0%",
-   "actual": "3.7%"
-  },
-  {
    "title": "ISM Manufacturing Employment Index",
    "country": "USD",
    "date": "2026-12-01",
@@ -711,7 +717,7 @@
    "impact": "Medium",
    "estimate": null,
    "previous": "52.4",
-   "actual": null
+   "actual": "54.2"
   },
   {
    "title": "ISM Manufacturing New Orders Index",
@@ -721,7 +727,7 @@
    "impact": "Medium",
    "estimate": null,
    "previous": "55.5",
-   "actual": null
+   "actual": "56.9"
   },
   {
    "title": "ISM Manufacturing PMI",
@@ -731,7 +737,7 @@
    "impact": "High",
    "estimate": "55.0",
    "previous": "55.5",
-   "actual": null
+   "actual": "55.4"
   },
   {
    "title": "ISM Manufacturing Prices Paid",
@@ -741,7 +747,7 @@
    "impact": "Medium",
    "estimate": "71.0",
    "previous": "75.2",
-   "actual": null
+   "actual": "70.2"
   },
   {
    "title": "JOLTS Job Openings",
@@ -751,7 +757,7 @@
    "impact": "Medium",
    "estimate": "7.46",
    "previous": "7.523",
-   "actual": null
+   "actual": "7.739"
   },
   {
    "title": "Gross Domestic Product (QoQ)",
@@ -772,6 +778,16 @@
    "estimate": null,
    "previous": "1.5%",
    "actual": null
+  },
+  {
+   "title": "ECB's President Lagarde speech",
+   "country": "EUR",
+   "date": "2026-12-02",
+   "time": "09:40",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
   }
  ],
  "porocila": [
@@ -785,6 +801,22 @@
     {
      "datoteka": "fx-analyses.html",
      "naslov": "FX Analyses – 1. 12. 2026 (jutro)"
+    },
+    {
+     "datoteka": "1702-flash-ism-jolts-posodobitev.html",
+     "naslov": "News Flash – ISM proizvodnja in JOLTS (POSODOBITEV T+60)"
+    },
+    {
+     "datoteka": "1700-flash-ism-jolts-posodobitev.html",
+     "naslov": "News Flash – ISM proizvodnja in JOLTS (POSODOBITEV T+60)"
+    },
+    {
+     "datoteka": "1628-flash-ism-jolts.html",
+     "naslov": "News Flash – ISM proizvodnja in JOLTS (ZAČETNO, paket stražarja)"
+    },
+    {
+     "datoteka": "1620-flash-ism-jolts.html",
+     "naslov": "News Flash – ISM proizvodnja in JOLTS, nov./okt. 2026"
     },
     {
      "datoteka": "1205-flash-hicp-posodobitev.html",

@@ -46,6 +46,25 @@ export default function AnalizePage({ searchParams }: { searchParams: { mapa?: s
               })}
             </div>
 
+            {mapa.porocila.some((p) => !VRSTE.some((v) => v.datoteka === p.datoteka)) && (
+              <div className="flex flex-wrap items-center gap-1.5 mb-3">
+                <span className="text-[9px] uppercase tracking-[0.14em] text-[#5C6470] mr-1">⚡ Flash ob objavah</span>
+                {mapa.porocila
+                  .filter((p) => !VRSTE.some((v) => v.datoteka === p.datoteka))
+                  .sort((x, y) => x.datoteka.localeCompare(y.datoteka))
+                  .map((p) => (
+                    <Link
+                      key={p.datoteka}
+                      href={`/forex/analize?mapa=${mapa.mapa}&p=${p.datoteka}`}
+                      title={p.naslov}
+                      className={`px-2.5 py-1 rounded border text-[10px] ${p.datoteka === izbrana.datoteka ? "border-[#E8B05C]/60 text-[#E8B05C]" : "border-white/[0.06] text-[#878E99] hover:text-white"}`}
+                    >
+                      {p.datoteka.replace(/\.html$/, "").replace(/^(\d{2})(\d{2})-/, "$1:$2 ").replace(/-/g, " ")}
+                    </Link>
+                  ))}
+              </div>
+            )}
+
             <div className="flex flex-wrap gap-1.5 mb-5">
               {mape.map((m, i) => (
                 <Link

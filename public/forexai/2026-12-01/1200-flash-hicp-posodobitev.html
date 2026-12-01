@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sl"><head><meta charset="utf-8"><title>News Flash – HICP flash EA nov. 2026 – POSODOBITEV</title>
+<style>
+body{background:#131722;color:#d1d4dc;font:15px/1.55 -apple-system,Segoe UI,sans-serif;max-width:980px;margin:24px auto;padding:0 18px}
+h1{font-size:21px;margin:0 0 4px}h2{font-size:16px;margin:22px 0 8px;color:#fff}
+.meta{color:#787b86;font-size:13px}.box{background:#1e222d;border-left:4px solid #5b8cff;padding:10px 14px;margin:14px 0;border-radius:4px}
+.warn{border-color:#ffb74d}.dn{color:#ef5350}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #2a2e39;padding:6px 8px;text-align:left;vertical-align:top}th{color:#9598a1}
+.tag{font-size:12px;padding:1px 6px;border-radius:3px;background:#2a2e39;color:#9598a1}
+</style></head><body>
+<h1>HICP flash: golobji podatek ostaja, reakcije po T+60 ne moremo izmeriti – bias EUR brez spremembe</h1>
+<div class="meta">News Flash · FX News &amp; Fundamentals · faza: <b>POSODOBITEV</b> · pripravljeno 1. 12. 2026 12:00 CET (ukaz <code>date</code>) · zadnji uporabljeni podatki: paketa stražarja 11:01 in 11:02 CET (Twelve Data 5M do 11:00 CET) · senčni način</div>
+
+<div class="box warn"><b>Bistvo:</b> vsi štirje HICP podatki so izšli pod pričakovanji ali pod prejšnjim; za ECB je to golobja novica. <b>Po 11:00 CET nimam nobene izmerjene cene, 2Y ali SOFR/OIS</b> (❓ PODATEK NI DOSTOPEN): <code>tools/cene.py</code> pada z <code>AttributeError: module 'datetime' has no attribute 'UTC'</code> (starejši Python v okolju; orodja nisem spreminjal), lupina za iskanje novejšega Pythona in TradingView MCP pa sta bila zavrnjena. Zato <b>dejanske reakcije v tej posodobitvi ne ocenjujem</b> in je ne izpeljujem iz starih kotacij. Bias Update ni potreben.</div>
+
+<h2>Objava (nespremenjeno od začetnega flasha)</h2>
+<table>
+<tr><th>Nov. 2026, flash, <i>preliminary</i></th><th>Dejansko</th><th>Pričakovano</th><th>Prejšnje</th></tr>
+<tr><td>HICP y/y</td><td class="dn"><b>3,7 %</b></td><td>3,9 %</td><td>4,0 %</td></tr>
+<tr><td>Jedrni HICP y/y</td><td class="dn"><b>2,4 %</b></td><td>2,6 %</td><td>2,6 %</td></tr>
+<tr><td>HICP m/m</td><td class="dn"><b>−0,6 %</b></td><td>−0,4 %</td><td>+0,5 %</td></tr>
+<tr><td>Jedrni HICP m/m</td><td class="dn"><b>−0,7 %</b></td><td>❓ konsenza ni</td><td>+0,3 %</td></tr>
+</table>
+<p class="meta">Vir: TradingView ekonomski koledar (Eurostat, 1. 12. 11:00 CET), paketa 20261201-1001/-1002. Razčlenitev (energija, storitve) in uradna objava Eurostat ❓ nista preverjeni. Odprto: prejšnje jedro y/y 2,5 % (pred-objavni zapis) proti 2,6 % (paket).</p>
+
+<h2>Pričakovana proti dejanski reakciji</h2>
+<table>
+<tr><th>Instrument</th><th>Pričakovano po zgodbi</th><th>Zadnja izmerjena vrednost</th><th>Stanje ob T+60</th></tr>
+<tr><td>EURUSD</td><td>pad (nižja pot ECB, ožja razlika 2Y)</td><td>5M zaprtje 10:55 CET 1,09177; sveča 11:00 CET 1,09196 (nezaključena, zamik 0 min, Twelve Data)</td><td>❓ ni podatka po 11:00; zadnja meritev kaže +2 pipa, brez padca</td></tr>
+<tr><td>DE 2Y</td><td>navzdol</td><td>3,112 % (TV 10:55); ≈3,104 % po objavi, nepreverjeno</td><td>❓ (≈ −1 bt, PRIBLIŽEK)</td></tr>
+<tr><td>DXY, US 2Y, AUDUSD, XAUUSD</td><td>brez neposrednega vpliva</td><td>DXY 104,185; US 2Y 4,770 % (10:55 CET)</td><td>❓</td></tr>
+</table>
+<p><span class="tag">MOJE MNENJE</span> Edino izmerjeno dejstvo je, da v prvih minutah EURUSD ni padel. Ali je to trajno ali se je kasneje obrnilo, ne vem. Razlage so hipoteze: (1) podatek je bil vračunan prek predhodnih nacionalnih objav; (2) EUR je rekordno kratek (COT 17. 11., <span class="tag">DEJSTVO</span>, star 2 tedna), zato golobja novica lahko sproži zapiranje kratkih, ne novih prodaj; (3) jedrni m/m −0,7 % je tako velik, da ga trg morda bere kot sezonski ali tehnični šum (glej flash 11:12).</p>
+
+<h2>Vrednotenje obrestnih mer (bp)</h2>
+<table>
+<tr><th>Mera</th><th>Pred</th><th>Po</th><th>Δ</th></tr>
+<tr><td>SOFR SR3 jun. 27</td><td>95,295 → 4,705 % (Yahoo 10:43 CET)</td><td>❓</td><td>❓</td></tr>
+<tr><td>SOFR SR3 dec. 26</td><td>95,705 → 4,295 % (Yahoo 10:43 CET)</td><td>❓</td><td>❓</td></tr>
+<tr><td>€STR/OIS (ECB 17. 12.)</td><td>❓ ni vira</td><td>❓</td><td>❓</td></tr>
+</table>
+<p class="meta">Sprememb pričakovanj v bp ne navajam, ker meritve po objavi ni. SOFR je ameriška mera in na evrski podatek ne bi smel bistveno reagirati; zajet je kot referenca za Fed 9. 12.</p>
+
+<h2>Vpliv na naše ideje in bias</h2>
+<table>
+<tr><td><b>EUR bias</b></td><td>BEARISH ostaja na vseh ravneh. Podatek ga podpira, a ga ne potrjuje cena, podatek je sumljivo velik in enkratni flash cikla ne obrne. <b>Brez Bias Updata</b> (BIAS.md, BIAS-LOG in bias-history nespremenjeni).</td></tr>
+<tr><td><b>K1 EURUSD ↓ (👀)</b></td><td>Cona 1,0935–1,0990, razveljavitev D1 &gt; 1,1010 velja. Zadnja znana cena (≈1,092) je pod cono; brez svežih podatkov potrditve ne ocenjujem. Ne ob podatku; do 9. 12. ena stava na Fed.</td></tr>
+<tr><td><b>K2 AUDUSD, K4 XAUUSD, STRAZA.json</b></td><td>Brez neposrednega vpliva; stanje po 11:00 CET ❓. Pragovi stražarja ostajajo.</td></tr>
+</table>
+
+<h2>Kaj se lahko iz tega naučimo – kako ocenimo reakcijo, ko cena molči</h2>
+<p>Ena 5M sveča na EURUSD ni dokaz o reakciji. Trg obrestnih mer reagira prvi in čistejše: 2Y donos in OIS pokažeta, ali so se pričakovanja ECB res premaknila; EURUSD pa je mešanica te razlike, dolarja in pozicij. Če se 2Y premakne, valuta pa ne, je to znak pozicijske izčrpanosti ali dvoma v podatek, ne napačnega biasa. Če ne izmerimo nobenega, je pošten odgovor »ne vem«, ne razlaga. Naslednji korak: ob 16:00 CET ISM/JOLTS lahko dolarski podatek preglasi evrski.</p>
+<p class="meta">To ni finančno svetovanje; vstopi, SL, TP in velikost so Dejanove odločitve. Pred naslednjim zagonom je treba popraviti <code>tools/cene.py</code> (<code>dt.UTC</code> → <code>dt.timezone.utc</code>) ali uporabiti Python ≥ 3.11 – to je Dejanova odločitev.</p>
+</body></html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sl"><head><meta charset="utf-8"><title>News Flash – ISM proizvodnja in JOLTS (POSODOBITEV T+60)</title>
+<style>
+body{background:#131722;color:#d1d4dc;font:15px/1.55 -apple-system,Segoe UI,sans-serif;max-width:980px;margin:24px auto;padding:0 18px}
+h1{font-size:21px;margin:0 0 4px}h2{font-size:16px;margin:22px 0 8px;color:#fff}
+.meta{color:#787b86;font-size:13px}.box{background:#1e222d;border-left:4px solid #26a69a;padding:10px 14px;margin:14px 0;border-radius:4px}
+.warn{border-color:#ffb74d}.dn{color:#ef5350}.up{color:#26a69a}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #2a2e39;padding:6px 8px;text-align:left;vertical-align:top}th{color:#9598a1}
+.tag{font-size:12px;padding:1px 6px;border-radius:3px;background:#2a2e39;color:#9598a1}
+</style></head><body>
+<h1>Obrestna pričakovanja so se obdržala, valute so del poteze vrnile</h1>
+<div class="meta">News Flash · FX News &amp; Fundamentals · faza: <b>POSODOBITEV (T+60)</b> · pripravljeno 1. 12. 2026 17:00 CET · zadnji uporabljeni podatki: paket stražarja 16:40 CET (FX/zlato do 16:35 CET, DXY/ZT/SR3 do 16:30 CET) · senčni način</div>
+
+<div class="box warn"><b>Zastareli podatki:</b> svežega zajema ni. <code>tools/cene.py</code> pade z napako (<code>datetime.UTC</code> v tej različici Pythona), zato od 16:40 CET naprej cen nimam ❓. Spodnje je stanje ~20 min pred pripravo. Po tem času ne sklepam.</div>
+
+<div class="box"><b>Bistvo:</b> po začetnem impulzu (T+0–15 min) sta se EURUSD in AUDUSD vrnila približno polovico poteze, DXY okoli 30 %, <b>zlato se ni vrnilo</b>. Obrestna pričakovanja (SOFR jun. 2027, 2Y futures) so ostala na novih ravneh. Zgodba USD BULLISH / EUR BEARISH ostaja, <b>Bias Update ni potreben</b>.</div>
+
+<h2>Objava (nespremenjeno od začetnega flasha)</h2>
+<table>
+<tr><th>Podatek</th><th>Dejansko</th><th>Pričakovano</th><th>Prejšnje</th></tr>
+<tr><td>ISM proizvodnja PMI (nov.)</td><td>55,4</td><td>55,0</td><td>55,5</td></tr>
+<tr><td>– zaposlovanje</td><td class="up">54,2</td><td>❓</td><td>52,4</td></tr>
+<tr><td>– cene (prices paid)</td><td class="dn">70,2</td><td>71,0</td><td>75,2</td></tr>
+<tr><td>JOLTS prosta delovna mesta (okt.)</td><td class="up">7,739 mio</td><td>7,46 mio</td><td>7,523 mio (rev. 7,525)</td></tr>
+</table>
+<p class="meta">Vir: TradingView ekonomski koledar prek paketa stražarja 20261201-1519-objava-USD. Uradnih sporočil ISM/BLS nisem odprl ❓. Konsenz zaposlovanja in novih naročil v paketu ni ❓.</p>
+
+<h2>Pričakovana proti dejanski reakciji (pred → T+5–15 → ~T+35–40 min)</h2>
+<table>
+<tr><th>Instrument</th><th>Pričakovano</th><th>Pred (pred 15:00 UTC)</th><th>Ekstrem po objavi</th><th>Zadnje (čas UTC)</th><th>Neto od objave</th></tr>
+<tr><td>EURUSD</td><td>dol</td><td>1,08855</td><td>dno 1,08527</td><td>1,08710 (15:35)</td><td class="dn">−14,5 pipa; vrnjeno ≈ 56 % padca</td></tr>
+<tr><td>AUDUSD</td><td>dol</td><td>≈ 0,6647</td><td>≈ 0,6627</td><td>0,66372 (15:35)</td><td class="dn">≈ −10 pipov; vrnjena približno polovica</td></tr>
+<tr><td>DXY</td><td>gor</td><td>104,439</td><td>vrh 104,699</td><td>104,621 (15:30)</td><td class="up">+0,18 (+0,17 %); vrnjenih ≈ 30 %</td></tr>
+<tr><td>XAUUSD</td><td>dol</td><td>3651,3</td><td>dno ≈ 3607,6</td><td>3611,7 (15:35)</td><td class="dn">−39,6 USD (−1,1 %); <b>brez vrnitve</b></td></tr>
+<tr><td>ZT (2Y futures)</td><td>dol (donos gor)</td><td>101,828</td><td>101,766</td><td>101,766 (15:30)</td><td class="dn">−0,0625 ≈ +3 bt donosa (PRIBLIŽEK); <b>obdržano</b></td></tr>
+</table>
+<p class="meta">Vir: paket stražarja 16:40 CET (Twelve Data za EURUSD/AUDUSD/XAUUSD, Yahoo za DXY in futures), 5M sveče. Zamik kotacij v paketu 0–5 min, nobena ni označena kot zastarela; zadnja točka je pa ≈ 25 min stara glede na to poročilo. 15:00 UTC = 16:00 CET.</p>
+
+<h2>Vrednotenje obrestnih mer</h2>
+<table>
+<tr><th>Mera</th><th>Pred</th><th>Zdaj</th><th>Δ</th><th>Vir / čas / status</th></tr>
+<tr><td>SOFR futures (SR3, jun. 2027), implicirana mera = 100 − cena</td><td>95,275 → 4,725 %</td><td>95,250 → 4,750 % (15:30 UTC)</td><td class="up">+2,5 bt od objave</td><td>Yahoo prek paketa, zamik 5 min, IZMERJENO. Stražar 16:30 CET navaja +3,0 bt »danes« in +4,0 bt v 60 min (drugačna izhodiščna ura; obdobje vključuje drift pred objavo).</td></tr>
+<tr><td>2Y (iz ZT)</td><td>101,828</td><td>101,766</td><td>≈ +3 bt</td><td>PRIBLIŽEK iz futures; neposrednega 2Y donosa ni ❓</td></tr>
+</table>
+<p><span class="tag">INTERPRETACIJA</span> Premik je zmeren (2,5–4 bt, odvisno od izhodišča), a <b>se ni vrnil</b>. Za verjetnost dviga 9. 12. podatka nimam ❓ (CME FedWatch ni v paketu).</p>
+
+<h2>Zakaj se je trg tako odzval</h2>
+<p><span class="tag">DEJSTVO</span> Obrestna pričakovanja so obstala, valute so se deloma vrnile, zlato je ostalo nizko. <span class="tag">INTERPRETACIJA</span> Pričakovanja o Fedu (SOFR, 2Y) odražajo <i>informacijo</i> iz podatka: trg dela ne slabi, torej Fed nima razloga za mehkejšo pot. Valuta ob takem podatku zajema še drugo: pozicioniranje in likvidnost. Če je bil EUR pred podatkom že močno kratek (COT 17. 11.: rekordno kratek, <span class="tag">DEJSTVO</span> po BIAS.md; novejšega COT ni ❓), del začetnega padca nekdo zapre z nakupom, ko cena doseže znano raven. <span class="tag">HIPOTEZA</span> Takšnega pokrivanja iz teh podatkov ne morem potrditi ❓. Zlato je izjema, ker na višje realne mere reagira neposredno in ni gneče na isti strani (tudi to ni izmerjeno ❓).</p>
+<p><span class="tag">DEJSTVO</span> Poleg tega USDCAD −0,11 % ob 16:40 CET (3,2× običajno, stražar) ne gre v smer USD moči. Vzroka nimam ❓; ne povezujem ga z objavo.</p>
+
+<h2>Vpliv na naše ideje in bias</h2>
+<table>
+<tr><td><b>Bias</b></td><td>USD BULLISH / EUR BEARISH <b>brez spremembe</b>. Nobeden od falsifikatorjev (DXY D1 pod 103,48, NFP &lt; 0, dot/MPT ravni) ni sprožen. Vrnitev EURUSD je tehnični/sentimentni odmik, ne zgodba. Bias Update ni potreben.</td></tr>
+<tr><td><b>K1 EURUSD ↓ (👀)</b></td><td>Cilj 1 (1,0867), ki ga je stražar označil kot dosežen, je cena zdaj spet nad njim (1,0871). Vstopa v prodajno cono 1,0935–1,0990 ni bilo, zato rezultata trada ni. Cona je 64 pipov (≈ 1,1 dnevnega ATR) nad ceno; razveljavitev nad 1,1010. Status 👀 ostaja. Ne lovimo.</td></tr>
+<tr><td><b>DXY-filter (💡)</b></td><td>Nad ciljem 104,59 (104,62). Cona pullbacka 103,48–103,85 je ≥ 77 točk (≈ 1,6 ATR) pod. <span class="tag">PREDLOG</span> Stražar naj cilj zapre in vpraša Dejana po novem ❓. STRAZA.json nisem spreminjal.</td></tr>
+<tr><td><b>Zlato (XAUUSD-AU ⏸️)</b></td><td>Poteza velja, plitva prodajna cona 3685–3701 je 73–89 USD nad ceno; ni vstopa, ostaja ⏸️.</td></tr>
+<tr><td><b>Ena stava</b></td><td>K-ideje ostajajo ena stava na Fed 9. 12. (ACTIVE.md). Naslednje: ADP in ISM storitve (sreda), NFP (petek), Fed 9. 12.</td></tr>
+</table>
+
+<h2>Kaj se lahko iz tega naučimo – kaj od poteze ostane</h2>
+<p>Po podatku poglej drugič, približno uro pozneje. Vprašaj: <b>kateri del poteze se je obdržal?</b></p>
+<ul>
+<li><b>Ostane v obrestih (SOFR, 2Y)</b> = trg je spremenil mnenje o Fedu. To je informacija.</li>
+<li><b>Izgine v valuti</b> = verjetno pozicioniranje, pokrivanje ali likvidnost; zgodba za to ni potrebna.</li>
+<li>Danes: obresti +2,5–4 bt obdržane, EURUSD ≈ 56 % vrnjen, zlato 0 %. Tri sredstva, tri različne dolžine odziva; zato eno 5M sveče ne pomeni reakcije.</li>
+<li><b>Meja znanja:</b> razlage o pokrivanju ne znam preveriti (COT je tedenski, zadnji je z zamikom). To je pošteno »ne vem«.</li>
+</ul>
+<p class="meta">To ni finančno svetovanje; vstop, SL, TP in velikost so Dejanove odločitve.</p>
+</body></html>
