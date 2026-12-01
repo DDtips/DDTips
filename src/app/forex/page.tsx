@@ -19,6 +19,8 @@ import RealRatesCard from "./components/RealRatesCard";
 import BondSpreadCard from "./components/BondSpreadCard";
 import ForexAiCard from "./components/ForexAiCard";
 import TradeIdejeCard from "./components/TradeIdejeCard";
+import DnevniKoledarCard from "./components/DnevniKoledarCard";
+import { RezultatiCard, StrazaCard } from "./components/RezultatiStrazaCard";
 import { FOREXAI } from "@/lib/forex/forexai";
 
 import { fetchRates, fetchIndicators, fetchRisk, fetchYields, fetchMacroQuotes } from "@/lib/forex/data-fetchers";
@@ -31,6 +33,17 @@ async function getCalendarEvents(): Promise<EconomicEvent[]> {
     title: e.title, country: e.country, date: e.date, time: e.time, impact: e.impact,
     estimate: e.actual ? `${e.actual} (dej.)` : e.estimate, previous: e.previous,
   }));
+}
+
+// valute aktivnih idej (brez ⏸️) – koledar označi objave, ki nanje vplivajo
+function valuteAktivnihIdej(): string[] {
+  const out = new Set<string>();
+  for (const i of FOREXAI.priloznosti?.ideje ?? []) {
+    if ((i.Status ?? "").includes("⏸")) continue;
+    const par = (i.Par ?? "").replace(/[^A-Z]/g, "");
+    [par.slice(0, 3), par.slice(3, 6)].forEach((v) => v && v !== "XAU" && out.add(v));
+  }
+  return Array.from(out);
 }
 
 // ── Async section wrappers ─────────────────────────────────────────────────
@@ -115,10 +128,28 @@ export default async function ForexPage() {
           <section id="ideje">
             <SectionHeading
               n="★"
-              title="Trade ideje"
-              sub="Kaj iskati na grafu · cona, cilji, kdaj ideja pade · iz zadnje analize ekipe ForexAI"
+              title="Danes: trade ideje in koledar"
+              sub="Kaj iskati na grafu · cona, cilji, kdaj ideja pade · objave dneva, ki lahko premaknejo trg"
             />
-            <TradeIdejeCard />
+            <div className="grid grid-cols-1 xl:grid-cols-3 gap-5 items-start">
+              <div className="xl:col-span-2">
+                <TradeIdejeCard />
+              </div>
+              <DnevniKoledarCard dogodki={FOREXAI.koledar} valuteIdej={valuteAktivnihIdej()} izvozeno={FOREXAI.izvozeno} />
+            </div>
+          </section>
+
+          {/* STRAŽAR IN REZULTATI */}
+          <section id="rezultati">
+            <SectionHeading
+              n="✓"
+              title="Stražar in rezultati"
+              sub="Kaj se je dogajalo pri idejah · koliko napovedi ekipe se uresniči"
+            />
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
+              <StrazaCard />
+              <RezultatiCard />
+            </div>
           </section>
 
           {/* 00 — EKIPA FOREXAI */}

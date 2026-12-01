@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-01 10:44",
+ "izvozeno": "2026-12-01 14:42",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-01",
@@ -188,6 +188,385 @@
    }
   ]
  },
+ "napovedi": {
+  "ocenjenih": 0,
+  "zadetki": 0,
+  "brier": null,
+  "brier_naivno": null,
+  "ocenjene": [],
+  "odprte": [
+   {
+    "id": "ID-04",
+    "datum": "2026-12-01",
+    "napoved": "XAUUSD spot doseže 3.685 ali več",
+    "horizont": "1. 12. 06:36–20:00 CET",
+    "p": 0.2,
+    "p0": 0.22,
+    "preveri": "1. 12. 20:00",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "ID-03",
+    "datum": "2026-12-01",
+    "napoved": "XAUUSD spot doseže 3.609 ali manj",
+    "horizont": "1. 12. 06:36–20:00 CET",
+    "p": 0.5,
+    "p0": 0.55,
+    "preveri": "1. 12. 20:00",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "ID-02",
+    "datum": "2026-12-01",
+    "napoved": "EURUSD doseže 1,0864 ali manj",
+    "horizont": "1. 12. 06:36–20:00 CET",
+    "p": 0.45,
+    "p0": 0.45,
+    "preveri": "1. 12. 20:00",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "ID-01",
+    "datum": "2026-12-01",
+    "napoved": "EURUSD doseže 1,0935 ali več",
+    "horizont": "1. 12. 06:36–20:00 CET",
+    "p": 0.3,
+    "p0": 0.25,
+    "preveri": "1. 12. 20:00",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "FA-10",
+    "datum": "2026-11-30",
+    "napoved": "ECB ref. EURGBP 16. 12. (pred BoE 17. 12. 13:00) med 0,8250 in 0,8450",
+    "horizont": "do 16. 12.",
+    "p": 0.82,
+    "p0": 0.85,
+    "preveri": "16. 12.",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "FA-07",
+    "datum": "2026-11-30",
+    "napoved": "AUDNZD = ECB križni (EURNZD/EURAUD) 10. 12. < 1,2179 · *izpeljano iz S8-T2*",
+    "horizont": "do 10. 12.",
+    "p": 0.52,
+    "p0": 0.5,
+    "preveri": "10. 12.",
+    "zaupanje": "NIZKA (NZD ❓)"
+   },
+   {
+    "id": "SA-06",
+    "datum": "2026-11-30",
+    "napoved": "EURUSD (Yahoo 1h EURUSD=X):",
+    "horizont": "zaprtje sveče 21:00–22:00 CET / zaprtje sveče 19:00–20:00 CET − 1",
+    "p": null,
+    "p0": null,
+    "preveri": "0,60",
+    "zaupanje": "9. 12."
+   },
+   {
+    "id": "SA-05",
+    "datum": "2026-11-30",
+    "napoved": "GC=F zaprtje 11. 12. < 3.900",
+    "horizont": "do 11. 12.",
+    "p": 0.8,
+    "p0": 0.85,
+    "preveri": "14. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "FA-04",
+    "datum": "2026-11-30",
+    "napoved": "GC=F (Yahoo, prva pogodba) zaprtje 18. 12. < 3.657,6",
+    "horizont": "do 18. 12.",
+    "p": 0.48,
+    "p0": 0.5,
+    "preveri": "18. 12.",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "SA-10",
+    "datum": "2026-11-30",
+    "napoved": "Pearsonova korelacija 20 zadnjih trgovalnih dni do vključno 11. 12.: dnevna % sprememba ^GSPC (zaprtje) ↔ dnevna sprememba FRED DGS10 (v bp) > 0",
+    "horizont": "11. 12.",
+    "p": 0.6,
+    "p0": 0.65,
+    "preveri": "14. 12.",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "SA-08",
+    "datum": "2026-11-30",
+    "napoved": "S&P 500 (^GSPC) zaprtje 11. 12. > 7.000",
+    "horizont": "do 11. 12.",
+    "p": 0.85,
+    "p0": 0.85,
+    "preveri": "14. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "SA-07",
+    "datum": "2026-11-30",
+    "napoved": "AUDJPY (Yahoo AUDJPY=X) zaprtje 4. 12. > 104,00",
+    "horizont": "do 4. 12.",
+    "p": 0.75,
+    "p0": 0.8,
+    "preveri": "7. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "SA-01",
+    "datum": "2026-11-30",
+    "napoved": "VIX (FRED VIXCLS) zaprtje 4. 12. < 25,0",
+    "horizont": "do 4. 12.",
+    "p": 0.75,
+    "p0": 0.8,
+    "preveri": "7. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "SA-04",
+    "datum": "2026-11-30",
+    "napoved": "WTI (Yahoo CL=F, prva pogodba) zaprtje 11. 12. < 90,0 USD",
+    "horizont": "do 11. 12.",
+    "p": 0.82,
+    "p0": 0.85,
+    "preveri": "14. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "FA-06",
+    "datum": "2026-11-30",
+    "napoved": "ECB YC AAA SR_2Y 18. 12. ≤ 3,02 % (27. 11.: 3,016)",
+    "horizont": "do 18. 12.",
+    "p": 0.55,
+    "p0": 0.5,
+    "preveri": "18. 12.",
+    "zaupanje": "NIZKA–SREDNJA"
+   },
+   {
+    "id": "FA-08",
+    "datum": "2026-11-30",
+    "napoved": "USDJPY = ECB križni (EURJPY/EURUSD) vsak fiksing 1.–18. 12. ≤ 161,00",
+    "horizont": "1.–18. 12.",
+    "p": 0.8,
+    "p0": 0.78,
+    "preveri": "18. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "ID",
+    "datum": "2026-11-30",
+    "napoved": "Napoved",
+    "horizont": "Horizont",
+    "p": null,
+    "p0": null,
+    "preveri": "Preveri",
+    "zaupanje": "Zaupanje"
+   },
+   {
+    "id": "FA-03",
+    "datum": "2026-11-30",
+    "napoved": "BoC Valet FXUSDCAD 11. 12. > Valet FXUSDCAD 30. 11. (vrednost bo objavljena 30. 11. zvečer)",
+    "horizont": "do 11. 12.",
+    "p": 0.5,
+    "p0": 0.5,
+    "preveri": "11. 12.",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "FA-02",
+    "datum": "2026-11-30",
+    "napoved": "AUDUSD = ECB križni (EURUSD/EURAUD) 11. 12. < 0,6611",
+    "horizont": "do 11. 12.",
+    "p": 0.5,
+    "p0": 0.5,
+    "preveri": "11. 12.",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "FA-09",
+    "datum": "2026-11-30",
+    "napoved": "Atlanta MPT, povprečje okna od 16. 6. 2027, opazovanje 11. 12. ≥ 4,55 %",
+    "horizont": "do 11. 12.",
+    "p": 0.5,
+    "p0": 0.6,
+    "preveri": "14. 12. (objava z zamikom)",
+    "zaupanje": "NIZKA–SREDNJA"
+   },
+   {
+    "id": "FA-05",
+    "datum": "2026-11-30",
+    "napoved": "Treasury realni 10Y (par real curve) 11. 12. ≥ 2,60 %",
+    "horizont": "do 11. 12.",
+    "p": 0.72,
+    "p0": 0.75,
+    "preveri": "14. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "SA-09",
+    "datum": "2026-11-30",
+    "napoved": "DXY (ICE, Yahoo DX-Y.NYB) zaprtje 4. 12. > 103,50",
+    "horizont": "do 4. 12.",
+    "p": 0.75,
+    "p0": 0.75,
+    "preveri": "7. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "SA-02",
+    "datum": "2026-11-30",
+    "napoved": "ECB ref. EURUSD 4. 12. < 1,1000",
+    "horizont": "do 4. 12.",
+    "p": 0.82,
+    "p0": 0.8,
+    "preveri": "4. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "FA-01",
+    "datum": "2026-11-30",
+    "napoved": "ECB ref. EURUSD 16. 12. < 1,0894",
+    "horizont": "30. 11.–16. 12.",
+    "p": 0.55,
+    "p0": 0.5,
+    "preveri": "16. 12.",
+    "zaupanje": "NIZKA–SREDNJA"
+   },
+   {
+    "id": "AU-04",
+    "datum": "2026-11-30",
+    "napoved": "XAUUSD spot doseže 3.312 ali manj",
+    "horizont": "1. 12. 2026 – 29. 1. 2027",
+    "p": 0.3,
+    "p0": 0.25,
+    "preveri": "1. 2. 2027",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "AU-03",
+    "datum": "2026-11-30",
+    "napoved": "XAUUSD spot dnevno ne zapre nad 3.892",
+    "horizont": "1.–18. 12.",
+    "p": 0.78,
+    "p0": 0.75,
+    "preveri": "21. 12.",
+    "zaupanje": "SREDNJA"
+   },
+   {
+    "id": "AU-02",
+    "datum": "2026-11-30",
+    "napoved": "XAUUSD spot doseže 3.500,3 ali manj",
+    "horizont": "1.–18. 12.",
+    "p": 0.45,
+    "p0": 0.35,
+    "preveri": "21. 12.",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "AU-01",
+    "datum": "2026-11-30",
+    "napoved": "XAUUSD spot doseže 3.685 ali več preden doseže 3.556",
+    "horizont": "1.–8. 12.",
+    "p": 0.5,
+    "p0": 0.45,
+    "preveri": "9. 12.",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "V2-06",
+    "datum": "2026-11-30",
+    "napoved": "EURUSD (15M) v torek 1. 12. med 10:00 in 20:00 CET doseže 1,0935 ali več",
+    "horizont": "1. 12.",
+    "p": 0.4,
+    "p0": 0.35,
+    "preveri": "2. 12.",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "V2-05",
+    "datum": "2026-11-30",
+    "napoved": "AUDUSD doseže 0,6430 ali manj",
+    "horizont": "1.–17. 12.",
+    "p": 0.25,
+    "p0": 0.2,
+    "preveri": "18. 12.",
+    "zaupanje": "NIZKA"
+   }
+  ]
+ },
+ "straza": [
+  {
+   "cas": "2026-12-01 11:08",
+   "besedilo": "EURUSD-K1: približevanje coni prodajna cona 1,09350–1,09900 (oddaljenost 0,00127, 0,22 ATR)"
+  },
+  {
+   "cas": "2026-12-01 11:04",
+   "besedilo": "AUDUSD ↓ -0,09 % v 15 min (3,0× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 11:02",
+   "besedilo": "EUR Core Harmonized Index of Consumer Prices (MoM): -0,7% (pričak. ❓, prej. 0,3)"
+  },
+  {
+   "cas": "2026-12-01 11:01",
+   "besedilo": "EUR Harmonized Index of Consumer Prices (YoY): 3,7% (pričak. 3,9, prej. 4,0)"
+  },
+  {
+   "cas": "2026-12-01 11:01",
+   "besedilo": "EUR Harmonized Index of Consumer Prices (MoM): -0,6% (pričak. -0,4, prej. 0,5)"
+  },
+  {
+   "cas": "2026-12-01 11:01",
+   "besedilo": "EUR Core Harmonized Index of Consumer Prices (YoY): 2,4% (pričak. 2,6, prej. 2,6)"
+  },
+  {
+   "cas": "2026-12-01 10:34",
+   "besedilo": "XAUUSD-AU: približevanje coni plitva prodajna cona 3685,0–3701,0 (oddaljenost 26,9, 0,25 ATR)"
+  },
+  {
+   "cas": "2026-12-01 10:34",
+   "besedilo": "AUDUSD-K2: približevanje coni prodajna cona 0,66700–0,67200 (oddaljenost 0,00138, 0,25 ATR)"
+  },
+  {
+   "cas": "2026-12-01 09:14",
+   "besedilo": "CHF močnejši od košarice (+2,8σ v 60 min) brez objave – možna nova zgodba, preveri novice"
+  },
+  {
+   "cas": "2026-12-01 09:04",
+   "besedilo": "AUDUSD ↑ +0,12 % v 15 min (3,6× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 09:04",
+   "besedilo": "USDCHF ↓ -0,25 % v 60 min (4,2× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 08:00",
+   "besedilo": "Vir swissquote nedosegljiv: vir nedosegljiv"
+  },
+  {
+   "cas": "2026-12-01 08:00",
+   "besedilo": "Vir twelvedata nedosegljiv: vir nedosegljiv"
+  },
+  {
+   "cas": "2026-12-01 08:00",
+   "besedilo": "Vir yahoo nedosegljiv: vir nedosegljiv"
+  },
+  {
+   "cas": "2026-12-01 08:00",
+   "besedilo": "Vir fxstreet nedosegljiv: vir nedosegljiv"
+  },
+  {
+   "cas": "2026-12-01 07:20",
+   "besedilo": "ZT ↓ -0,01 % v 15 min (4,0× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 06:30",
+   "besedilo": "CNY RatingDog Manufacturing PMI: 51,6 (pričak. 51,5, prej. 52,0)"
+  }
+ ],
  "obresti": {
   "zajeto_utc": "2026-12-01T09:17:04Z",
   "vrstice": [
@@ -292,7 +671,7 @@
    "impact": "High",
    "estimate": null,
    "previous": "0.3%",
-   "actual": null
+   "actual": "-0.7%"
   },
   {
    "title": "Core Harmonized Index of Consumer Prices (YoY)",
@@ -302,7 +681,7 @@
    "impact": "High",
    "estimate": "2.6%",
    "previous": "2.6%",
-   "actual": null
+   "actual": "2.4%"
   },
   {
    "title": "Harmonized Index of Consumer Prices (MoM)",
@@ -312,7 +691,7 @@
    "impact": "High",
    "estimate": "-0.4%",
    "previous": "0.5%",
-   "actual": null
+   "actual": "-0.6%"
   },
   {
    "title": "Harmonized Index of Consumer Prices (YoY)",
@@ -322,7 +701,7 @@
    "impact": "High",
    "estimate": "3.9%",
    "previous": "4.0%",
-   "actual": null
+   "actual": "3.7%"
   },
   {
    "title": "ISM Manufacturing Employment Index",
@@ -383,6 +762,16 @@
    "estimate": "0.5%",
    "previous": "0.4%",
    "actual": null
+  },
+  {
+   "title": "Consumer Price Index (YoY)",
+   "country": "CHF",
+   "date": "2026-12-02",
+   "time": "08:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": "1.5%",
+   "actual": null
   }
  ],
  "porocila": [
@@ -396,6 +785,26 @@
     {
      "datoteka": "fx-analyses.html",
      "naslov": "FX Analyses – 1. 12. 2026 (jutro)"
+    },
+    {
+     "datoteka": "1205-flash-hicp-posodobitev.html",
+     "naslov": "News Flash – HICP posodobitev T+60"
+    },
+    {
+     "datoteka": "1200-flash-hicp-posodobitev.html",
+     "naslov": "News Flash – HICP flash EA nov. 2026 – POSODOBITEV"
+    },
+    {
+     "datoteka": "1112-flash-hicp.html",
+     "naslov": "News Flash – HICP flash EA nov. 2026 (povzetek po paketih stražarja)"
+    },
+    {
+     "datoteka": "1110-flash-hicp.html",
+     "naslov": "News Flash – HICP flash EA nov. 2026 (dopolnitev: MoM)"
+    },
+    {
+     "datoteka": "1107-flash-hicp.html",
+     "naslov": "News Flash – HICP evrsko območje nov. 2026"
     }
    ]
   },

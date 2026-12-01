@@ -19,6 +19,12 @@ export interface ForexAiPodatki {
     mapa: string; porocilo: string; pripravljeno: string | null;
     ideje: Vrstica[]; razlaga: string[];
   } | null;
+  napovedi: {
+    ocenjenih: number; zadetki: number; brier: number | null; brier_naivno: number | null;
+    ocenjene: { id: string; datum: string; napoved: string; horizont: string; p: number | null; p0: number | null; izid: number; komentar: string }[];
+    odprte: { id: string; datum: string; napoved: string; horizont: string; p: number | null; p0: number | null; preveri: string; zaupanje: string }[];
+  } | null;
+  straza: { cas: string; besedilo: string }[];
   koledar: {
     title: string; country: string; date: string; time: string; impact: string;
     estimate: string | null; previous: string | null; actual: string | null;

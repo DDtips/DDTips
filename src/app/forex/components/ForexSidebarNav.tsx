@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 
 const NAV_SECTIONS = [
   { id: "ideje",    label: "TRADE IDEJE",    n: "★" },
+  { id: "rezultati", label: "STRAŽAR & REZULTATI", n: "✓" },
   { id: "agenti",   label: "EKIPA FOREXAI",  n: "00" },
   { id: "bias",     label: "MASTER BIAS",    n: "01" },
   { id: "simulator",label: "SIMULATOR",       n: "02" },

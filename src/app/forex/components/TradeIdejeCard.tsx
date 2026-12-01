@@ -1,4 +1,5 @@
 import { FOREXAI } from "@/lib/forex/forexai";
+import CenaIdeje from "./CenaIdeje";
 
 const STATUS: Record<string, { ime: string; kaj: string; barva: string }> = {
   "✅": { ime: "POTRJENA PRILOŽNOST", kaj: "Bias, sentiment in tehnika se ujemajo, tveganje preverjeno.", barva: "text-[#3DD68C] border-[#3DD68C]/40 bg-[#3DD68C]/10" },
@@ -45,6 +46,7 @@ export default function TradeIdejeCard() {
                   {i.Status} {st.ime}
                 </span>
               </div>
+              {i.Par && <CenaIdeje par={i.Par} cona={i.Cona} prodaja={prodaja} razveljavitev={i["Tehnična razveljavitev"]} />}
               {st.kaj && <p className="mt-3 text-[11px] text-[#C6CAD1]">{st.kaj}</p>}
               <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3">
                 {POLJA.filter((f) => i[f]).map((f) => (
