@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { Suspense } from "react";
+import ForexZavihki from "../components/ForexZavihki";
 import { FOREXAI } from "@/lib/forex/forexai";
 import BralnikLekcije from "./BralnikLekcije";
 
@@ -6,19 +8,22 @@ export const metadata = { title: "Učenje – fundamentalna analiza" };
 
 export default function UcenjePage({ searchParams }: { searchParams: { n?: string } }) {
   const lekcije = [...(FOREXAI.lekcije ?? [])].sort((a, b) => a.n - b.n);
-  const izbrana = lekcije.find((l) => String(l.n) === searchParams?.n) ?? lekcije[lekcije.length - 1];
+  // brez izbire: današnja lekcija (25. 10. 2026 = lekcija 1)
+  const danes = Math.floor((Date.now() - Date.UTC(2026, 9, 25)) / 86400000) + 1;
+  const privzeta = [...lekcije].reverse().find((l) => l.n <= danes) ?? lekcije[0];
+  const izbrana = lekcije.find((l) => String(l.n) === searchParams?.n) ?? privzeta;
   const moduli = Array.from(new Set(lekcije.map((l) => l.modul)));
   const i = izbrana ? lekcije.indexOf(izbrana) : -1;
 
   return (
     <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
+      <Suspense><ForexZavihki /></Suspense>
       <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-16 pt-6">
-        <Link href="/forex" className="text-[10px] tracking-[0.18em] text-[#878E99] hover:text-white">← FOREX TERMINAL</Link>
         <h1 className="mt-2 text-[20px] font-bold tracking-[0.06em]">Učenje – fundamentalna analiza</h1>
-        <p className="text-[11px] text-[#5C6470] mt-1 mb-6">60 lekcij v 6 modulih, ena na dan. Vsaka nova lekcija poveže snov z dogajanjem na trgu tisti dan. Izobraževalna vsebina, ne finančni nasvet.</p>
+        <p className="text-[11px] text-[#5C6470] mt-1 mb-6">60 lekcij v 6 modulih, ena na dan (● = današnja). Vse so odprte – lahko greš naprej po svojem tempu. Vsaka nova lekcija poveže snov z dogajanjem na trgu tisti dan. Izobraževalna vsebina, ne finančni nasvet.</p>
 
         <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-6 items-start">
-          <aside className="lg:sticky lg:top-20 flex flex-col gap-4 max-h-[calc(100vh-110px)] overflow-y-auto pr-1">
+          <aside className="lg:sticky lg:top-32 flex flex-col gap-4 max-h-[calc(100vh-150px)] overflow-y-auto pr-1">
             {moduli.map((m) => (
               <div key={m}>
                 <p className="text-[9px] uppercase tracking-[0.14em] text-[#E8B05C] mb-1.5">Modul {m}</p>
@@ -29,7 +34,7 @@ export default function UcenjePage({ searchParams }: { searchParams: { n?: strin
                       href={`/forex/ucenje?n=${l.n}`}
                       className={`px-2.5 py-1.5 rounded text-[11px] leading-snug ${izbrana?.n === l.n ? "bg-[#E8B05C]/10 text-[#E8B05C]" : "text-[#C6CAD1] hover:bg-white/[0.04]"}`}
                     >
-                      <span className="font-mono text-[#5C6470] mr-1.5">{String(l.n).padStart(2, "0")}</span>
+                      <span className="font-mono text-[#5C6470] mr-1.5">{String(l.n).padStart(2, "0")}</span>{l.n === danes && <span className="text-[#3DD68C] mr-1">●</span>}
                       {l.naslov}
                     </Link>
                   ))}

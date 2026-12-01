@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { Suspense } from "react";
+import ForexZavihki from "../components/ForexZavihki";
 import { FOREXAI } from "@/lib/forex/forexai";
 import PorociloOkno from "./PorociloOkno";
 
@@ -16,10 +18,11 @@ export default function AnalizePage({ searchParams }: { searchParams: { mapa?: s
 
   return (
     <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
+      <Suspense><ForexZavihki /></Suspense>
       <div className="max-w-[1100px] mx-auto px-4 md:px-8 pb-16 pt-6">
         <div className="flex flex-wrap items-end justify-between gap-3 mb-5">
           <div>
-            <Link href="/forex" className="text-[10px] tracking-[0.18em] text-[#878E99] hover:text-white">← FOREX TERMINAL</Link>
+            <Link href="/forex?zavihek=analiza" className="text-[10px] tracking-[0.18em] text-[#878E99] hover:text-white">← ANALIZE</Link>
             <h1 className="mt-2 text-[20px] font-bold tracking-[0.06em]">Analize ekipe ForexAI</h1>
             <p className="text-[11px] text-[#5C6470] mt-1">{FOREXAI.nacin}</p>
           </div>

@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Suspense } from "react";
+import ForexZavihki from "../../components/ForexZavihki";
+import { Suspense as Suspense2 } from "react";
 import ForexSubHeader from "@/app/forex/components/ForexSubHeader";
 import ForexSidebarNav from "@/app/forex/components/ForexSidebarNav";
 import FallbackNote from "@/app/forex/components/FallbackNote";
@@ -138,6 +140,7 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
 
   return (
     <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
+      <Suspense2><ForexZavihki /></Suspense2>
       <ForexSubHeader risk={riskData} />
 
       <div className="flex max-w-[1600px] mx-auto">

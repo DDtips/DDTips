@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-01 20:11",
+ "izvozeno": "2026-12-01 20:34",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-01",
@@ -733,6 +733,78 @@
  "pregled_trga": null,
  "lekcije": [
   {
+   "n": 1,
+   "naslov": "Kaj je gospodarstvo – gospodinjstva, podjetja, država, tujina in krožni tok denarja",
+   "datum": "25. 10. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/01-kaj-je-gospodarstvo-krozni-tok-denarja.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 2,
+   "naslov": "BDP – kaj meri, nominalni in realni, kako ga berejo trgi",
+   "datum": "26. 10. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/02-bdp-nominalni-in-realni.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 3,
+   "naslov": "Gospodarski cikel – rast, vrh, recesija, okrevanje",
+   "datum": "27. 10. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/03-gospodarski-cikel.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 4,
+   "naslov": "Inflacija – kaj je in zakaj nastane",
+   "datum": "28. 10. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/04-inflacija-kaj-je-zakaj-nastane.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 5,
+   "naslov": "CPI, jedrna inflacija in PCE – razlike in zakaj Fed gleda PCE",
+   "datum": "29. 10. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/05-cpi-jedrna-inflacija-pce.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 6,
+   "naslov": "PPI in cene proizvajalcev kot zgodnji signal",
+   "datum": "30. 10. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/06-ppi-cene-proizvajalcev.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 7,
+   "naslov": "Trg dela – NFP, stopnja brezposelnosti, plače, prijave za podporo",
+   "datum": "31. 10. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/07-trg-dela-nfp-brezposelnost-place.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 8,
+   "naslov": "PMI in razpoloženjski kazalniki – ISM, ZEW, Ifo",
+   "datum": "1. 11. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/08-pmi-in-razpolozenjski-kazalniki.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
    "n": 9,
    "naslov": "Maloprodaja in potrošnja",
    "datum": "2. 11. 2026",
@@ -1001,6 +1073,204 @@
    "datoteka": "/forexai/_lekcije/38-povezava-delnicevalute-jpy-chf-aud-in-razpolozenje.md",
    "kviz": true,
    "danes_na_trgu": false
+  },
+  {
+   "n": 39,
+   "naslov": "Mehurčki in zlomi – dot-com in 2020",
+   "datum": "2. 12. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/39-mehurcki-in-zlomi-dot-com-2020.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 40,
+   "naslov": "Ponavljanje modula D – delnice + kviz",
+   "datum": "3. 12. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/40-ponavljanje-modula-d-kviz.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 41,
+   "naslov": "Kaj določa tečaj valute – ponudba, povpraševanje in tokovi kapitala",
+   "datum": "4. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/41-kaj-doloca-tecaj-valute.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 42,
+   "naslov": "Obrestna razlika in zakaj kapital teče k višjim obrestim",
+   "datum": "5. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/42-obrestna-razlika-in-tokovi-kapitala.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 43,
+   "naslov": "Carry trade in njegovo razdiranje – primer JPY",
+   "datum": "6. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/43-carry-trade-in-njegovo-razdiranje.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 44,
+   "naslov": "Plačilna bilanca, trgovinski presežek in primanjkljaj",
+   "datum": "7. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/44-placilna-bilanca-trgovinski-presezek.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 45,
+   "naslov": "USD kot svetovna rezervna valuta in indeks DXY",
+   "datum": "8. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/45-usd-kot-rezervna-valuta-dxy.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 46,
+   "naslov": "Varne valute – JPY, CHF, USD: zakaj in kdaj",
+   "datum": "9. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/46-varne-valute-jpy-chf-usd.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 47,
+   "naslov": "Blagovne valute – AUD, CAD, NZD in surovine",
+   "datum": "10. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/47-blagovne-valute-aud-cad-nzd.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 48,
+   "naslov": "EUR in ECB – posebnosti evroobmočja",
+   "datum": "11. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/48-eur-in-ecb-posebnosti-evroobmocja.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 49,
+   "naslov": "GBP in BoE – politični dejavniki",
+   "datum": "12. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/49-gbp-in-boe-politicni-dejavniki.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 50,
+   "naslov": "Ponavljanje modula E – valute in forex fundamenti + kviz",
+   "datum": "13. 12. 2026",
+   "modul": "E – Valute in forex fundamenti",
+   "datoteka": "/forexai/_lekcije/50-ponavljanje-modula-e-kviz.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 51,
+   "naslov": "Zlato – zakaj ima vrednost in kdo ga kupuje (tudi centralne banke)",
+   "datum": "14. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/51-zlato-zakaj-ima-vrednost-kdo-ga-kupuje.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 52,
+   "naslov": "Zlato, realne obrestne mere in USD",
+   "datum": "15. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/52-zlato-realne-obrestne-mere-in-usd.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 53,
+   "naslov": "Zlato in geopolitika – varno zatočišče",
+   "datum": "16. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/53-zlato-geopolitika-varno-zatocisce.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 54,
+   "naslov": "Nafta in kako vpliva na inflacijo in valute",
+   "datum": "17. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/54-nafta-inflacija-in-valute.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 55,
+   "naslov": "Ekonomski koledar – pričakovano proti dejanskemu in presenečenje",
+   "datum": "18. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/55-ekonomski-koledar-pricakovano-proti-dejanskemu.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 56,
+   "naslov": "»Kupi govorico, prodaj novico« in vračunanost v ceno",
+   "datum": "19. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/56-kupi-govorico-prodaj-novico.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 57,
+   "naslov": "Kako sestaviti fundamentalni pogled na valutni par – primer EURUSD",
+   "datum": "20. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/57-fundamentalni-pogled-na-par-eurusd.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 58,
+   "naslov": "Fundamenti in tehnična analiza skupaj – kdo kaj odloča in na katerem časovnem okviru",
+   "datum": "21. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/58-fundamenti-in-tehnicna-analiza-skupaj.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 59,
+   "naslov": "Tveganje okoli objav – volatilnost, razmiki in drsenje",
+   "datum": "22. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/59-tveganje-okoli-objav-volatilnost-razmiki-drsenje.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 60,
+   "naslov": "Zaključni pregled vsega + velik kviz",
+   "datum": "23. 12. 2026",
+   "modul": "F – Zlato in uporaba v praksi",
+   "datoteka": "/forexai/_lekcije/60-zakljucni-pregled-in-velik-kviz.md",
+   "kviz": true,
+   "danes_na_trgu": false
   }
  ],
  "obresti": {
@@ -1167,6 +1437,16 @@
    "impact": "High",
    "estimate": null,
    "previous": null,
+   "actual": null
+  },
+  {
+   "title": "ADP Employment Change",
+   "country": "USD",
+   "date": "2026-12-02",
+   "time": "14:15",
+   "impact": "High",
+   "estimate": "80.0",
+   "previous": "86.0",
    "actual": null
   }
  ],
