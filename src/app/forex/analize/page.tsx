@@ -15,7 +15,7 @@ export default function AnalizePage({ searchParams }: { searchParams: { mapa?: s
   const izbrana = mapa?.porocila.find((p) => p.datoteka === searchParams.p) ?? mapa?.porocila.find((p) => p.datoteka === "fx-analyses.html") ?? mapa?.porocila[0];
 
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-[96px] text-[#E8EAEC]">
+    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
       <div className="max-w-[1100px] mx-auto px-4 md:px-8 pb-16 pt-6">
         <div className="flex flex-wrap items-end justify-between gap-3 mb-5">
           <div>

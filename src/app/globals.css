@@ -3,12 +3,18 @@
 @tailwind utilities;
 
 :root {
-  --background: #0b0b14;
-  --foreground: #ffffff;
+  --background: #0e0f11;
+  --foreground: #e8eaec;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }

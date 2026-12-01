@@ -108,7 +108,7 @@ export default function AdminPanel() {
   if (!isAdmin) return null;
 
   return (
-    <main className="min-h-screen bg-black text-white p-6 md:p-12 pt-32 selection:bg-emerald-500/30">
+    <main className="min-h-screen bg-black text-white p-6 md:p-12 pt-24 selection:bg-emerald-500/30">
       {/* OZADJE */}
       <div className="fixed inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-zinc-900/40 via-black to-black pointer-events-none" />
       

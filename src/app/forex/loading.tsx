@@ -2,7 +2,7 @@
 export default function Loading() {
   const blok = "rounded-xl bg-[#14161A] border border-white/[0.08] animate-pulse";
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-[96px]">
+    <div className="min-h-screen bg-[#0E0F11] pt-14">
       <div className="h-[58px] border-b border-white/[0.08]" />
       <div className="h-[50px] border-b border-white/[0.08] bg-white/[0.02]" />
       <div className="flex max-w-[1600px] mx-auto">

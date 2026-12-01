@@ -137,7 +137,7 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
   const quoteTone = CB_TONE[config.quote] ?? 0;
 
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-[96px] text-[#E8EAEC]">
+    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
       <ForexSubHeader risk={riskData} />
 
       <div className="flex max-w-[1600px] mx-auto">

@@ -34,7 +34,7 @@ export default function ForexSidebarNav() {
   const goTo = (id: string) => {
     const el = document.getElementById(id);
     if (el) {
-      window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 140, behavior: "smooth" });
+      window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 80, behavior: "smooth" });
     }
     setActiveSec(id);
   };
@@ -45,7 +45,7 @@ export default function ForexSidebarNav() {
       let cur = NAV_SECTIONS[0].id;
       for (const s of NAV_SECTIONS) {
         const el = document.getElementById(s.id);
-        if (el && el.getBoundingClientRect().top < 180) cur = s.id;
+        if (el && el.getBoundingClientRect().top < 120) cur = s.id;
       }
       setActiveSec(cur);
     };
@@ -59,7 +59,7 @@ export default function ForexSidebarNav() {
     <aside className="hidden lg:block w-[208px] shrink-0">
       <div
         className="sticky flex flex-col gap-0.5 py-6 border-r border-white/[0.08]"
-        style={{ top: 96, height: "calc(100vh - 96px)", overflowY: "auto" }}
+        style={{ top: 56, height: "calc(100vh - 56px)", overflowY: "auto" }}
       >
         {/* Section nav (only on main forex page) */}
         {isMain && (

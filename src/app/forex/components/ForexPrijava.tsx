@@ -24,7 +24,7 @@ export default function ForexPrijava({ children }: { children: React.ReactNode }
 
   if (!ok) {
     return (
-      <div className="min-h-screen bg-[#0E0F11] pt-[140px] text-center text-[11px] tracking-[0.2em] text-[#5C6470] uppercase">
+      <div className="min-h-screen bg-[#0E0F11] pt-28 text-center text-[11px] tracking-[0.2em] text-[#5C6470] uppercase">
         Preverjam prijavo…
       </div>
     );

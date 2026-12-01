@@ -66,12 +66,7 @@ export default function ForexSubHeader({ risk }: ForexSubHeaderProps) {
     <>
       {/* Metrics Bar */}
       <div className="flex items-center justify-between gap-6 px-7 border-b border-white/[0.08] bg-[#0E0F11]/95 backdrop-blur-sm" style={{ height: 58 }}>
-        <div className="flex items-baseline gap-2.5 shrink-0">
-          <b className="text-[15px] tracking-[0.14em] font-bold text-white">DDTIPS</b>
-          <span className="text-[10px] tracking-[0.3em] text-[#878E99] font-medium hidden sm:block">FOREX TERMINAL</span>
-        </div>
-
-        <div className="hidden md:flex items-center gap-7">
+        <div className="flex items-center gap-7 overflow-x-auto no-scrollbar">
           <MetricItem
             label="VIX"
             value={vix.available ? vix.value.toFixed(2) : "—"}

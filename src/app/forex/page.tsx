@@ -116,7 +116,7 @@ export default async function ForexPage() {
   const riskData = await fetchRisk();
 
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-[96px] text-[#E8EAEC]">
+    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
       <ForexSubHeader risk={riskData} />
 
       <div className="flex max-w-[1600px] mx-auto">

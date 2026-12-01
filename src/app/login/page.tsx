@@ -43,7 +43,7 @@ export default function LoginPage() {
         if (error) throw error;
         
         try {
-            await fetch("/api/send-telegram/notify-admin", {
+            await fetch("/api/notify-admin", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ new_user_email: cleanEmail(email) }),
@@ -277,7 +277,7 @@ export default function LoginPage() {
                   {view === 'login' ? 'Dobrodošli nazaj' : 'Ustvarite račun'}
                 </h1>
                 <p className="text-zinc-500 text-sm mt-2">
-                  {view === 'login' ? 'Vpišite podatke za dostop' : 'Začnite s svojo športno analitiko'}
+                  {view === 'login' ? 'Vpišite podatke za dostop' : 'Dostop do forex terminala'}
                 </p>
               </div>
 
@@ -373,7 +373,7 @@ export default function LoginPage() {
 
         {/* Footer */}
         <p className="text-center text-zinc-600 text-[10px] mt-8 font-medium tracking-wider">
-          © 2026 DDTips Analytics. Vse pravice pridržane.
+          © 2026 DDTips Forex. Vse pravice pridržane.
         </p>
       </div>
     </main>
