@@ -1,0 +1,38 @@
+/**
+ * Analize ekipe ForexAI (5 agentov na Dejanovem Macu).
+ * Podatke zapiše ForexAI/tools/izvoz_splet.py v src/data/forexai.json; stran jih prebere ob gradnji.
+ */
+import podatki from "@/data/forexai.json";
+
+export type Vrstica = Record<string, string>;
+
+export interface ForexAiPodatki {
+  izvozeno: string;
+  nacin: string;
+  bias: { posodobljeno: string | null; valute: Vrstica[]; razvrstitev: string | null; opozorila: string[] };
+  ideje: { posodobljeno: string | null; watchlist: Vrstica[]; ideje: Vrstica[]; wait: Vrstica[] };
+  obresti: {
+    zajeto_utc: string | null;
+    vrstice: { id: string; opis: string; vrednost: number; datum: string; sprem_5d_bp: number | null; kakovost: string }[];
+  } | null;
+  priloznosti: {
+    mapa: string; porocilo: string; pripravljeno: string | null;
+    ideje: Vrstica[]; razlaga: string[];
+  } | null;
+  koledar: {
+    title: string; country: string; date: string; time: string; impact: string;
+    estimate: string | null; previous: string | null; actual: string | null;
+  }[];
+  porocila: { mapa: string; porocila: { datoteka: string; naslov: string }[] }[];
+}
+
+export const FOREXAI = podatki as unknown as ForexAiPodatki;
+
+/** Barva za oznako biasa (MOČNO BULLISH … NEJASNO). */
+export function barvaBiasa(v: string | undefined): string {
+  const s = (v ?? "").toUpperCase();
+  if (s.includes("BULL")) return "text-[#3DD68C] bg-[#3DD68C]/10 border-[#3DD68C]/25";
+  if (s.includes("BEAR")) return "text-[#FF6B7E] bg-[#FF6B7E]/10 border-[#FF6B7E]/25";
+  if (s.includes("NEJASNO")) return "text-[#E8B05C] bg-[#E8B05C]/10 border-[#E8B05C]/25";
+  return "text-[#9AA3AE] bg-white/[0.04] border-white/[0.08]";
+}

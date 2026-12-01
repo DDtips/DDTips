@@ -1,56 +1,76 @@
-"use client";
 import React from "react";
-import { AlertTriangle, Activity, TrendingUp, TrendingDown } from "lucide-react";
+import type { BondYields } from "@/lib/forex/types";
+import type { MacroQuote } from "@/lib/forex/data-fetchers";
+import FallbackNote from "./FallbackNote";
 
-export default function MacroBarometerCard() {
-  const isYieldInverted = true; // Simulirano stanje
-  const spread = -0.35; 
+interface MacroBarometerCardProps {
+  yields: BondYields;
+  quotes: MacroQuote[];
+}
 
-  const indicators = [
-    { name: "BAKER (Dr. Copper)", val: "$4.12", trend: "+1.2%", bull: true, desc: "Globalna rast" },
-    { name: "NAFTA (WTI)", val: "$82.50", trend: "+2.4%", bull: true, desc: "Inflacijski pritisk" },
-    { name: "USD/MXN (EM Risk)", val: "16.85", trend: "-0.5%", bull: false, desc: "Risk-On (MXN jača)" }
-  ];
+export default function MacroBarometerCard({ yields, quotes }: MacroBarometerCardProps) {
+  const { usSpread, inverted, us2y, us10y } = yields;
+  const spreadColor = inverted ? "text-[#FF6B7E]" : usSpread > 0.3 ? "text-[#3DD68C]" : "text-[#E8B05C]";
+  const bannerBg = inverted
+    ? "bg-[rgba(255,107,126,0.08)] border-[rgba(255,107,126,0.2)]"
+    : "bg-[rgba(61,214,140,0.06)] border-[rgba(61,214,140,0.15)]";
 
   return (
-    <div className="p-5 rounded-2xl bg-[#121316] border border-white/5 w-full h-full flex flex-col relative overflow-hidden">
-      <div className="flex justify-between items-center mb-5">
-        <div>
-          <h2 className="text-[13px] font-black text-white tracking-widest uppercase">Makro Barometer</h2>
-          <p className="text-[9px] text-zinc-500 font-bold mt-1 tracking-wider uppercase">Surovine & Krivulja Donosnosti</p>
-        </div>
+    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] flex flex-col gap-4 h-full">
+      <div>
+        <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Makro Barometer</h3>
+        <p className="text-[10px] text-[#5C6470] mt-0.5">Krivulja donosnosti · surovine · EM sentiment</p>
       </div>
 
-      {/* Warning Box za Recesijo */}
-      <div className={`p-3 rounded-xl mb-4 flex items-start gap-3 border ${isYieldInverted ? 'bg-rose-500/10 border-rose-500/20' : 'bg-emerald-500/10 border-emerald-500/20'}`}>
-        <AlertTriangle className={`w-5 h-5 mt-0.5 ${isYieldInverted ? 'text-rose-400' : 'text-emerald-400'}`} />
-        <div>
-          <h3 className={`text-[10px] font-black uppercase tracking-widest ${isYieldInverted ? 'text-rose-400' : 'text-emerald-400'}`}>
-            {isYieldInverted ? 'Recession Warning' : 'Normal Curve'}
-          </h3>
-          <p className="text-[10px] text-zinc-400 mt-1 leading-tight">
-            Spread (US10Y - US02Y) je <strong>{spread}%</strong>. Krivulja je inverzna, kar je močan zgodovinski indikator za recesijo.
-          </p>
+      <FallbackNote series={yields.fallback.filter((s) => s === "US2Y" || s === "US10Y")} />
+
+      {/* Yield curve signal (FRED) */}
+      <div className={`rounded-lg border p-3 ${bannerBg}`}>
+        <div className="flex items-center justify-between mb-1">
+          <span className={`text-[10px] font-bold tracking-[0.12em] uppercase ${inverted ? "text-[#FF6B7E]" : "text-[#3DD68C]"}`}>
+            {inverted ? "⚠ INVERZNA KRIVULJA" : "✓ NORMALNA KRIVULJA"}
+          </span>
+          <span className={`font-mono text-[12px] font-bold ${spreadColor}`}>
+            {usSpread >= 0 ? "+" : ""}{usSpread.toFixed(2)}%
+          </span>
         </div>
+        <p className="text-[10px] text-[#5C6470] leading-relaxed">
+          US 2Y: <span className="text-[#E8EAEC] font-mono">{us2y.toFixed(2)}%</span>
+          {" · "}
+          US 10Y: <span className="text-[#E8EAEC] font-mono">{us10y.toFixed(2)}%</span>
+          {" · "}
+          {inverted
+            ? "Recesijski signal. Bullish JPY, CHF, zlato."
+            : "Trg ne napoveduje recesije."}
+        </p>
       </div>
 
+      {/* Surovine & EM (Yahoo Finance) */}
       <div className="flex flex-col gap-2">
-        {indicators.map((ind, i) => (
-          <div key={i} className="flex items-center justify-between p-2.5 rounded-lg bg-[#0b0e14] border border-white/5">
-            <div>
-              <span className="text-[10px] font-black text-white uppercase tracking-wider block">{ind.name}</span>
-              <span className="text-[9px] text-zinc-500">{ind.desc}</span>
-            </div>
-            <div className="text-right flex flex-col items-end">
-              <span className="text-xs font-mono font-bold text-white">{ind.val}</span>
-              <div className={`flex items-center gap-1 text-[9px] font-bold ${ind.bull ? 'text-emerald-400' : 'text-rose-400'}`}>
-                {ind.bull ? <TrendingUp className="w-2.5 h-2.5"/> : <TrendingDown className="w-2.5 h-2.5"/>}
-                {ind.trend}
+        {quotes.map((c) => {
+          const ch = c.price !== null ? c.changePct : null;
+          // zelena = dober znak za risk/rast; pri USD/MXN je rast slab znak
+          const good = ch !== null && (c.invert ? ch < 0 : ch > 0);
+          const chColor = ch === null || ch === 0 ? "text-[#5C6470]" : good ? "text-[#3DD68C]" : "text-[#FF6B7E]";
+          return (
+            <div key={c.key} className="flex items-center justify-between p-2.5 rounded-lg bg-[#111315] border border-white/[0.05]">
+              <div>
+                <span className="text-[10px] font-bold text-[#E8EAEC] block">{c.name}</span>
+                <span className="text-[9px] text-[#5C6470]">{c.desc}</span>
+              </div>
+              <div className="text-right">
+                <span className="text-[11px] font-mono font-bold text-[#E8EAEC] block">
+                  {c.price !== null ? `${c.prefix}${c.price.toFixed(c.decimals)}` : "—"}
+                </span>
+                <span className={`text-[9px] font-bold ${chColor}`}>
+                  {c.price === null ? "ni podatka" : ch !== null ? `${ch > 0 ? "+" : ""}${ch.toFixed(2)}%` : "—"}
+                </span>
               </div>
             </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
+      <p className="text-[9px] text-[#3A4048]">Vir: Yahoo Finance · dnevna sprememba · predpomnilnik 5 min</p>
     </div>
   );
 }

@@ -1,47 +1,51 @@
-"use client";
 import React from "react";
-import { Landmark } from "lucide-react";
+import { ui } from "./ui";
+
+// SIMULIRANO – ročno vpisani deleži long pozicij institucij (Smart Money). Živ vir: CFTC COT (tedensko, brezplačno).
+const COT = [
+  { asset: "USD",  long: 72 },
+  { asset: "EUR",  long: 35 },
+  { asset: "JPY",  long: 15 },
+  { asset: "GOLD", long: 85 },
+];
+
+function oznaka(long: number) {
+  if (long >= 80) return { text: "EKSTREMNO LONG", cls: "text-[#3DD68C]" };
+  if (long <= 20) return { text: "EKSTREMNO SHORT", cls: "text-[#FF6B7E]" };
+  if (long > 50) return { text: "NETO LONG", cls: "text-[#3DD68C]" };
+  if (long < 50) return { text: "NETO SHORT", cls: "text-[#FF6B7E]" };
+  return { text: "URAVNOTEŽENO", cls: "text-[#9AA3AE]" };
+}
 
 export default function CotReportCard() {
-  // Simulirani COT podatki (Smart Money / Institutions)
-  const cotData = [
-    { asset: "USD", long: 72, signal: "BULLISH" },
-    { asset: "EUR", long: 35, signal: "BEARISH" },
-    { asset: "JPY", long: 15, signal: "EXTREME SHORT" },
-    { asset: "GOLD", long: 85, signal: "EXTREME LONG" }
-  ];
-
   return (
-    <div className="p-5 rounded-2xl bg-[#121316] border border-white/5 w-full h-full flex flex-col relative overflow-hidden">
-      <div className="flex justify-between items-center mb-5">
-        <div>
-          <h2 className="text-[13px] font-black text-white tracking-widest uppercase">Smart Money Flow</h2>
-          <p className="text-[9px] text-zinc-500 font-bold mt-1 tracking-wider uppercase">C.O.T. Institucionalne Pozicije</p>
-        </div>
-        <Landmark className="w-4 h-4 text-blue-500" />
+    <div className={`${ui.panel} flex flex-col gap-4 h-full`}>
+      <div>
+        <h3 className={ui.title}>Smart Money Flow<span className={ui.badgeSim}>SIMULIRANO</span></h3>
+        <p className={ui.sub}>C.O.T. institucionalne pozicije · ne vpliva na bias</p>
       </div>
 
       <div className="flex flex-col gap-4 flex-1 justify-center">
-        {cotData.map((s, i) => (
-          <div key={i} className="flex flex-col gap-1.5">
-            <div className="flex justify-between items-center">
-              <span className="text-[11px] font-black text-white">{s.asset}</span>
-              <span className={`text-[8px] font-black tracking-widest uppercase ${s.long > 50 ? 'text-emerald-400' : 'text-rose-400'}`}>
-                {s.signal}
-              </span>
-            </div>
-            
-            <div className="flex items-center gap-2">
-              <span className="text-[9px] font-mono text-zinc-400 w-6">L</span>
-              <div className="flex-1 h-1.5 bg-[#0b0e14] rounded-full overflow-hidden flex border border-white/5">
-                <div className="h-full bg-blue-500 transition-all" style={{ width: `${s.long}%` }} />
-                <div className="h-full bg-zinc-700 transition-all" style={{ width: `${100 - s.long}%` }} />
+        {COT.map((s) => {
+          const o = oznaka(s.long);
+          return (
+            <div key={s.asset} className="flex flex-col gap-1.5">
+              <div className="flex justify-between items-center">
+                <span className="font-mono text-[11px] font-bold text-[#E8EAEC]">{s.asset}</span>
+                <span className={`text-[8px] font-bold tracking-[0.1em] ${o.cls}`}>{o.text}</span>
               </div>
-              <span className="text-[9px] font-mono text-zinc-400 w-6 text-right">S</span>
+              <div className="flex items-center gap-2">
+                <span className="font-mono text-[9px] text-[#878E99] w-4">L</span>
+                <div className="flex-1 h-[6px] bg-[#1E2126] rounded-full overflow-hidden flex">
+                  <div className="h-full bg-[#8fb0ff]" style={{ width: `${s.long}%` }} />
+                </div>
+                <span className="font-mono text-[9px] text-[#878E99] w-7 text-right">{s.long}%</span>
+              </div>
             </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
+      <p className={ui.note}>Ročno vpisane vrednosti – zamenjaj s tedenskim poročilom CFTC.</p>
     </div>
   );
 }

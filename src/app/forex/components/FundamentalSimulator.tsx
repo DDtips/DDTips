@@ -1,118 +1,115 @@
 "use client";
-import React, { useState, useEffect } from "react";
-import { TrendingUp, TrendingDown, Minus, ShieldAlert, Flame, Activity } from "lucide-react";
+import React, { useState } from "react";
+import { ui } from "./ui";
 
-export default function FundamentalSimulator() {
-  const [fedPolicy, setFedPolicy] = useState(0); 
-  const [usInflation, setUsInflation] = useState(0); 
-  const [nfp, setNfp] = useState(0);
-  const [geoRisk, setGeoRisk] = useState(0); 
+type Val = -1 | 0 | 1;
+type Opcija = { v: Val; text: string };
 
-  const [eurScore, setEurScore] = useState(0);
-  const [xauScore, setXauScore] = useState(0);
+const KONTROLE: { key: keyof Stanje; label: string; opcije: Opcija[] }[] = [
+  { key: "fed",  label: "Obresti Fed",        opcije: [{ v: 1, text: "Dvig" },   { v: 0, text: "Drži" },     { v: -1, text: "Niža" }] },
+  { key: "cpi",  label: "Inflacija ZDA",      opcije: [{ v: 1, text: "Raste" },  { v: 0, text: "Stabilna" }, { v: -1, text: "Pada" }] },
+  { key: "nfp",  label: "Trg dela (NFP)",     opcije: [{ v: 1, text: "Močan" },  { v: 0, text: "V skladu" }, { v: -1, text: "Šibek" }] },
+  { key: "geo",  label: "Geopolitično tveg.", opcije: [{ v: 1, text: "Visoko" }, { v: 0, text: "Nizko" }] },
+];
 
-  useEffect(() => {
-    let eur = 0; let xau = 0;
+interface Stanje { fed: Val; cpi: Val; nfp: Val; geo: Val }
+const ZACETNO: Stanje = { fed: 0, cpi: 0, nfp: 0, geo: 0 };
 
-    if (fedPolicy === 1) { eur -= 2; xau -= 2; } else if (fedPolicy === -1) { eur += 2; xau += 2; }
-    if (usInflation === 1) { eur -= 1; xau += 1; } else if (usInflation === -1) { eur += 1; xau -= 1; }
-    if (nfp === 1) { eur -= 1; xau -= 1; } else if (nfp === -1) { eur += 1; xau += 1; }
-    if (geoRisk === 1) { eur -= 2; xau += 3; } 
+/** Poenostavljen model: vpliv makro presenečenj na EUR/USD in zlato. */
+function izracun(s: Stanje) {
+  let eur = 0, xau = 0;
+  eur -= 2 * s.fed; xau -= 2 * s.fed;   // jastrebji Fed → močan USD, dražji oportunitetni strošek zlata
+  eur -= s.cpi;     xau += s.cpi;       // inflacija → Fed jastrebji (USD+), zlato kot zaščita
+  eur -= s.nfp;     xau -= s.nfp;       // močan trg dela → USD+
+  if (s.geo === 1) { eur -= 2; xau += 3; } // beg v varno: USD in zlato
+  return { eur, xau };
+}
 
-    setEurScore(eur); setXauScore(xau);
-  }, [fedPolicy, usInflation, nfp, geoRisk]);
+function ocena(score: number) {
+  if (score >= 2)  return { text: "MOČNO BULLISH", color: "#3DD68C", pct: 85 };
+  if (score > 0)   return { text: "BULLISH",       color: "#3DD68C", pct: 65 };
+  if (score <= -2) return { text: "MOČNO BEARISH", color: "#FF6B7E", pct: 15 };
+  if (score < 0)   return { text: "BEARISH",       color: "#FF6B7E", pct: 35 };
+  return { text: "NEVTRALNO", color: "#9AA3AE", pct: 50 };
+}
 
-  // Posodobljene ocene in teksti (točno kot na sliki)
-  const getStyle = (score: number) => {
-    if (score >= 2) return { text: "STRONG BULLISH (MOČNA RAST)", color: "text-emerald-400", bg: "bg-emerald-500", border: "border-emerald-500", glow: "shadow-[0_0_20px_rgba(16,185,129,0.15)]", pct: 85 };
-    if (score > 0) return { text: "BULLISH (RAST)", color: "text-emerald-400", bg: "bg-emerald-500", border: "border-emerald-500", glow: "shadow-[0_0_10px_rgba(16,185,129,0.1)]", pct: 65 };
-    if (score <= -2) return { text: "STRONG BEARISH (MOČAN PADEC)", color: "text-rose-400", bg: "bg-rose-500", border: "border-rose-500", glow: "shadow-[0_0_20px_rgba(244,63,94,0.15)]", pct: 15 };
-    if (score < 0) return { text: "BEARISH (PADEC)", color: "text-rose-400", bg: "bg-rose-500", border: "border-rose-500", glow: "shadow-[0_0_10px_rgba(244,63,94,0.1)]", pct: 35 };
-    return { text: "NEUTRAL (NEVTRALNO)", color: "text-zinc-400", bg: "bg-zinc-500", border: "border-zinc-500", glow: "", pct: 50 };
-  };
-
-  const eur = getStyle(eurScore); 
-  const xau = getStyle(xauScore);
-
-  const CustomToggle = ({ label, value, setter, icon1: I1, icon2: I2, icon3: I3, t1, t2, t3 }: any) => (
-    <div className="flex flex-col gap-2">
-      <span className="text-[10px] text-zinc-500 uppercase font-bold tracking-widest">{label}</span>
-      <div className="flex bg-[#0b0e14] rounded-lg border border-white/5 p-1 w-full">
-        {t1 && <button onClick={() => setter(1)} className={`flex-1 flex flex-col items-center gap-1 py-2 rounded-md transition-all ${value === 1 ? 'bg-zinc-800 text-white shadow-md' : 'text-zinc-600 hover:text-zinc-400'}`}><I1 className="w-3.5 h-3.5"/><span className="text-[9px] font-bold uppercase">{t1}</span></button>}
-        {t2 && <button onClick={() => setter(0)} className={`flex-1 flex flex-col items-center gap-1 py-2 rounded-md transition-all ${value === 0 ? 'bg-zinc-800 text-white shadow-md' : 'text-zinc-600 hover:text-zinc-400'}`}><I2 className="w-3.5 h-3.5"/><span className="text-[9px] font-bold uppercase">{t2}</span></button>}
-        {t3 && <button onClick={() => setter(-1)} className={`flex-1 flex flex-col items-center gap-1 py-2 rounded-md transition-all ${value === -1 ? 'bg-zinc-800 text-white shadow-md' : 'text-zinc-600 hover:text-zinc-400'}`}><I3 className="w-3.5 h-3.5"/><span className="text-[9px] font-bold uppercase">{t3}</span></button>}
+function Preklop({ label, opcije, value, onChange }: { label: string; opcije: Opcija[]; value: Val; onChange: (v: Val) => void }) {
+  return (
+    <div className="flex flex-col gap-1.5">
+      <span className={ui.label}>{label}</span>
+      <div className="flex bg-[#0E0F11] rounded-lg border border-white/[0.06] p-0.5">
+        {opcije.map((o) => (
+          <button
+            key={o.v}
+            onClick={() => onChange(o.v)}
+            className={`flex-1 py-1.5 rounded-md text-[10px] font-bold transition-colors ${
+              value === o.v ? "bg-[#22262C] text-[#E8EAEC]" : "text-[#5C6470] hover:text-[#C6CAD1]"
+            }`}
+          >
+            {o.text}
+          </button>
+        ))}
       </div>
     </div>
   );
+}
+
+function Rezultat({ naslov, simbol, score }: { naslov: string; simbol: string; score: number }) {
+  const o = ocena(score);
+  return (
+    <div className={`${ui.inner} p-5 flex flex-col items-center gap-4`} style={{ borderTop: `3px solid ${o.color}` }}>
+      <div className="flex items-baseline gap-2">
+        <span className="font-mono text-[22px] text-[#E8EAEC]">{simbol}</span>
+        <span className="text-[13px] font-bold text-[#E8EAEC]">{naslov}</span>
+      </div>
+      <div className="w-[85%] h-[4px] bg-[#22262C] rounded-full relative">
+        <div className="absolute left-1/2 top-0 w-[1px] h-full bg-[#3A4048]" />
+        <div
+          className="absolute top-1/2 -translate-y-1/2 w-3.5 h-3.5 rounded-full transition-all duration-500"
+          style={{ left: `calc(${o.pct}% - 7px)`, background: o.color }}
+        />
+      </div>
+      <span className="font-mono text-[10px] font-bold tracking-[0.14em] px-3 py-1 rounded border" style={{ color: o.color, borderColor: `${o.color}55` }}>
+        {o.text} <span className="text-[#5C6470]">({score > 0 ? "+" : ""}{score})</span>
+      </span>
+    </div>
+  );
+}
+
+export default function FundamentalSimulator() {
+  const [s, setS] = useState<Stanje>(ZACETNO);
+  const { eur, xau } = izracun(s);
 
   return (
-    <div className="p-6 md:p-8 rounded-2xl bg-[#121316] border border-white/5 w-full h-full flex flex-col relative overflow-hidden">
-      
-      <div className="flex justify-between items-center mb-8">
+    <div className={`${ui.panel} flex flex-col gap-5 h-full`}>
+      <div className="flex items-start justify-between gap-3">
         <div>
-            <h2 className="text-base font-black text-white tracking-wide flex items-center gap-2">
-                Prototip: Fundamentalni Algoritem
-            </h2>
+          <h3 className={ui.title}>Kaj-če simulator</h3>
+          <p className={ui.sub}>Izberi makro presenečenje in poglej smer EUR/USD in zlata · poenostavljen učni model</p>
         </div>
-        <button onClick={() => { setFedPolicy(0); setUsInflation(0); setNfp(0); setGeoRisk(0); }}
-          className="text-[10px] font-bold text-zinc-500 hover:text-white uppercase tracking-wider transition-colors border border-white/5 px-3 py-1.5 rounded-lg bg-white/5">
+        <button
+          onClick={() => setS(ZACETNO)}
+          className="text-[10px] font-bold text-[#878E99] hover:text-[#E8EAEC] border border-white/[0.08] px-3 py-1.5 rounded-lg transition-colors"
+        >
           Ponastavi
         </button>
       </div>
 
-      {/* Velike kartice točno kot na sliki */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-        
-        {/* EUR / USD Kartica */}
-        <div className={`relative p-8 rounded-2xl bg-[#1a1b20] border-t-4 ${eur.border} ${eur.glow} transition-all duration-500 flex flex-col items-center justify-center min-h-[260px]`}>
-            <h3 className="text-xl font-bold text-white mb-6">EUR / USD</h3>
-            <div className="text-6xl text-white mb-10 font-light drop-shadow-lg">€</div>
-            
-            {/* Progress line + thumb */}
-            <div className="w-[80%] h-1 bg-zinc-700 rounded-full relative mb-6">
-                <div 
-                    className={`absolute top-1/2 -translate-y-1/2 w-4 h-4 rounded-full ${eur.bg} transition-all duration-700 ease-out shadow-lg`} 
-                    style={{ left: `calc(${eur.pct}% - 8px)` }} 
-                />
-            </div>
-            
-            <div className={`px-4 py-1.5 rounded-full border ${eur.border} ${eur.color} text-[10px] font-bold tracking-widest uppercase bg-[#121316]`}>
-                {eur.text}
-            </div>
-        </div>
-
-        {/* Zlato Kartica */}
-        <div className={`relative p-8 rounded-2xl bg-[#1a1b20] border-t-4 ${xau.border} ${xau.glow} transition-all duration-500 flex flex-col items-center justify-center min-h-[260px]`}>
-            <h3 className="text-xl font-bold text-white mb-6">Zlato (XAU/USD)</h3>
-            <div className="text-6xl text-white mb-10 font-light drop-shadow-lg flex items-center justify-center">
-                💵
-            </div>
-            
-            {/* Progress line + thumb */}
-            <div className="w-[80%] h-1 bg-zinc-700 rounded-full relative mb-6">
-                <div 
-                    className={`absolute top-1/2 -translate-y-1/2 w-4 h-4 rounded-full ${xau.bg} transition-all duration-700 ease-out shadow-lg`} 
-                    style={{ left: `calc(${xau.pct}% - 8px)` }} 
-                />
-            </div>
-            
-            <div className={`px-4 py-1.5 rounded-full border ${xau.border} ${xau.color} text-[10px] font-bold tracking-widest uppercase bg-[#121316]`}>
-                {xau.text}
-            </div>
-        </div>
-
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <Rezultat naslov="EUR/USD" simbol="€" score={eur} />
+        <Rezultat naslov="Zlato (XAU/USD)" simbol="Au" score={xau} />
       </div>
 
-      <p className="text-center text-zinc-500 text-xs mb-6 font-medium">
-        Prilagodite makro pogoje spodaj, da posodobite analizo.
-      </p>
-
-      {/* Kontrole z ikonami */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-auto">
-        <CustomToggle label="Obresti FED" value={fedPolicy} setter={setFedPolicy} icon1={TrendingUp} t1="Dvig" icon2={Minus} t2="Drži" icon3={TrendingDown} t3="Niža" />
-        <CustomToggle label="Inflacija" value={usInflation} setter={setUsInflation} icon1={Flame} t1="Raste" icon2={Minus} t2="Stabilna" icon3={TrendingDown} t3="Pada" />
-        <CustomToggle label="Trg Dela (NFP)" value={nfp} setter={setNfp} icon1={TrendingUp} t1="Močan" icon2={Minus} t2="V Skladu" icon3={TrendingDown} t3="Šibek" />
-        <CustomToggle label="Geopolitično Tveg." value={geoRisk} setter={setGeoRisk} icon1={ShieldAlert} t1="Visoko" icon2={Activity} t2="Nizko" />
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-auto">
+        {KONTROLE.map((k) => (
+          <Preklop
+            key={k.key}
+            label={k.label}
+            opcije={k.opcije}
+            value={s[k.key]}
+            onChange={(v) => setS((prev) => ({ ...prev, [k.key]: v }))}
+          />
+        ))}
       </div>
     </div>
   );

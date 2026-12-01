@@ -56,10 +56,15 @@ export function parseValue(value: string): number | null {
 }
 
 export function calcYoYChange(observations: FredObservation[]): number | null {
-  if (!observations || observations.length < 13) return null;
+  if (!observations || observations.length < 2) return null;
   
+  // poišči opazovanje ≈ 1 leto pred zadnjim (po datumu, ne po indeksu – četrtletne serije!)
   const latest = parseValue(observations[0].value);
-  const yearAgo = parseValue(observations[12].value);
+  const target = new Date(observations[0].date);
+  target.setFullYear(target.getFullYear() - 1);
+  const ref = observations.find((o) => new Date(o.date) <= target);
+  if (!ref) return null;
+  const yearAgo = parseValue(ref.value);
   
   if (latest === null || yearAgo === null || yearAgo === 0) return null;
   

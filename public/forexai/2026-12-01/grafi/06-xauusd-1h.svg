@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 768" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><marker id="a_sell" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef5350"/></marker><marker id="a_buy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#26a69a"/></marker><marker id="a_neutral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9598a1"/></marker><marker id="a_target" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff9800"/></marker><marker id="a_info" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b8cff"/></marker><marker id="a_pullback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffb74d"/></marker><marker id="a_obrat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ba68c8"/></marker><marker id="a_alternativni" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9598a1"/></marker></defs>
+<rect width="1200" height="768" fill="#131722"/>
+<line x1="12" y1="628.0" x2="1095" y2="628.0" stroke="#1e222d"/>
+<text x="1103" y="632.0" fill="#787b86" font-size="12">3.407</text>
+<line x1="12" y1="558.2" x2="1095" y2="558.2" stroke="#1e222d"/>
+<text x="1103" y="562.2" fill="#787b86" font-size="12">3.448</text>
+<line x1="12" y1="488.5" x2="1095" y2="488.5" stroke="#1e222d"/>
+<text x="1103" y="492.5" fill="#787b86" font-size="12">3.489</text>
+<line x1="12" y1="418.8" x2="1095" y2="418.8" stroke="#1e222d"/>
+<text x="1103" y="422.8" fill="#787b86" font-size="12">3.530</text>
+<line x1="12" y1="349.0" x2="1095" y2="349.0" stroke="#1e222d"/>
+<text x="1103" y="353.0" fill="#787b86" font-size="12">3.571</text>
+<line x1="12" y1="279.2" x2="1095" y2="279.2" stroke="#1e222d"/>
+<text x="1103" y="283.2" fill="#787b86" font-size="12">3.612</text>
+<line x1="12" y1="209.5" x2="1095" y2="209.5" stroke="#1e222d"/>
+<text x="1103" y="213.5" fill="#787b86" font-size="12">3.653</text>
+<line x1="12" y1="139.8" x2="1095" y2="139.8" stroke="#1e222d"/>
+<text x="1103" y="143.8" fill="#787b86" font-size="12">3.694</text>
+<line x1="12" y1="70.0" x2="1095" y2="70.0" stroke="#1e222d"/>
+<text x="1103" y="74.0" fill="#787b86" font-size="12">3.735</text>
+<text x="16" y="28" fill="#d1d4dc" font-size="19" font-weight="700">Intraday zlato SPOT – azijski lov na stope pod 3.609</text>
+<text x="16" y="50" fill="#787b86" font-size="13">XAU/USD · SPOT · 1H · projekcija do 1. 12. 2026 · čas na osi: slovenski</text>
+<line x1="15.9" y1="70" x2="15.9" y2="628" stroke="#1e222d"/>
+<text x="15.9" y="645" fill="#787b86" font-size="12" text-anchor="middle">24. 11. 09:00</text>
+<line x1="117.9" y1="70" x2="117.9" y2="628" stroke="#1e222d"/>
+<text x="117.9" y="645" fill="#787b86" font-size="12" text-anchor="middle">24. 11. 22:00</text>
+<line x1="220.0" y1="70" x2="220.0" y2="628" stroke="#1e222d"/>
+<text x="220.0" y="645" fill="#787b86" font-size="12" text-anchor="middle">25. 11. 11:00</text>
+<line x1="322.0" y1="70" x2="322.0" y2="628" stroke="#1e222d"/>
+<text x="322.0" y="645" fill="#787b86" font-size="12" text-anchor="middle">26. 11.</text>
+<line x1="424.0" y1="70" x2="424.0" y2="628" stroke="#1e222d"/>
+<text x="424.0" y="645" fill="#787b86" font-size="12" text-anchor="middle">26. 11. 13:00</text>
+<line x1="526.0" y1="70" x2="526.0" y2="628" stroke="#1e222d"/>
+<text x="526.0" y="645" fill="#787b86" font-size="12" text-anchor="middle">27. 11. 02:00</text>
+<line x1="628.1" y1="70" x2="628.1" y2="628" stroke="#1e222d"/>
+<text x="628.1" y="645" fill="#787b86" font-size="12" text-anchor="middle">27. 11. 15:00</text>
+<line x1="730.1" y1="70" x2="730.1" y2="628" stroke="#1e222d"/>
+<text x="730.1" y="645" fill="#787b86" font-size="12" text-anchor="middle">30. 11. 02:00</text>
+<line x1="832.1" y1="70" x2="832.1" y2="628" stroke="#1e222d"/>
+<text x="832.1" y="645" fill="#787b86" font-size="12" text-anchor="middle">30. 11. 15:00</text>
+<line x1="934.1" y1="70" x2="934.1" y2="628" stroke="#1e222d"/>
+<text x="934.1" y="645" fill="#787b86" font-size="12" text-anchor="middle">1. 12. 04:00</text>
+<line x1="1036.1" y1="70" x2="1036.1" y2="628" stroke="#1e222d"/>
+<text x="1036.1" y="645" fill="#787b86" font-size="12" text-anchor="middle">1. 12. 17:00</text>
+<text x="554" y="373" fill="#fff" fill-opacity="0.05" font-size="76" font-weight="700" text-anchor="middle">XAUUSD · 1H</text>
+<line x1="989.1" y1="70" x2="989.1" y2="628" stroke="#5b8cff" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<text x="992.1" y="622" fill="#8fb0ff" font-size="11" transform="rotate(-90 992.1 622)">11:00 HICP</text>
+<line x1="1028.3" y1="70" x2="1028.3" y2="628" stroke="#5b8cff" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<text x="1031.3" y="622" fill="#8fb0ff" font-size="11" transform="rotate(-90 1031.3 622)">16:00 ISM cene</text>
+<rect x="325.9" y="127.9" width="769.1" height="27.2" fill="#ef5350" fill-opacity="0.13" stroke="#ef5350" stroke-width="1.2"/>
+<text x="1089.0" y="121.9" fill="#ef5350" font-size="13" font-weight="600" text-anchor="end">Prodajna cona · 3.685–3.701</text>
+<line x1="12" y1="226.6" x2="1095" y2="226.6" stroke="#9598a1" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="20" y="220.6" fill="#9598a1" font-size="13" font-weight="600">Azijski vrh · 3.643</text>
+<line x1="12" y1="284.5" x2="1095" y2="284.5" stroke="#ff9800" stroke-width="1.4"/>
+<text x="20" y="278.5" fill="#ff9800" font-size="13" font-weight="600">Dno 30. 11. · 3.609</text>
+<line x1="12" y1="318.5" x2="1095" y2="318.5" stroke="#26a69a" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="20" y="312.5" fill="#26a69a" font-size="13" font-weight="600">Azijsko dno (lov na stope) · 3.589</text>
+<line x1="12" y1="127.9" x2="1095" y2="127.9" stroke="#e0e0e0" stroke-width="1.2" stroke-dasharray="2 3"/>
+<text x="20" y="121.9" fill="#e0e0e0" font-size="12">TEHNIČNA razveljavitev (1H zaprtje nad – odboj se razširi) · 3.701</text>
+<polyline points="949.8,237.3 1004.8,248.7 1044.0,284.5" fill="none" stroke="#ef5350" stroke-width="2.6" marker-end="url(#a_sell)"/>
+<polyline points="949.8,237.3 1012.6,214.7 1044.0,146.7" fill="none" stroke="#9598a1" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#a_alternativni)"/>
+<line x1="15.9" y1="249.5" x2="15.9" y2="286.8" stroke="#ef5350"/>
+<rect x="13.5" y="262.3" width="4.9" height="3.3" fill="#ef5350"/>
+<line x1="23.8" y1="254.5" x2="23.8" y2="273.2" stroke="#26a69a"/>
+<rect x="21.3" y="262.8" width="4.9" height="2.3" fill="#26a69a"/>
+<line x1="31.6" y1="253.0" x2="31.6" y2="269.6" stroke="#26a69a"/>
+<rect x="29.2" y="253.9" width="4.9" height="9.0" fill="#26a69a"/>
+<line x1="39.5" y1="237.7" x2="39.5" y2="261.9" stroke="#26a69a"/>
+<rect x="37.0" y="240.7" width="4.9" height="14.8" fill="#26a69a"/>
+<line x1="47.3" y1="221.2" x2="47.3" y2="263.6" stroke="#26a69a"/>
+<rect x="44.9" y="227.2" width="4.9" height="12.9" fill="#26a69a"/>
+<line x1="55.2" y1="226.3" x2="55.2" y2="274.1" stroke="#ef5350"/>
+<rect x="52.7" y="227.7" width="4.9" height="44.8" fill="#ef5350"/>
+<line x1="63.0" y1="244.4" x2="63.0" y2="279.9" stroke="#26a69a"/>
+<rect x="60.6" y="258.0" width="4.9" height="14.2" fill="#26a69a"/>
+<line x1="70.9" y1="258.2" x2="70.9" y2="355.3" stroke="#ef5350"/>
+<rect x="68.4" y="258.9" width="4.9" height="96.0" fill="#ef5350"/>
+<line x1="78.7" y1="340.3" x2="78.7" y2="366.5" stroke="#ef5350"/>
+<rect x="76.3" y="354.3" width="4.9" height="4.8" fill="#ef5350"/>
+<line x1="86.6" y1="342.6" x2="86.6" y2="364.6" stroke="#26a69a"/>
+<rect x="84.1" y="356.2" width="4.9" height="2.6" fill="#26a69a"/>
+<line x1="94.4" y1="353.8" x2="94.4" y2="377.9" stroke="#ef5350"/>
+<rect x="92.0" y="357.0" width="4.9" height="18.0" fill="#ef5350"/>
+<line x1="102.2" y1="360.9" x2="102.2" y2="376.5" stroke="#26a69a"/>
+<rect x="99.8" y="374.2" width="4.9" height="1.0" fill="#26a69a"/>
+<line x1="110.1" y1="371.3" x2="110.1" y2="389.7" stroke="#ef5350"/>
+<rect x="107.7" y="375.1" width="4.9" height="5.0" fill="#ef5350"/>
+<line x1="117.9" y1="373.9" x2="117.9" y2="385.0" stroke="#26a69a"/>
+<rect x="115.5" y="374.2" width="4.9" height="5.4" fill="#26a69a"/>
+<line x1="125.8" y1="371.0" x2="125.8" y2="375.7" stroke="#26a69a"/>
+<rect x="123.4" y="371.5" width="4.9" height="3.2" fill="#26a69a"/>
+<line x1="133.6" y1="353.1" x2="133.6" y2="386.7" stroke="#ef5350"/>
+<rect x="131.2" y="372.3" width="4.9" height="11.9" fill="#ef5350"/>
+<line x1="141.5" y1="371.5" x2="141.5" y2="405.4" stroke="#26a69a"/>
+<rect x="139.1" y="380.8" width="4.9" height="3.2" fill="#26a69a"/>
+<line x1="149.3" y1="376.1" x2="149.3" y2="411.8" stroke="#ef5350"/>
+<rect x="146.9" y="376.1" width="4.9" height="13.0" fill="#ef5350"/>
+<line x1="157.2" y1="341.2" x2="157.2" y2="391.0" stroke="#26a69a"/>
+<rect x="154.8" y="380.3" width="4.9" height="7.7" fill="#26a69a"/>
+<line x1="165.0" y1="367.4" x2="165.0" y2="388.7" stroke="#ef5350"/>
+<rect x="162.6" y="379.3" width="4.9" height="8.0" fill="#ef5350"/>
+<line x1="172.9" y1="371.7" x2="172.9" y2="398.0" stroke="#26a69a"/>
+<rect x="170.4" y="384.3" width="4.9" height="3.2" fill="#26a69a"/>
+<line x1="180.7" y1="384.7" x2="180.7" y2="432.3" stroke="#ef5350"/>
+<rect x="178.3" y="384.7" width="4.9" height="42.3" fill="#ef5350"/>
+<line x1="188.6" y1="419.4" x2="188.6" y2="448.8" stroke="#ef5350"/>
+<rect x="186.1" y="427.7" width="4.9" height="20.4" fill="#ef5350"/>
+<line x1="196.4" y1="418.1" x2="196.4" y2="447.5" stroke="#26a69a"/>
+<rect x="194.0" y="426.5" width="4.9" height="21.0" fill="#26a69a"/>
+<line x1="204.3" y1="402.5" x2="204.3" y2="440.7" stroke="#26a69a"/>
+<rect x="201.8" y="411.6" width="4.9" height="15.1" fill="#26a69a"/>
+<line x1="212.1" y1="407.5" x2="212.1" y2="429.9" stroke="#ef5350"/>
+<rect x="209.7" y="412.3" width="4.9" height="7.5" fill="#ef5350"/>
+<line x1="220.0" y1="405.5" x2="220.0" y2="423.0" stroke="#26a69a"/>
+<rect x="217.5" y="417.6" width="4.9" height="2.4" fill="#26a69a"/>
+<line x1="227.8" y1="414.5" x2="227.8" y2="483.5" stroke="#ef5350"/>
+<rect x="225.4" y="416.7" width="4.9" height="57.3" fill="#ef5350"/>
+<line x1="235.7" y1="419.3" x2="235.7" y2="496.3" stroke="#26a69a"/>
+<rect x="233.2" y="434.1" width="4.9" height="17.1" fill="#26a69a"/>
+<line x1="243.5" y1="432.5" x2="243.5" y2="528.7" stroke="#ef5350"/>
+<rect x="241.1" y="435.7" width="4.9" height="90.3" fill="#ef5350"/>
+<line x1="251.4" y1="488.3" x2="251.4" y2="543.8" stroke="#ef5350"/>
+<rect x="248.9" y="521.5" width="4.9" height="1.9" fill="#ef5350"/>
+<line x1="259.2" y1="514.1" x2="259.2" y2="595.0" stroke="#ef5350"/>
+<rect x="256.8" y="526.9" width="4.9" height="26.9" fill="#ef5350"/>
+<line x1="267.1" y1="526.1" x2="267.1" y2="564.6" stroke="#26a69a"/>
+<rect x="264.6" y="527.5" width="4.9" height="29.9" fill="#26a69a"/>
+<line x1="274.9" y1="430.8" x2="274.9" y2="530.3" stroke="#26a69a"/>
+<rect x="272.5" y="441.7" width="4.9" height="88.1" fill="#26a69a"/>
+<line x1="282.8" y1="383.6" x2="282.8" y2="447.2" stroke="#26a69a"/>
+<rect x="280.3" y="401.8" width="4.9" height="37.2" fill="#26a69a"/>
+<line x1="290.6" y1="370.4" x2="290.6" y2="408.5" stroke="#26a69a"/>
+<rect x="288.2" y="389.0" width="4.9" height="10.9" fill="#26a69a"/>
+<line x1="298.4" y1="321.3" x2="298.4" y2="389.5" stroke="#26a69a"/>
+<rect x="296.0" y="343.9" width="4.9" height="45.6" fill="#26a69a"/>
+<line x1="306.3" y1="317.6" x2="306.3" y2="353.3" stroke="#26a69a"/>
+<rect x="303.9" y="318.1" width="4.9" height="23.0" fill="#26a69a"/>
+<line x1="314.1" y1="317.0" x2="314.1" y2="319.0" stroke="#26a69a"/>
+<rect x="311.7" y="317.5" width="4.9" height="1.6" fill="#26a69a"/>
+<line x1="322.0" y1="316.6" x2="322.0" y2="351.0" stroke="#ef5350"/>
+<rect x="319.6" y="317.6" width="4.9" height="20.3" fill="#ef5350"/>
+<line x1="329.8" y1="331.6" x2="329.8" y2="370.9" stroke="#ef5350"/>
+<rect x="327.4" y="336.0" width="4.9" height="29.2" fill="#ef5350"/>
+<line x1="337.7" y1="324.0" x2="337.7" y2="391.3" stroke="#26a69a"/>
+<rect x="335.3" y="359.3" width="4.9" height="9.7" fill="#26a69a"/>
+<line x1="345.5" y1="288.8" x2="345.5" y2="358.4" stroke="#26a69a"/>
+<rect x="343.1" y="315.3" width="4.9" height="43.1" fill="#26a69a"/>
+<line x1="353.4" y1="317.2" x2="353.4" y2="342.5" stroke="#ef5350"/>
+<rect x="350.9" y="317.5" width="4.9" height="22.3" fill="#ef5350"/>
+<line x1="361.2" y1="298.8" x2="361.2" y2="340.8" stroke="#26a69a"/>
+<rect x="358.8" y="309.4" width="4.9" height="30.5" fill="#26a69a"/>
+<line x1="369.1" y1="293.7" x2="369.1" y2="336.5" stroke="#ef5350"/>
+<rect x="366.6" y="309.2" width="4.9" height="25.5" fill="#ef5350"/>
+<line x1="376.9" y1="329.0" x2="376.9" y2="364.6" stroke="#ef5350"/>
+<rect x="374.5" y="334.0" width="4.9" height="18.4" fill="#ef5350"/>
+<line x1="384.8" y1="341.8" x2="384.8" y2="362.4" stroke="#ef5350"/>
+<rect x="382.3" y="352.8" width="4.9" height="5.5" fill="#ef5350"/>
+<line x1="392.6" y1="341.6" x2="392.6" y2="364.0" stroke="#26a69a"/>
+<rect x="390.2" y="345.0" width="4.9" height="11.9" fill="#26a69a"/>
+<line x1="400.5" y1="338.7" x2="400.5" y2="352.0" stroke="#ef5350"/>
+<rect x="398.0" y="344.4" width="4.9" height="1.0" fill="#ef5350"/>
+<line x1="408.3" y1="343.7" x2="408.3" y2="381.6" stroke="#ef5350"/>
+<rect x="405.9" y="344.6" width="4.9" height="30.1" fill="#ef5350"/>
+<line x1="416.2" y1="349.7" x2="416.2" y2="376.2" stroke="#26a69a"/>
+<rect x="413.7" y="354.3" width="4.9" height="20.3" fill="#26a69a"/>
+<line x1="424.0" y1="342.5" x2="424.0" y2="361.6" stroke="#ef5350"/>
+<rect x="421.6" y="352.8" width="4.9" height="4.8" fill="#ef5350"/>
+<line x1="431.9" y1="341.8" x2="431.9" y2="362.6" stroke="#26a69a"/>
+<rect x="429.4" y="345.8" width="4.9" height="12.3" fill="#26a69a"/>
+<line x1="439.7" y1="324.4" x2="439.7" y2="351.4" stroke="#26a69a"/>
+<rect x="437.3" y="330.9" width="4.9" height="15.9" fill="#26a69a"/>
+<line x1="447.6" y1="331.4" x2="447.6" y2="351.2" stroke="#ef5350"/>
+<rect x="445.1" y="331.4" width="4.9" height="14.6" fill="#ef5350"/>
+<line x1="455.4" y1="337.5" x2="455.4" y2="351.0" stroke="#ef5350"/>
+<rect x="453.0" y="346.6" width="4.9" height="1.0" fill="#ef5350"/>
+<line x1="463.2" y1="346.8" x2="463.2" y2="359.1" stroke="#ef5350"/>
+<rect x="460.8" y="348.1" width="4.9" height="6.9" fill="#ef5350"/>
+<line x1="471.1" y1="351.2" x2="471.1" y2="357.9" stroke="#26a69a"/>
+<rect x="468.7" y="353.9" width="4.9" height="1.0" fill="#26a69a"/>
+<line x1="478.9" y1="352.6" x2="478.9" y2="358.3" stroke="#ef5350"/>
+<rect x="476.5" y="353.8" width="4.9" height="1.3" fill="#ef5350"/>
+<line x1="486.8" y1="354.8" x2="486.8" y2="355.5" stroke="#26a69a"/>
+<rect x="484.4" y="354.9" width="4.9" height="1.0" fill="#26a69a"/>
+<line x1="494.6" y1="354.9" x2="494.6" y2="355.7" stroke="#ef5350"/>
+<rect x="492.2" y="355.1" width="4.9" height="1.0" fill="#ef5350"/>
+<line x1="502.5" y1="354.3" x2="502.5" y2="355.7" stroke="#ef5350"/>
+<rect x="500.1" y="355.2" width="4.9" height="1.0" fill="#ef5350"/>
+<line x1="510.3" y1="351.6" x2="510.3" y2="361.8" stroke="#26a69a"/>
+<rect x="507.9" y="353.8" width="4.9" height="1.6" fill="#26a69a"/>
+<line x1="518.2" y1="343.8" x2="518.2" y2="370.6" stroke="#ef5350"/>
+<rect x="515.8" y="354.1" width="4.9" height="10.3" fill="#ef5350"/>
+<line x1="526.0" y1="312.8" x2="526.0" y2="374.5" stroke="#26a69a"/>
+<rect x="523.6" y="314.3" width="4.9" height="51.2" fill="#26a69a"/>
+<line x1="533.9" y1="240.4" x2="533.9" y2="316.2" stroke="#26a69a"/>
+<rect x="531.4" y="261.0" width="4.9" height="55.2" fill="#26a69a"/>
+<line x1="541.7" y1="233.8" x2="541.7" y2="264.0" stroke="#26a69a"/>
+<rect x="539.3" y="248.8" width="4.9" height="11.3" fill="#26a69a"/>
+<line x1="549.6" y1="235.0" x2="549.6" y2="253.6" stroke="#26a69a"/>
+<rect x="547.1" y="243.8" width="4.9" height="5.4" fill="#26a69a"/>
+<line x1="557.4" y1="187.3" x2="557.4" y2="244.0" stroke="#26a69a"/>
+<rect x="555.0" y="228.4" width="4.9" height="15.5" fill="#26a69a"/>
+<line x1="565.3" y1="204.7" x2="565.3" y2="233.1" stroke="#26a69a"/>
+<rect x="562.8" y="207.7" width="4.9" height="22.2" fill="#26a69a"/>
+<line x1="573.1" y1="186.3" x2="573.1" y2="207.8" stroke="#26a69a"/>
+<rect x="570.7" y="197.1" width="4.9" height="10.7" fill="#26a69a"/>
+<line x1="581.0" y1="163.2" x2="581.0" y2="199.4" stroke="#26a69a"/>
+<rect x="578.5" y="167.3" width="4.9" height="27.9" fill="#26a69a"/>
+<line x1="588.8" y1="155.4" x2="588.8" y2="177.5" stroke="#ef5350"/>
+<rect x="586.4" y="167.2" width="4.9" height="7.7" fill="#ef5350"/>
+<line x1="596.7" y1="163.5" x2="596.7" y2="182.5" stroke="#26a69a"/>
+<rect x="594.2" y="164.9" width="4.9" height="11.3" fill="#26a69a"/>
+<line x1="604.5" y1="164.2" x2="604.5" y2="185.0" stroke="#ef5350"/>
+<rect x="602.1" y="164.2" width="4.9" height="10.9" fill="#ef5350"/>
+<line x1="612.4" y1="171.1" x2="612.4" y2="191.3" stroke="#ef5350"/>
+<rect x="609.9" y="177.9" width="4.9" height="4.8" fill="#ef5350"/>
+<line x1="620.2" y1="179.5" x2="620.2" y2="228.2" stroke="#ef5350"/>
+<rect x="617.8" y="183.4" width="4.9" height="38.3" fill="#ef5350"/>
+<line x1="628.1" y1="219.9" x2="628.1" y2="258.6" stroke="#ef5350"/>
+<rect x="625.6" y="219.9" width="4.9" height="15.2" fill="#ef5350"/>
+<line x1="635.9" y1="232.3" x2="635.9" y2="270.6" stroke="#ef5350"/>
+<rect x="633.5" y="232.3" width="4.9" height="18.3" fill="#ef5350"/>
+<line x1="643.8" y1="235.0" x2="643.8" y2="267.5" stroke="#26a69a"/>
+<rect x="641.3" y="239.4" width="4.9" height="12.7" fill="#26a69a"/>
+<line x1="651.6" y1="217.1" x2="651.6" y2="249.3" stroke="#26a69a"/>
+<rect x="649.2" y="218.8" width="4.9" height="19.8" fill="#26a69a"/>
+<line x1="659.4" y1="202.6" x2="659.4" y2="235.1" stroke="#ef5350"/>
+<rect x="657.0" y="221.6" width="4.9" height="6.2" fill="#ef5350"/>
+<line x1="667.3" y1="206.5" x2="667.3" y2="232.9" stroke="#26a69a"/>
+<rect x="664.9" y="207.2" width="4.9" height="21.0" fill="#26a69a"/>
+<line x1="675.1" y1="206.7" x2="675.1" y2="207.6" stroke="#26a69a"/>
+<rect x="672.7" y="207.1" width="4.9" height="1.0" fill="#26a69a"/>
+<line x1="683.0" y1="206.7" x2="683.0" y2="207.6" stroke="#ef5350"/>
+<rect x="680.6" y="207.1" width="4.9" height="1.0" fill="#ef5350"/>
+<line x1="690.8" y1="205.6" x2="690.8" y2="207.6" stroke="#26a69a"/>
+<rect x="688.4" y="207.1" width="4.9" height="1.0" fill="#26a69a"/>
+<line x1="698.7" y1="206.8" x2="698.7" y2="207.2" stroke="#ef5350"/>
+<rect x="696.3" y="207.1" width="4.9" height="1.0" fill="#ef5350"/>
+<line x1="706.5" y1="206.1" x2="706.5" y2="207.4" stroke="#ef5350"/>
+<rect x="704.1" y="206.8" width="4.9" height="1.0" fill="#ef5350"/>
+<line x1="714.4" y1="122.9" x2="714.4" y2="219.6" stroke="#26a69a"/>
+<rect x="711.9" y="140.6" width="4.9" height="66.5" fill="#26a69a"/>
+<line x1="722.2" y1="136.8" x2="722.2" y2="182.5" stroke="#ef5350"/>
+<rect x="719.8" y="143.0" width="4.9" height="4.0" fill="#ef5350"/>
+<line x1="730.1" y1="128.0" x2="730.1" y2="180.0" stroke="#ef5350"/>
+<rect x="727.6" y="151.8" width="4.9" height="27.0" fill="#ef5350"/>
+<line x1="737.9" y1="170.9" x2="737.9" y2="198.7" stroke="#ef5350"/>
+<rect x="735.5" y="178.3" width="4.9" height="5.5" fill="#ef5350"/>
+<line x1="745.8" y1="168.1" x2="745.8" y2="195.6" stroke="#ef5350"/>
+<rect x="743.3" y="183.6" width="4.9" height="11.4" fill="#ef5350"/>
+<line x1="753.6" y1="171.0" x2="753.6" y2="193.5" stroke="#26a69a"/>
+<rect x="751.2" y="174.4" width="4.9" height="19.0" fill="#26a69a"/>
+<line x1="761.5" y1="168.7" x2="761.5" y2="218.1" stroke="#ef5350"/>
+<rect x="759.0" y="175.2" width="4.9" height="21.7" fill="#ef5350"/>
+<line x1="769.3" y1="174.0" x2="769.3" y2="209.9" stroke="#ef5350"/>
+<rect x="766.9" y="199.6" width="4.9" height="1.0" fill="#ef5350"/>
+<line x1="777.2" y1="186.6" x2="777.2" y2="208.5" stroke="#ef5350"/>
+<rect x="774.7" y="199.8" width="4.9" height="7.1" fill="#ef5350"/>
+<line x1="785.0" y1="191.3" x2="785.0" y2="219.3" stroke="#26a69a"/>
+<rect x="782.6" y="206.5" width="4.9" height="1.0" fill="#26a69a"/>
+<line x1="792.9" y1="200.8" x2="792.9" y2="215.6" stroke="#ef5350"/>
+<rect x="790.4" y="207.1" width="4.9" height="6.3" fill="#ef5350"/>
+<line x1="800.7" y1="193.3" x2="800.7" y2="213.5" stroke="#26a69a"/>
+<rect x="798.3" y="194.1" width="4.9" height="18.9" fill="#26a69a"/>
+<line x1="808.6" y1="187.8" x2="808.6" y2="212.4" stroke="#ef5350"/>
+<rect x="806.1" y="194.5" width="4.9" height="17.5" fill="#ef5350"/>
+<line x1="816.4" y1="208.2" x2="816.4" y2="230.5" stroke="#ef5350"/>
+<rect x="814.0" y="211.3" width="4.9" height="7.8" fill="#ef5350"/>
+<line x1="824.2" y1="216.0" x2="824.2" y2="259.2" stroke="#ef5350"/>
+<rect x="821.8" y="217.2" width="4.9" height="37.6" fill="#ef5350"/>
+<line x1="832.1" y1="204.4" x2="832.1" y2="284.1" stroke="#26a69a"/>
+<rect x="829.7" y="205.5" width="4.9" height="49.7" fill="#26a69a"/>
+<line x1="839.9" y1="203.3" x2="839.9" y2="241.9" stroke="#ef5350"/>
+<rect x="837.5" y="207.7" width="4.9" height="20.4" fill="#ef5350"/>
+<line x1="847.8" y1="225.6" x2="847.8" y2="256.3" stroke="#ef5350"/>
+<rect x="845.4" y="225.6" width="4.9" height="20.7" fill="#ef5350"/>
+<line x1="855.6" y1="225.4" x2="855.6" y2="251.0" stroke="#26a69a"/>
+<rect x="853.2" y="230.8" width="4.9" height="13.7" fill="#26a69a"/>
+<line x1="863.5" y1="224.6" x2="863.5" y2="244.4" stroke="#ef5350"/>
+<rect x="861.1" y="229.2" width="4.9" height="12.2" fill="#ef5350"/>
+<line x1="871.3" y1="238.8" x2="871.3" y2="252.3" stroke="#ef5350"/>
+<rect x="868.9" y="238.8" width="4.9" height="8.6" fill="#ef5350"/>
+<line x1="879.2" y1="238.3" x2="879.2" y2="256.7" stroke="#ef5350"/>
+<rect x="876.8" y="246.9" width="4.9" height="5.2" fill="#ef5350"/>
+<line x1="887.0" y1="249.2" x2="887.0" y2="259.4" stroke="#ef5350"/>
+<rect x="884.6" y="251.2" width="4.9" height="3.2" fill="#ef5350"/>
+<line x1="894.9" y1="249.4" x2="894.9" y2="256.5" stroke="#26a69a"/>
+<rect x="892.4" y="252.1" width="4.9" height="1.8" fill="#26a69a"/>
+<line x1="902.7" y1="238.1" x2="902.7" y2="265.8" stroke="#ef5350"/>
+<rect x="900.3" y="252.0" width="4.9" height="13.7" fill="#ef5350"/>
+<line x1="910.6" y1="261.5" x2="910.6" y2="293.4" stroke="#ef5350"/>
+<rect x="908.1" y="265.6" width="4.9" height="16.5" fill="#ef5350"/>
+<line x1="918.4" y1="255.4" x2="918.4" y2="316.3" stroke="#ef5350"/>
+<rect x="916.0" y="281.0" width="4.9" height="31.7" fill="#ef5350"/>
+<line x1="926.3" y1="259.0" x2="926.3" y2="319.2" stroke="#26a69a"/>
+<rect x="923.8" y="272.6" width="4.9" height="40.6" fill="#26a69a"/>
+<line x1="934.1" y1="231.8" x2="934.1" y2="279.8" stroke="#26a69a"/>
+<rect x="931.7" y="232.8" width="4.9" height="39.7" fill="#26a69a"/>
+<line x1="942.0" y1="227.1" x2="942.0" y2="253.4" stroke="#26a69a"/>
+<rect x="939.5" y="227.6" width="4.9" height="7.2" fill="#26a69a"/>
+<line x1="949.8" y1="227.9" x2="949.8" y2="238.3" stroke="#ef5350"/>
+<rect x="947.4" y="227.9" width="4.9" height="9.5" fill="#ef5350"/>
+<line x1="954.5" y1="70" x2="954.5" y2="628" stroke="#787b86" stroke-dasharray="2 4"/>
+<text x="958.5" y="622" fill="#787b86" font-size="11">zdaj</text>
+<rect x="1097" y="228.3" width="90" height="18" fill="#ef5350"/><text x="1103" y="241.3" fill="#fff" font-size="12" font-weight="700">3.637</text>
+<rect x="14" y="658" width="1079" height="64" rx="5" fill="#0f1115" fill-opacity="0.88" stroke="#2a2e39"/>
+<line x1="22" y1="672" x2="48" y2="672" stroke="#ef5350" stroke-width="2.4"/>
+<text x="56" y="676" fill="#d1d4dc" font-size="12">Bazni scenarij: pod 3.643 → močan ISM → test 3.609</text>
+<line x1="22" y1="690" x2="48" y2="690" stroke="#9598a1" stroke-width="2.4" stroke-dasharray="8 6"/>
+<text x="56" y="694" fill="#d1d4dc" font-size="12">Alternativni scenarij: šibek ISM (cene &lt;71) → retest 3.685–3.701</text>
+<text x="22" y="712" fill="#ffb74d" font-size="12">Fundamentalni bias se spremeni šele: intraday ne spreminja biasa; šteje pot Feda in realni donosi</text>
+<text x="16" y="738" fill="#787b86" font-size="11">Vir: twelvedata (XAU/USD); zadnji podatek 2026-12-01 05:00 UTC. Senčni način – raziskovalna projekcija, ne signal.</text>
+</svg>

@@ -1,42 +1,24 @@
+/** Skelet med nalaganjem – ujema se z razporeditvijo forex terminala (glava 58 px + režim, meni levo). */
 export default function Loading() {
+  const blok = "rounded-xl bg-[#14161A] border border-white/[0.08] animate-pulse";
   return (
-    <div className="min-h-screen bg-black pt-32 md:pt-40 pb-32 md:pb-12 px-4">
-      <div className="max-w-[1800px] mx-auto">
-        {/* Header skeleton */}
-        <div className="mb-8 md:mb-10">
-          <div className="flex items-center gap-2 mb-3">
-            <span className="w-2 h-2 rounded-full bg-emerald-500/50 animate-pulse" />
-            <div className="h-3 w-32 bg-emerald-500/10 rounded animate-pulse" />
-          </div>
-          <div className="h-12 w-64 bg-zinc-900 rounded-xl animate-pulse mb-2" />
-          <div className="h-4 w-96 bg-zinc-900 rounded animate-pulse" />
-        </div>
-
-        {/* Cards skeletons */}
-        <div className="space-y-5 md:space-y-6">
-          {[1, 2, 3, 4].map((i) => (
-            <div
-              key={i}
-              className="relative bg-zinc-900/60 backdrop-blur-xl rounded-2xl border border-white/5 p-6 md:p-8 overflow-hidden"
-            >
-              <div className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 rounded-xl bg-emerald-500/10 animate-pulse" />
-                <div>
-                  <div className="h-5 w-40 bg-zinc-800 rounded animate-pulse mb-2" />
-                  <div className="h-3 w-24 bg-zinc-800 rounded animate-pulse" />
-                </div>
+    <div className="min-h-screen bg-[#0E0F11] pt-[96px]">
+      <div className="h-[58px] border-b border-white/[0.08]" />
+      <div className="h-[50px] border-b border-white/[0.08] bg-white/[0.02]" />
+      <div className="flex max-w-[1600px] mx-auto">
+        <div className="hidden lg:block w-[208px] shrink-0 border-r border-white/[0.08]" />
+        <main className="flex-1 min-w-0 px-8 pt-7 pb-24 flex flex-col gap-9">
+          {[0, 1, 2].map((i) => (
+            <section key={i}>
+              <div className="h-3 w-48 rounded bg-white/[0.06] animate-pulse mb-2" />
+              <div className="h-2.5 w-72 rounded bg-white/[0.04] animate-pulse mb-4" />
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <div className={`${blok} min-h-[240px] lg:col-span-2`} />
+                <div className={`${blok} min-h-[240px]`} />
               </div>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-                {[1, 2, 3, 4].map((j) => (
-                  <div
-                    key={j}
-                    className="h-28 bg-black/40 rounded-xl border border-white/5 animate-pulse"
-                  />
-                ))}
-              </div>
-            </div>
+            </section>
           ))}
-        </div>
+        </main>
       </div>
     </div>
   );

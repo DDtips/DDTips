@@ -6,215 +6,259 @@ import DxyCard from "./components/DxyCard";
 import TradeBiasCard from "./components/TradeBiasCard";
 import CalendarCard, { type EconomicEvent } from "./components/CalendarCard";
 import FundamentalSimulator from "./components/FundamentalSimulator";
-
-// PREMIUM KARTICE
 import ForwardGuidanceCard from "./components/ForwardGuidanceCard";
 import MacroBarometerCard from "./components/MacroBarometerCard";
 import RetailSentimentCard from "./components/RetailSentimentCard";
 import CarryTradeCard from "./components/CarryTradeCard";
 import CotReportCard from "./components/CotReportCard";
 import CurrencyStrengthCard from "./components/CurrencyStrengthCard";
+import ForexSubHeader from "./components/ForexSubHeader";
+import ForexSidebarNav from "./components/ForexSidebarNav";
+import YieldCurveCard from "./components/YieldCurveCard";
+import RealRatesCard from "./components/RealRatesCard";
+import BondSpreadCard from "./components/BondSpreadCard";
+import ForexAiCard from "./components/ForexAiCard";
+import TradeIdejeCard from "./components/TradeIdejeCard";
+import { FOREXAI } from "@/lib/forex/forexai";
 
-import {
-  CURRENCIES,
-  POLICY_RATE_SERIES,
-  FALLBACK_RATES,
-  ECONOMIC_INDICATORS,
-  RISK_INSTRUMENTS,
-  CACHE_TIMES,
-  type CurrencyCode,
-} from "@/lib/forex/config";
-import { fetchFredSeries, parseValue, calcYoYChange } from "@/lib/forex/fred-client";
-import { fetchYahooQuote } from "@/lib/forex/yahoo-client";
-import type { CentralBankRate, EconomicIndicator, RiskIndicators } from "@/lib/forex/types";
+import { fetchRates, fetchIndicators, fetchRisk, fetchYields, fetchMacroQuotes } from "@/lib/forex/data-fetchers";
 
 export const revalidate = 3600;
 
-// -- DATA FETCHERS --
-async function getRates() {
-  try {
-    const ratesPromises = (Object.keys(CURRENCIES) as CurrencyCode[]).map(
-      async (currency): Promise<CentralBankRate> => {
-        const seriesId = POLICY_RATE_SERIES[currency];
-        const info = CURRENCIES[currency];
-        const observations = await fetchFredSeries(seriesId, 1, CACHE_TIMES.rates);
-        if (observations && observations.length > 0) {
-          const value = parseValue(observations[0].value);
-          if (value !== null) return { currency, flag: info.flag, bank: info.bank, rate: value, lastUpdate: observations[0].date, source: "fred" };
-        }
-        return { currency, flag: info.flag, bank: info.bank, rate: FALLBACK_RATES[currency], lastUpdate: "fallback", source: "fallback" };
-      }
-    );
-    const rates = await Promise.all(ratesPromises);
-    const ratesMap = Object.fromEntries(rates.map((r) => [r.currency, r.rate])) as Record<CurrencyCode, number>;
-    return { rates, differentials: {} }; // Differentials niso več nujni z novo postavitvijo
-  } catch (error) {
-    return { rates: [], differentials: {} };
-  }
-}
-
-async function getIndicators() {
-  try {
-    const allPromises: Promise<{ currency: CurrencyCode; indicator: EconomicIndicator }>[] = [];
-    for (const currency of Object.keys(ECONOMIC_INDICATORS) as CurrencyCode[]) {
-      const indicators = ECONOMIC_INDICATORS[currency];
-      for (const [name, seriesId] of Object.entries(indicators)) {
-        const promise = fetchFredSeries(seriesId, 13, CACHE_TIMES.indicators)
-          .then((observations): { currency: CurrencyCode; indicator: EconomicIndicator } => {
-            if (!observations || observations.length === 0) return { currency, indicator: { name, value: null, unit: "", date: "", yoyChange: null } };
-            const value = parseValue(observations[0].value);
-            const yoy = name.toLowerCase().includes("cpi") || name.toLowerCase().includes("inflation") ? calcYoYChange(observations) : null;
-            return { currency, indicator: { name, value, unit: name.includes("Rate") || name.includes("CPI") ? "%" : "", date: observations[0].date, yoyChange: yoy } };
-          }).catch(() => ({ currency, indicator: { name, value: null, unit: "", date: "", yoyChange: null } }));
-        allPromises.push(promise);
-      }
-    }
-    const resolvedIndicators = await Promise.all(allPromises);
-    const result: Record<CurrencyCode, EconomicIndicator[]> = {} as Record<CurrencyCode, EconomicIndicator[]>;
-    resolvedIndicators.forEach(({ currency, indicator }) => {
-      if (!result[currency]) result[currency] = [];
-      result[currency].push(indicator);
-    });
-    return result;
-  } catch (error) {
-    return {} as Record<CurrencyCode, EconomicIndicator[]>;
-  }
-}
-
-async function getRisk(): Promise<RiskIndicators> {
-  try {
-    const [vixQuote, dxyQuote, spxQuote] = await Promise.all([
-      fetchYahooQuote(RISK_INSTRUMENTS.VIX, CACHE_TIMES.risk),
-      fetchYahooQuote(RISK_INSTRUMENTS.DXY, CACHE_TIMES.risk),
-      fetchYahooQuote(RISK_INSTRUMENTS.SPX, CACHE_TIMES.risk),
-    ]);
-    const vixVal = vixQuote.price ?? 0;
-    let sentiment: "risk-on" | "neutral" | "risk-off" = "neutral";
-    if (vixVal > 0 && vixVal < 18) sentiment = "risk-on";
-    else if (vixVal >= 25) sentiment = "risk-off";
-    return {
-      vix: { value: vixVal, change: vixQuote.changePct ?? 0, sentiment },
-      dxy: { value: dxyQuote.price ?? 0, change: dxyQuote.changePct ?? 0 },
-      spx: { value: spxQuote.price ?? 0, change: spxQuote.changePct ?? 0 },
-    };
-  } catch (error) {
-    return { vix: { value: 0, change: 0, sentiment: "neutral" }, dxy: { value: 0, change: 0 }, spx: { value: 0, change: 0 } };
-  }
-}
-
 async function getCalendarEvents(): Promise<EconomicEvent[]> {
-  try {
-    const apiKey = process.env.ALPHA_VANTAGE_API_KEY;
-    if (apiKey) {
-      const url = `https://www.alphavantage.co/query?function=EARNINGS_CALENDAR&horizon=3month&apikey=${apiKey}`;
-      const res = await fetch(url, { next: { revalidate: 3600 } });
-      if (res.ok) console.log("Alpha Vantage klic uspešen.");
-    }
-    // Tukaj ostanejo simulirani podatki, dokler ne sprogramiraš CSV parserja za Alpha Vantage
-    return [
-      { title: "Non-Farm Employment Change (NFP)", country: "USD", date: "2026-05-08", time: "14:30", impact: "High", estimate: "180K", previous: "210K" },
-      { title: "Unemployment Rate", country: "USD", date: "2026-05-08", time: "14:30", impact: "High", estimate: "3.8%", previous: "3.8%" },
-      { title: "CPI y/y", country: "USD", date: "2026-05-13", time: "14:30", impact: "High", estimate: "3.2%", previous: "3.4%" },
-      { title: "ECB Interest Rate Decision", country: "EUR", date: "2026-05-14", time: "14:15", impact: "High", estimate: "3.75%", previous: "4.00%" },
-      { title: "BOE Interest Rate Decision", country: "GBP", date: "2026-05-14", time: "13:00", impact: "High", estimate: "5.25%", previous: "5.25%" }
-    ];
-  } catch (error) {
-    return [];
-  }
+  // Koledar iz ForexAI izvoza (Forex Factory/stražar, slovenski čas). Prej: ročno vpisani julijski dogodki.
+  return FOREXAI.koledar.map((e) => ({
+    title: e.title, country: e.country, date: e.date, time: e.time, impact: e.impact,
+    estimate: e.actual ? `${e.actual} (dej.)` : e.estimate, previous: e.previous,
+  }));
 }
 
-// -- SECTIONS (ASYNC WRAPPERS) --
-async function CalendarSection() { 
-  const events = await getCalendarEvents(); 
-  return <CalendarCard events={events} />; 
+// ── Async section wrappers ─────────────────────────────────────────────────
+async function TradeBiasSection() {
+  const [indicators, ratesData, riskData] = await Promise.all([fetchIndicators(), fetchRates(), fetchRisk()]);
+  return <TradeBiasCard indicatorsData={indicators} ratesData={ratesData} riskData={riskData} />;
 }
-async function TradeBiasSection() { 
-  const [indicators, ratesData, riskData] = await Promise.all([getIndicators(), getRates(), getRisk()]); 
-  return <TradeBiasCard indicatorsData={indicators} ratesData={ratesData} riskData={riskData} />; 
+async function CalendarSection() {
+  const events = await getCalendarEvents();
+  return <CalendarCard events={events} />;
 }
-async function DxySection() { 
-  const risk = await getRisk(); 
-  return <DxyCard dxyData={risk.dxy} />; 
+async function DxySection() {
+  const risk = await fetchRisk();
+  return <DxyCard dxyData={risk.dxy} />;
 }
-async function RiskSection() { 
-  const risk = await getRisk(); 
-  return <RiskCard risk={risk} />; 
+async function RiskSection() {
+  const risk = await fetchRisk();
+  return <RiskCard risk={risk} />;
 }
-async function RatesSection() { 
-  const { rates, differentials } = await getRates(); 
-  return <RatesCard rates={rates} differentials={differentials} />; 
+async function RatesSection() {
+  const { rates, differentials } = await fetchRates();
+  return <RatesCard rates={rates} differentials={differentials} />;
 }
-async function IndicatorsSection() { 
-  const indicators = await getIndicators(); 
-  return <IndicatorsCard indicators={indicators} />; 
+async function IndicatorsSection() {
+  const indicators = await fetchIndicators();
+  return <IndicatorsCard indicators={indicators} />;
 }
-async function CarryTradeSection() { 
-  const [ratesData, riskData] = await Promise.all([getRates(), getRisk()]); 
-  return <CarryTradeCard ratesData={ratesData} riskData={riskData} />; 
+async function CarryTradeSection() {
+  const [ratesData, riskData] = await Promise.all([fetchRates(), fetchRisk()]);
+  return <CarryTradeCard ratesData={ratesData} riskData={riskData} />;
+}
+async function CurrencyStrengthSection() {
+  const [ratesData, indicators, riskData] = await Promise.all([fetchRates(), fetchIndicators(), fetchRisk()]);
+  return <CurrencyStrengthCard ratesData={ratesData} indicatorsData={indicators} riskData={riskData} />;
+}
+async function YieldCurveSection() {
+  const yields = await fetchYields();
+  return <YieldCurveCard yields={yields} />;
+}
+async function RealRatesSection() {
+  const [ratesData, indicators] = await Promise.all([fetchRates(), fetchIndicators()]);
+  return <RealRatesCard ratesData={ratesData} indicatorsData={indicators} />;
+}
+async function BondSpreadSection() {
+  const yields = await fetchYields();
+  return <BondSpreadCard yields={yields} />;
+}
+async function MacroBarometerSection() {
+  const [yields, quotes] = await Promise.all([fetchYields(), fetchMacroQuotes()]);
+  return <MacroBarometerCard yields={yields} quotes={quotes} />;
 }
 
-// Nalagalni Skeleton
 function LoadingSkeleton() {
-  return <div className="p-6 rounded-2xl bg-[#121316] border border-white/5 animate-pulse min-h-[250px] w-full"></div>;
+  return <div className="rounded-xl bg-[#14161A] border border-white/[0.08] animate-pulse min-h-[240px] w-full" />;
 }
 
-export default function ForexPage() {
+function SectionHeading({ n, title, sub }: { n: string; title: string; sub: string }) {
   return (
-    <div className="min-h-screen bg-[#09090b] pt-[160px] pb-24 px-4 md:px-6 font-sans text-zinc-300">
-      <div className="max-w-[1600px] mx-auto flex flex-col gap-6">
-        
-        {/* ROW 1: Bias (zavzame 2/3) + Koledar (zavzame 1/3) */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-          <div className="lg:col-span-2 flex flex-col h-full">
+    <div className="mb-4">
+      <h2 className="flex items-baseline gap-3 text-[13px] font-bold tracking-[0.18em] uppercase text-[#E8EAEC]">
+        <span className="font-mono text-[11px] text-[#E8B05C]">{n}</span>
+        {title}
+      </h2>
+      <p className="text-[11px] text-[#5C6470] tracking-[0.08em] mt-1">{sub}</p>
+    </div>
+  );
+}
+
+export default async function ForexPage() {
+  const riskData = await fetchRisk();
+
+  return (
+    <div className="min-h-screen bg-[#0E0F11] pt-[96px] text-[#E8EAEC]">
+      <ForexSubHeader risk={riskData} />
+
+      <div className="flex max-w-[1600px] mx-auto">
+        <ForexSidebarNav />
+
+        <main className="flex-1 min-w-0 px-8 pb-24 pt-7 flex flex-col gap-9">
+
+          {/* TRADE IDEJE – najprej */}
+          <section id="ideje">
+            <SectionHeading
+              n="★"
+              title="Trade ideje"
+              sub="Kaj iskati na grafu · cona, cilji, kdaj ideja pade · iz zadnje analize ekipe ForexAI"
+            />
+            <TradeIdejeCard />
+          </section>
+
+          {/* 00 — EKIPA FOREXAI */}
+          <section id="agenti">
+            <SectionHeading
+              n="00"
+              title="Analize ekipe ForexAI"
+              sub="5 agentov · fundamentalni bias · ideje · merjena pričakovanja · poročila"
+            />
+            <ForexAiCard />
+          </section>
+
+          {/* 01 — MASTER BIAS */}
+          <section id="bias">
+            <SectionHeading
+              n="01"
+              title="Master Algorithm Bias"
+              sub="Realne obresti · CB guidance · zaposlovanje · risk sentiment — razvrščeno po moči signala"
+            />
             <Suspense fallback={<LoadingSkeleton />}>
               <TradeBiasSection />
             </Suspense>
-          </div>
-          <div className="flex flex-col h-full">
-            <Suspense fallback={<LoadingSkeleton />}>
-              <CalendarSection />
-            </Suspense>
-          </div>
-        </div>
+          </section>
 
-        {/* ROW 2: Simulator (zavzame 2/3) + DXY (zavzame 1/3) */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-          <div className="lg:col-span-2 flex flex-col h-full">
-            <FundamentalSimulator />
-          </div>
-          <div className="flex flex-col h-full">
-            <Suspense fallback={<LoadingSkeleton />}>
-              <DxySection />
-            </Suspense>
-          </div>
-        </div>
+          {/* 02 — SIMULATOR */}
+          <section id="simulator">
+            <SectionHeading
+              n="02"
+              title="Fundamentalni Simulator"
+              sub="Kaj-če scenariji — preizkusi vpliv makro odločitev na EUR/USD in zlato"
+            />
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+              <div className="lg:col-span-2">
+                <FundamentalSimulator />
+              </div>
+              <div>
+                <Suspense fallback={<LoadingSkeleton />}>
+                  <CalendarSection />
+                </Suspense>
+              </div>
+            </div>
+          </section>
 
-        {/* ROW 3: Nove Premium Analitike (Forward Guidance, Makro Barometer, Retail Sentiment) */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-          <div className="flex flex-col h-full"><ForwardGuidanceCard /></div>
-          <div className="flex flex-col h-full"><MacroBarometerCard /></div>
-          <div className="flex flex-col h-full"><RetailSentimentCard /></div>
-        </div>
+          {/* 03 — YIELD CURVE & REAL RATES */}
+          <section id="yields">
+            <SectionHeading
+              n="03"
+              title="Yield Curve & Realne Obrestne Mere"
+              sub="Krivulja donosnosti (inverzija = recesijski signal) · realne obrestne mere privlačijo kapital"
+            />
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+              <Suspense fallback={<LoadingSkeleton />}>
+                <YieldCurveSection />
+              </Suspense>
+              <Suspense fallback={<LoadingSkeleton />}>
+                <RealRatesSection />
+              </Suspense>
+              <Suspense fallback={<LoadingSkeleton />}>
+                <BondSpreadSection />
+              </Suspense>
+            </div>
+          </section>
 
-        {/* ROW 4: X-RAY Analitika (Carry Trade, COT Report, Moč Valut) */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-          <div className="flex flex-col h-full">
-            <Suspense fallback={<LoadingSkeleton />}>
-              <CarryTradeSection />
-            </Suspense>
-          </div>
-          <div className="flex flex-col h-full"><CotReportCard /></div>
-          <div className="flex flex-col h-full"><CurrencyStrengthCard /></div>
-        </div>
+          {/* 04 — SENTIMENT */}
+          <section id="sentiment">
+            <SectionHeading
+              n="04"
+              title="Sentiment & Pozicije"
+              sub="Retail (kontrarno) · institucije (C.O.T.) · relativna moč valut"
+            />
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-5">
+              <RetailSentimentCard />
+              <CotReportCard />
+              <Suspense fallback={<LoadingSkeleton />}>
+                <CurrencyStrengthSection />
+              </Suspense>
+            </div>
+          </section>
 
-        {/* ROW 5: Osnovni podatki (Obrestne mere, Indikatorji, Risk Sentiment) */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-          <div className="flex flex-col h-full"><Suspense fallback={<LoadingSkeleton />}><RatesSection /></Suspense></div>
-          <div className="flex flex-col h-full"><Suspense fallback={<LoadingSkeleton />}><IndicatorsSection /></Suspense></div>
-          <div className="flex flex-col h-full"><Suspense fallback={<LoadingSkeleton />}><RiskSection /></Suspense></div>
-        </div>
+          {/* 05 — FORWARD GUIDANCE */}
+          <section id="guidance">
+            <SectionHeading
+              n="05"
+              title="Forward Guidance & DXY"
+              sub="Pričakovana politika 7 centralnih bank · hawkish = valuta pridobiva"
+            />
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+              <ForwardGuidanceCard />
+              <div className="lg:col-span-2">
+                <Suspense fallback={<LoadingSkeleton />}>
+                  <DxySection />
+                </Suspense>
+              </div>
+            </div>
+          </section>
 
+          {/* 06 — OBRESTI */}
+          <section id="obresti">
+            <SectionHeading
+              n="06"
+              title="Obrestne Mere & Carry"
+              sub="Politike centralnih bank · carry trade screener · obrestni diferenciali"
+            />
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+              <Suspense fallback={<LoadingSkeleton />}>
+                <RatesSection />
+              </Suspense>
+              <Suspense fallback={<LoadingSkeleton />}>
+                <CarryTradeSection />
+              </Suspense>
+            </div>
+          </section>
+
+          {/* 07 — MAKRO */}
+          <section id="makro">
+            <SectionHeading
+              n="07"
+              title="Makro Barometer & Podatki"
+              sub="Surovine · krivulja donosnosti · ključni ekonomski indikatorji · risk instrumenti"
+            />
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+              <Suspense fallback={<LoadingSkeleton />}>
+                <MacroBarometerSection />
+              </Suspense>
+              <Suspense fallback={<LoadingSkeleton />}>
+                <IndicatorsSection />
+              </Suspense>
+              <Suspense fallback={<LoadingSkeleton />}>
+                <RiskSection />
+              </Suspense>
+            </div>
+          </section>
+
+        </main>
       </div>
+
+      <footer className="border-t border-white/[0.08] px-7 py-4 flex justify-between text-[9px] tracking-[0.22em] text-[#5C6470] font-semibold uppercase max-w-[1600px] mx-auto">
+        <span>DDTips Analytics — Forex Terminal</span>
+        <span>Viri: FRED · Yahoo Finance · COT</span>
+      </footer>
     </div>
   );
 }

@@ -1,5 +1,6 @@
 import { CentralBankRate } from "@/lib/forex/types";
-import { Landmark } from "lucide-react";
+import { fmtDate, isStale, STALE_DAYS } from "@/lib/forex/stale";
+import { ui, signText, fmtPct } from "./ui";
 
 interface RatesCardProps {
   rates: CentralBankRate[];
@@ -8,108 +9,53 @@ interface RatesCardProps {
 
 export default function RatesCard({ rates, differentials }: RatesCardProps) {
   return (
-    <div className="relative bg-zinc-900/60 backdrop-blur-xl rounded-2xl border border-white/5 shadow-2xl overflow-hidden">
-      {/* Subtilen gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 via-transparent to-transparent pointer-events-none" />
-      <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-[0.03] mix-blend-overlay pointer-events-none" />
+    <div className={`${ui.panel} flex flex-col gap-5 h-full`}>
+      <div>
+        <h3 className={ui.title}>Obrestne mere</h3>
+        <p className={ui.sub}>Politike centralnih bank · FRED</p>
+      </div>
 
-      <div className="relative p-6 md:p-8">
-        {/* Header */}
-        <div className="flex items-center gap-3 mb-6">
-          <div className="p-2 rounded-xl bg-emerald-500/10 border border-emerald-500/20">
-            <Landmark className="w-5 h-5 text-emerald-400" />
-          </div>
-          <div>
-            <h2 className="text-base md:text-lg font-black uppercase tracking-wider text-white">
-              Obrestne mere
-            </h2>
-            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-500 mt-0.5">
-              Centralne banke
-            </p>
-          </div>
-        </div>
-
-        {/* Posamezne obrestne mere */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-          {rates.map((rate) => (
-            <div
-              key={rate.currency}
-              className="relative group bg-black/40 rounded-xl border border-white/5 p-4 hover:border-emerald-500/30 transition-all duration-300 overflow-hidden"
-            >
-              <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/0 to-emerald-500/0 group-hover:from-emerald-500/5 group-hover:to-transparent transition-all duration-300" />
-              <div className="relative">
-                <div className="flex items-center gap-2 mb-2">
-                  <span className="text-2xl">{rate.flag}</span>
-                  <div>
-                    <div className="text-sm font-black text-white tracking-tight">
-                      {rate.currency}
-                    </div>
-                    <div className="text-[9px] font-bold uppercase tracking-wider text-zinc-500">
-                      {rate.bank}
-                    </div>
-                  </div>
-                </div>
-                <div className="text-2xl md:text-3xl font-mono font-black text-white tracking-tighter">
-                  {rate.rate.toFixed(2)}
-                  <span className="text-emerald-400 ml-0.5">%</span>
-                </div>
-                {rate.source === "fallback" && (
-                  <div className="text-[9px] font-bold uppercase tracking-wider text-amber-500/80 mt-1">
-                    ⚠ fallback
-                  </div>
-                )}
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5">
+        {rates.map((rate) => {
+          const stale = rate.source !== "fallback" && isStale(rate.lastUpdate, STALE_DAYS.rates);
+          return (
+            <div key={rate.currency} className={`${ui.inner} p-3`}>
+              <div className="flex items-center gap-2 mb-1.5">
+                <span className="text-[14px]">{rate.flag}</span>
+                <span className="font-mono text-[11px] font-bold text-[#E8EAEC]">{rate.currency}</span>
+                <span className="text-[9px] text-[#5C6470] uppercase tracking-[0.1em]">{rate.bank}</span>
               </div>
+              <div className="font-mono text-[20px] font-bold text-[#E8EAEC] leading-none">
+                {rate.rate.toFixed(2)}<span className="text-[12px] text-[#5C6470] ml-0.5">%</span>
+              </div>
+              {rate.source === "fallback" ? (
+                <div className="text-[9px] font-bold text-[#E8B05C] mt-1.5">⚠ vpisana vrednost</div>
+              ) : (
+                <div
+                  className={`text-[9px] font-mono mt-1.5 ${stale ? "text-[#E8B05C] font-bold" : "text-[#3A4048]"}`}
+                  title={stale ? `Podatek je starejši od ${STALE_DAYS.rates} dni – morda ne odraža zadnje odločitve` : undefined}
+                >
+                  {stale ? "⚠ " : ""}{fmtDate(rate.lastUpdate)}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      <div>
+        <p className={`${ui.label} mb-2`}>Obrestni diferenciali (baza − kvota)</p>
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-2">
+          {Object.entries(differentials).map(([pair, diff]) => (
+            <div key={pair} className={`${ui.inner} flex items-center justify-between px-3 py-2`}>
+              <span className="font-mono text-[11px] font-bold text-[#C6CAD1]">{pair}</span>
+              <span className={`font-mono text-[12px] font-bold ${signText(diff)}`}>{fmtPct(diff)}</span>
             </div>
           ))}
         </div>
-
-        {/* Rate Differentials */}
-        <div>
-          <div className="flex items-center gap-2 mb-3">
-            <div className="h-px flex-1 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
-            <span className="text-[10px] font-black uppercase tracking-[0.3em] text-zinc-500">
-              Rate Differentials
-            </span>
-            <div className="h-px flex-1 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-            {Object.entries(differentials).map(([pair, diff]) => {
-              const isPositive = diff > 0;
-              const isNegative = diff < 0;
-              const colorClass = isPositive
-                ? "text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.4)]"
-                : isNegative
-                ? "text-rose-400 drop-shadow-[0_0_8px_rgba(244,63,94,0.4)]"
-                : "text-zinc-400";
-
-              return (
-                <div
-                  key={pair}
-                  className={`flex items-center justify-between bg-black/40 rounded-xl border px-4 py-3 transition-all ${
-                    isPositive
-                      ? "border-emerald-500/20"
-                      : isNegative
-                      ? "border-rose-500/20"
-                      : "border-white/5"
-                  }`}
-                >
-                  <span className="text-sm font-bold tracking-wide text-white">
-                    {pair}
-                  </span>
-                  <span className={`text-base font-mono font-black tracking-tight ${colorClass}`}>
-                    {diff > 0 ? "+" : ""}
-                    {diff.toFixed(2)}%
-                  </span>
-                </div>
-              );
-            })}
-          </div>
-
-          <p className="text-[10px] font-bold uppercase tracking-wider text-zinc-600 mt-4">
-            ◆ Pozitivna razlika = bazna valuta ima višje obresti (običajno bullish bias)
-          </p>
-        </div>
+        <p className={`${ui.note} mt-3`}>
+          Pozitivna razlika = bazna valuta ima višje obresti (običajno bullish bias, carry v prid bazi)
+        </p>
       </div>
     </div>
   );

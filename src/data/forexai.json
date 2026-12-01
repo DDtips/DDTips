@@ -1,0 +1,429 @@
+{
+ "izvozeno": "2026-12-01 10:44",
+ "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
+ "priloznosti": {
+  "mapa": "2026-12-01",
+  "porocilo": "/forexai/2026-12-01/fx-analyses.html",
+  "pripravljeno": "Pripravljeno 1. 12. 2026 ob 06:34 CET · sveče do 05:25 UTC (Twelve Data), SOFR do 05:14 UTC · grafe klikni za povečavo · senčni način – ideje so raziskovalne hipoteze, odločitve so tvoje",
+  "ideje": [
+   {
+    "Par": "EURUSD",
+    "Smer": "prodaja",
+    "Status": "👀",
+    "Cona": "1,0935–1,0990",
+    "Cilji": "1,0867 / 1,0745",
+    "Tehnična razveljavitev": "D1 nad 1,1010",
+    "Fundamentalni pogoj": "SR3 jun. 27 pod 4,500 %",
+    "Horizont": "do 16. 12."
+   },
+   {
+    "Par": "XAUUSD",
+    "Smer": "prodaja",
+    "Status": "⏸️",
+    "Opomba": "fundamentalni kanal (realne mere) ne deluje – čakamo, da zlato spet reagira na obresti"
+   }
+  ],
+  "razlaga": [
+   "Zakaj EURUSD in zakaj zdaj: razlika poti Fed–ECB se je čez noč še povečala, HICP danes pa lahko prvič pokaže, kako hitro padec energije vleče evrsko inflacijo navzdol. Vračunano je veliko (EUR rekordno kratek, DXY na 20-mesečnem vrhu), nevračunano pa je, da ECB prvič odkrito opusti dvige. Moj nasvet, ne pravilo: razmerje tveganja v spodnjem robu cone je slabo – od 1,0935 do 1,1010 je 75 pipov, do prvega cilja 1,0867 le 68 – zato je smiselnejši zgornji del cone ali potrditev zavrnitve, in ne ob objavi. Ena ideja hkrati; od 7. do 10. 12. raje opazovati. Zavrnjeni kandidati: AUDUSD prodaja (AUD pokriva kratke, Bullock danes), USDJPY nakup (26 pipov do meje MoF), USDCAD (CAD se ne odziva). Za preverbo, še ne ideja: AUDNZD navzgor (močan juan, rekordno kratek AUD, šibek NZD) – manjka primerjava z RBNZ (❓ do 9. 12.)."
+  ]
+ },
+ "bias": {
+  "posodobljeno": "2026-11-30 21:20 CET (prva celovita analiza, SENČNI NAČIN)",
+  "valute": [
+   {
+    "Valuta": "USD",
+    "Dolgoročni": "NEJASNO",
+    "Srednjeročni": "BULLISH",
+    "Tedenski": "BULLISH",
+    "Dnevni/intraday": "BULLISH",
+    "Sentiment": "BULLISH",
+    "Ujemanje": "✅ (SMER 50/50 do 9. 12.)",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   },
+   {
+    "Valuta": "EUR",
+    "Dolgoročni": "NEJASNO",
+    "Srednjeročni": "BEARISH",
+    "Tedenski": "BEARISH",
+    "Dnevni/intraday": "BEARISH",
+    "Sentiment": "BEARISH",
+    "Ujemanje": "✅ (gneča COT)",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   },
+   {
+    "Valuta": "GBP",
+    "Dolgoročni": "NEJASNO",
+    "Srednjeročni": "NEVTRALNO",
+    "Tedenski": "NEVTRALNO",
+    "Dnevni/intraday": "NEVTRALNO",
+    "Sentiment": "NEVTR.–BEAR.",
+    "Ujemanje": "✅",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   },
+   {
+    "Valuta": "JPY",
+    "Dolgoročni": "BEARISH",
+    "Srednjeročni": "BEARISH",
+    "Tedenski": "NEJASNO",
+    "Dnevni/intraday": "NEJASNO",
+    "Sentiment": "BEARISH",
+    "Ujemanje": "⚠️ NEUJEMANJE (MoF 160)",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   },
+   {
+    "Valuta": "CHF",
+    "Dolgoročni": "NEVTRALNO",
+    "Srednjeročni": "NEVTRALNO (→ BEARISH?)",
+    "Tedenski": "NEVTRALNO",
+    "Dnevni/intraday": "NEVTRALNO",
+    "Sentiment": "NEVTRALNO",
+    "Ujemanje": "✅",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   },
+   {
+    "Valuta": "CAD",
+    "Dolgoročni": "NEJASNO",
+    "Srednjeročni": "BEARISH",
+    "Tedenski": "NEVTRALNO",
+    "Dnevni/intraday": "NEVTRALNO",
+    "Sentiment": "NEVTRALNO",
+    "Ujemanje": "⚠️ NEUJEMANJE (neodziv)",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   },
+   {
+    "Valuta": "AUD",
+    "Dolgoročni": "NEVTRALNO",
+    "Srednjeročni": "BEARISH",
+    "Tedenski": "BEARISH (slabi)",
+    "Dnevni/intraday": "BEARISH",
+    "Sentiment": "BEARISH",
+    "Ujemanje": "✅ (vrh vračunanosti)",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   },
+   {
+    "Valuta": "NZD",
+    "Dolgoročni": "NEVTRALNO",
+    "Srednjeročni": "NEJASNO",
+    "Tedenski": "NEJASNO",
+    "Dnevni/intraday": "NEJASNO",
+    "Sentiment": "BEARISH",
+    "Ujemanje": "⏸️ NEJASNO (RBNZ ❓)",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   },
+   {
+    "Valuta": "XAUUSD",
+    "Dolgoročni": "NEJASNO",
+    "Srednjeročni": "BEARISH",
+    "Tedenski": "BEARISH (slabi)",
+    "Dnevni/intraday": "NEJASNO",
+    "Sentiment": "NEVTR.–BEAR.",
+    "Ujemanje": "⏸️ (kanal realnih mer šibak)",
+    "Zadnja sprememba": "2026-11-30 prvi"
+   }
+  ],
+  "razvrstitev": "USD > GBP > CHF ≈ JPY (branjen) > CAD > NZD (❓) > EUR > AUD",
+  "opozorila": [
+   "USD: vrh vračunanosti; reakcijski pogoj po FOMC 9. 12. – Atlanta MPT okno jun. 2027 ≥ 4,55 % = nadaljevanje, < 4,50 % = proti NEVTRALNO.",
+   "Skupni falsifikator USD idej: dot 2027 ≤ 4,125 % · MPT jun. 2027 < 4,50 % · DXY D1 pod 103,48 · NFP < 0.",
+   "COT: EUR in AUD rekordno kratko (17. 11.) → tveganje pokrivanja.",
+   "USDJPY 160: intervencijska meja MoF.",
+   "Največja asimetrija vračunano ↔ ekonomija: SNB (10. 12.), BoE (17. 12.)."
+  ]
+ },
+ "ideje": {
+  "posodobljeno": "2026-11-30 21:20 CET",
+  "watchlist": [
+   {
+    "ID": "K1",
+    "Instrument": "EURUSD",
+    "Tip": "swing",
+    "Smer": "↓",
+    "Območje interesa": "1,0935–1,0990 (do 1,1010); razveljavitev D1 > 1,1010",
+    "Kaj čakamo": "povratek v cono tor–čet 1.–3. 12., ne ob HICP/ISM; velja do 9. 12. 20:00",
+    "Zaupanje": "NIZKA–SREDNJA",
+    "Datoteka": "reports/working/2026-11-30/TA-tehnicna.md"
+   }
+  ],
+  "ideje": [
+   {
+    "ID": "K2",
+    "Instrument": "AUDUSD",
+    "Tip": "swing",
+    "Smer": "↓",
+    "Fundamentalni razlog": "RBA konec cikla, trg dela, Fed dviguje",
+    "Kaj manjka": "cena v coni 0,6670–0,6720; premik že −6 %, COT rekordno kratko",
+    "Datoteka": "TA-tehnicna.md"
+   }
+  ],
+  "wait": [
+   {
+    "Instrument": "USDCAD ↑ (K3)",
+    "Razlog": "BDP Q3 = projekcija BoC; CAD se ne odziva; ⚠️ NEUJEMANJE",
+    "Kaj bi to spremenilo": "LFS 4. 12. šibek + BoC golobji hold 9. 12."
+   },
+   {
+    "Instrument": "XAUUSD ↓ (K4)",
+    "Razlog": "kanal realnih mer v nov. ni deloval; spot ❓",
+    "Kaj bi to spremenilo": "spot vir + zlato spet sledi realnim meram"
+   },
+   {
+    "Instrument": "USDJPY ↑",
+    "Razlog": "MoF meja 160",
+    "Kaj bi to spremenilo": "BoJ 18. 12. / umik MoF"
+   },
+   {
+    "Instrument": "NZD pari",
+    "Razlog": "RBNZ vračunanost ❓",
+    "Kaj bi to spremenilo": "MPS 9. 12."
+   },
+   {
+    "Instrument": "EURGBP ↓",
+    "Razlog": "par ne reagira na razliko poti",
+    "Kaj bi to spremenilo": "BoE/ECB 17. 12."
+   },
+   {
+    "Instrument": "CHF pari",
+    "Razlog": "SNB 10. 12.",
+    "Kaj bi to spremenilo": "izid SNB"
+   }
+  ]
+ },
+ "obresti": {
+  "zajeto_utc": "2026-12-01T09:17:04Z",
+  "vrstice": [
+   {
+    "id": "us2y",
+    "opis": "US 2Y nominalni donos",
+    "vrednost": 4.74,
+    "datum": "2026-11-30",
+    "sprem_5d_bp": 11.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y",
+    "opis": "US 10Y nominalni donos",
+    "vrednost": 4.93,
+    "datum": "2026-11-30",
+    "sprem_5d_bp": 1.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y_real",
+    "opis": "US 10Y REALNI donos (TIPS)",
+    "vrednost": 2.78,
+    "datum": "2026-11-30",
+    "sprem_5d_bp": 1.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y_bei",
+    "opis": "US 10Y inflacijska pričakovanja (breakeven)",
+    "vrednost": 2.15,
+    "datum": "2026-11-30",
+    "sprem_5d_bp": 0.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "ea1y",
+    "opis": "EA AAA 1Y spot donos",
+    "vrednost": 2.954,
+    "datum": "2026-11-27",
+    "sprem_5d_bp": 1.6,
+    "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "ea2y",
+    "opis": "EA AAA 2Y spot donos",
+    "vrednost": 3.016,
+    "datum": "2026-11-27",
+    "sprem_5d_bp": -1.5,
+    "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "ea_fwd1y",
+    "opis": "EA AAA terminska mera čez 1 leto (pot ECB)",
+    "vrednost": 3.117,
+    "datum": "2026-11-27",
+    "sprem_5d_bp": -0.8,
+    "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "estr",
+    "opis": "€STR (dnevna)",
+    "vrednost": 2.445,
+    "datum": "2026-11-30",
+    "sprem_5d_bp": 0.2,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us_ea_2y",
+    "opis": "Razlika 2Y US − EA AAA (gonilnik EURUSD)",
+    "vrednost": 1.674,
+    "datum": "2026-11-27",
+    "sprem_5d_bp": 3.9,
+    "kakovost": null
+   },
+   {
+    "id": "us_ea_fwd",
+    "opis": "US 2Y − EA terminska čez 1Y (razlika poti CB, PRIBLIŽEK)",
+    "vrednost": 1.573,
+    "datum": "2026-11-27",
+    "sprem_5d_bp": 6.5,
+    "kakovost": null
+   }
+  ]
+ },
+ "koledar": [
+  {
+   "title": "RBA Governor Bullock speech",
+   "country": "AUD",
+   "date": "2026-12-01",
+   "time": "09:20",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Core Harmonized Index of Consumer Prices (MoM)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "0.3%",
+   "actual": null
+  },
+  {
+   "title": "Core Harmonized Index of Consumer Prices (YoY)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": "2.6%",
+   "previous": "2.6%",
+   "actual": null
+  },
+  {
+   "title": "Harmonized Index of Consumer Prices (MoM)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": "-0.4%",
+   "previous": "0.5%",
+   "actual": null
+  },
+  {
+   "title": "Harmonized Index of Consumer Prices (YoY)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": "3.9%",
+   "previous": "4.0%",
+   "actual": null
+  },
+  {
+   "title": "ISM Manufacturing Employment Index",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "52.4",
+   "actual": null
+  },
+  {
+   "title": "ISM Manufacturing New Orders Index",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "55.5",
+   "actual": null
+  },
+  {
+   "title": "ISM Manufacturing PMI",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "High",
+   "estimate": "55.0",
+   "previous": "55.5",
+   "actual": null
+  },
+  {
+   "title": "ISM Manufacturing Prices Paid",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": "71.0",
+   "previous": "75.2",
+   "actual": null
+  },
+  {
+   "title": "JOLTS Job Openings",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": "7.46",
+   "previous": "7.523",
+   "actual": null
+  },
+  {
+   "title": "Gross Domestic Product (QoQ)",
+   "country": "AUD",
+   "date": "2026-12-02",
+   "time": "01:30",
+   "impact": "High",
+   "estimate": "0.5%",
+   "previous": "0.4%",
+   "actual": null
+  }
+ ],
+ "porocila": [
+  {
+   "mapa": "2026-12-01",
+   "porocila": [
+    {
+     "datoteka": "fx-news-fundamentals.html",
+     "naslov": "FX News & Fundamentals – 1. 12. 2026 (jutro)"
+    },
+    {
+     "datoteka": "fx-analyses.html",
+     "naslov": "FX Analyses – 1. 12. 2026 (jutro)"
+    }
+   ]
+  },
+  {
+   "mapa": "2026-11-30-v2",
+   "porocila": [
+    {
+     "datoteka": "fx-news-fundamentals.html",
+     "naslov": "FX News & Fundamentals – 30. 11. 2026 (v2)"
+    },
+    {
+     "datoteka": "fx-analyses.html",
+     "naslov": "FX Analyses – 30. 11. 2026 (v2)"
+    }
+   ]
+  },
+  {
+   "mapa": "2026-11-30",
+   "porocila": [
+    {
+     "datoteka": "fx-news-fundamentals.html",
+     "naslov": "FX News & Fundamentals – 30. 11. 2026"
+    },
+    {
+     "datoteka": "fx-analyses.html",
+     "naslov": "FX Analyses – 30. 11. 2026"
+    }
+   ]
+  }
+ ]
+}
