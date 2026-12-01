@@ -25,6 +25,19 @@ export interface ForexAiPodatki {
     odprte: { id: string; datum: string; napoved: string; horizont: string; p: number | null; p0: number | null; preveri: string; zaupanje: string }[];
   } | null;
   straza: { cas: string; besedilo: string }[];
+  mnenja?: {
+    datum: string;
+    agenti: { po_domace: string; kratica: string; agent: string; opis: string; naslov: string; razdelek: string; povzetek: string; datoteka: string }[];
+    ocene_neodvisnega: { ideja: string; ocena: string; ugovor: string }[];
+  } | null;
+  zgodovina_biasa?: { cas: string; kaj: string; tocke: string[] }[];
+  danes_zate?: { mapa: string; vrstice: string[] } | null;
+  pregled_trga?: { mapa: string; md: string } | null;
+  lekcije?: { n: number; naslov: string; datum: string; modul: string; datoteka: string; kviz: boolean; danes_na_trgu: boolean }[];
+  backtest?: {
+    datum: string; pripravljeno: string; obdobje: Record<string, unknown[]>; osnovna: string; pravila: string;
+    rezultati: Record<string, unknown>; krivulja: unknown[]; primeri: Record<string, string>[]; razlaga: string;
+  } | null;
   koledar: {
     title: string; country: string; date: string; time: string; impact: string;
     estimate: string | null; previous: string | null; actual: string | null;

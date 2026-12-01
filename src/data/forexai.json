@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-01 17:45",
+ "izvozeno": "2026-12-01 20:11",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-01",
@@ -499,6 +499,18 @@
  },
  "straza": [
   {
+   "cas": "2026-12-01 20:00",
+   "besedilo": "USDJPY ↑ +0,16 % v 60 min (3,1× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 19:00",
+   "besedilo": "USDCAD ↑ +0,14 % v 60 min (3,4× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 18:20",
+   "besedilo": "USDJPY ↑ +0,14 % v 60 min (3,3× običajno za to uro)"
+  },
+  {
    "cas": "2026-12-01 17:10",
    "besedilo": "JPY šibkejši od košarice (-3,1σ v 60 min) brez objave – možna nova zgodba, preveri novice"
   },
@@ -621,6 +633,374 @@
   {
    "cas": "2026-12-01 06:30",
    "besedilo": "CNY RatingDog Manufacturing PMI: 51,6 (pričak. 51,5, prej. 52,0)"
+  }
+ ],
+ "backtest": null,
+ "mnenja": {
+  "datum": "2026-11-30",
+  "agenti": [
+   {
+    "po_domace": "",
+    "kratica": "FA",
+    "agent": "fundamental-analyst",
+    "opis": "Fundamentalni analitik",
+    "naslov": "FA – fundamentalna analiza 8 valut + XAUUSD · SENČNI NAČIN",
+    "razdelek": "3. Tabela biasa (povzetek)",
+    "povzetek": "| Instrument | Dolgoročni | Srednjeročni | Tedenski | Dnevni | Sprememba proti BIAS.md | Zaupanje |\n|---|---|---|---|---|---|---|\n| USD | NEJASNO | BULLISH | BULLISH | BULLISH | prvi bias | SREDNJA |\n| EUR | NEJASNO | BEARISH | BEARISH | BEARISH | prvi bias | SREDNJA |\n| GBP | NEJASNO | NEVTRALNO | NEVTRALNO | NEVTRALNO | prvi bias | SREDNJA |\n| JPY | BEARISH | BEARISH | NEJASNO | NEJASNO | prvi bias | NIZKA–SREDNJA |\n| CHF | NEVTRALNO | NEVTRALNO (→BEARISH?) | NEVTRALNO | NEVTRALNO | prvi bias | NIZKA |\n| CAD | NEJASNO | BEARISH | NEVTRALNO | NEVTRALNO | prvi bias | NIZKA–SREDNJA |\n| AUD | NEVTRALNO | BEARISH | BEARISH | BEARISH | prvi bias | SREDNJA (smer) |\n| NZD | NEVTRALNO | NEJASNO | NEJASNO | NEJASNO | prvi bias | NIZKA |\n| XAUUSD | NEJASNO | BEARISH | BEARISH | NEJASNO | prvi bias | NIZKA |\nSentiment: povzame sentiment-analyst (ni moja naloga).\n⚠️ NEUJEMANJE: JPY (srednjeročno BEARISH, tedensko NEJASNO zaradi MoF), CAD (srednjeročno BEARISH, tedensko NEVTRALNO zaradi neodziva), XAUUSD (dnevno ❓).",
+    "datoteka": "/forexai/_agenti/2026-11-30/FA-fundamentalna.md"
+   },
+   {
+    "po_domace": "",
+    "kratica": "SA",
+    "agent": "sentiment-analyst",
+    "opis": "Sentiment in tokovi",
+    "naslov": "SA – Globalni sentiment, risk režim in koledar 1.–12. 12. 2026 (SENČNI NAČIN)",
+    "razdelek": "1. Trenutni režim: MEŠANO – stabilizacija delnic po šoku tipa E, FX vodi hawkish Fed (tip F)",
+    "povzetek": "**Tip šoka (določen PRED razlago FX):**\n- **D:** november je zaznamoval razprodaja AI delnic: S&P 500 −4,4 % 5. 11. (AP), Nikkei −5,96 % 6. 11. in najslabši teden od marca 2020 (TE/AP), Dow −1.100 točk 19. 11. (AP); VIX vrh **35,89 dne 20. 11.** (Yahoo/FRED). Vzrok po agencijah: dvom o AI capexu, po vmesnih volitvah strah pred regulacijo AI (AP/Al Jazeera 6. 11.).\n- **I:** to je **tip E** (ameriški sektorski/rastni šok) iz `globalno/02 §1`. Dokaz: 20-dnevna korelacija dnevnih sprememb S&P 500 in donosa US10Y je **+0,40** (60 d: +0,24) → ob padcu delnic so donosi padali = obveznice so ščitile (negativna korelacija cen delnice–obveznice) = rastni strah, ne inflacijski. (Izračun iz Yahoo `^GSPC`, `^TNX`, 30. 10.–30. 11.)\n- **I:** od 23. 11. sledi **faza stabilizacije** (2.27 faza 4 / 31 F): S&P +6,3 % t/t, NDX +8,2 % t/t, VIX 22,17 (−16,7 % t/t), VIX < VIX3M (22,74) → terminska struktura spet normalna (brez inverzije). OFR FSI −1,126 (26. 11.) in HY OAS 3,68 % (27. 11., FRED) = **kreditni trg ni v stresu**.\n…",
+    "datoteka": "/forexai/_agenti/2026-11-30/SA-sentiment-koledar.md"
+   },
+   {
+    "po_domace": "",
+    "kratica": "TA",
+    "agent": "technical-analyst",
+    "opis": "Tehnični analitik",
+    "naslov": "TA – tehnična območja interesa v smeri FA biasa · SENČNI NAČIN (faza 2)",
+    "razdelek": "7. Povzetek in tempiranje",
+    "povzetek": "| # | Instrument | Smer (FA) | Cena | Območje interesa | Razveljavitev (D1 zaprtje) | Status |\n|---|---|---|---|---|---|---|\n| K1 | EURUSD | ↓ | 1,0891 | 1,0935–1,0990 (B do 1,1010) | > 1,1010 | **👀** (ne loviti zdaj) |\n| K2 | AUDUSD | ↓ | 0,6613 | 0,6670–0,6720 | > 0,6750 | **💡** (sredi razpona, HTF podpora) |\n| K3 | USDCAD | ↑ | 1,4276 | 1,4185–1,4230 | < 1,4180 | **💡** (⚠️ NEUJEMANJE, cena na odporu) |\n| K4 | XAUUSD | ↓ | GC=F 3.657,6 (spot ❓) | 3.835–3.905 (B 3.730–3.760) | > 3.930 | **💡** (cena ❓, sredi nikjer) |\n\n- **Ena stava:** K1–K4 = USD/Fed 9. 12.; tehnično vse štiri hkrati razveljavi DXY pod 103,48.\n- **Okno tega tedna:** tor 1.–čet 3. 12. (London/NY open), z obzirom na HICP/ISM (tor), AU BDP (sre), NFP (pet). Pon 7.–sre 9. 12. pred FOMC: brez novih pozicij (mentorjev vzorec).\n- **Kakovostnega setupa ta trenutek NI** – vse cene so izven con. To je veljaven izid.\n- Viri cen: Yahoo Finance chart API (D1/1h/1wk), zajem 30. 11. ≈20:57 CET; ECB EXR 30. 11. 14:15 CET (navzkrižno). Surove datoteke: `data/ohlc/2026-11-30/`.",
+    "datoteka": "/forexai/_agenti/2026-11-30/TA-tehnicna.md"
+   },
+   {
+    "po_domace": "",
+    "kratica": "RC",
+    "agent": "risk-trading-coach",
+    "opis": "Trener",
+    "naslov": "RC – tveganje, izpostavljenost, FTMO, psihologija · SENČNI NAČIN (faza 3)",
+    "razdelek": "0. Zaključek najprej",
+    "povzetek": "- **Ocena tveganja: ⚠️ OPOZORILO** (ne BLOKADA – nobena ideja zdaj ni v vstopnem območju, zato ni kaj blokirati; blokada bi nastala ob odprtju več K hkrati brez vnaprej zapisanega skupnega limita ali ob odprtju v oknu FOMC/NFP).\n- K1–K4 so **ena stava: dolg USD / jastrebji Fed 9. 12.** Obravnavaj jih kot ENO izpostavljenost.\n- Okno za morebitni vstop je kratko (tor 1.–čet 3. 12.), vmes 4 visoko-vplivni dogodki, nato NFP + vikend + FOMC. Kakovostnega setupa danes ni – **to je veljaven izid.**\n- Razvrstitev: **K1 👀 · K2 💡 · K3 💡 (⚠️ NEUJEMANJE) · K4 💡** (✅ v senčnem načinu prepovedan).\n\n---",
+    "datoteka": "/forexai/_agenti/2026-11-30/RC-tveganje.md"
+   },
+   {
+    "po_domace": "",
+    "kratica": "IA",
+    "agent": "independent-analyst",
+    "opis": "Neodvisni analitik",
+    "naslov": "IA – neodvisni pregled · PRVA CELOVITA ANALIZA (senčni način, faza 4)",
+    "razdelek": "0. Zaključek najprej",
+    "povzetek": "| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| K1 EURUSD ↓ (👀) | **PODPIRAM Z ZADRŽKI** | **NE-BLOKIRAJOČ**, pogojen s popravki P1–P3 |\n| K2 AUDUSD ↓ (💡) | **PODPIRAM Z ZADRŽKI** (kot 💡) | **NE-BLOKIRAJOČ** |\n| K3 USDCAD ↑ (💡) | **NE PODPIRAM** | **NE-BLOKIRAJOČ** za 💡, a teza je zastarela (glej §4 K3). Predlagam ⏸️ WAIT. |\n| K4 XAUUSD ↓ (💡) | **NE PODPIRAM** | **NE-BLOKIRAJOČ** (💡 nima vstopa), a SL/TP na GC=F odstrani. Predlagam ⏸️ WAIT. |\n| Bias USD BULLISH (srednje/tedensko) | **PODPIRAM Z ZADRŽKI** | smer DANES drži, **SMER PREMIKA »verjetno ohrani« ne drži** (glej §3) |\n\n**BLOKADE ni**, ker v senčnem načinu ni ✅ in nobena cena ni v coni.\nPred zaklepom dnevnika so **obvezni** popravki iz §6. Brez njih napovedi niso ocenljive brez presoje, Brier pa bo napihnjen.\n\n---",
+    "datoteka": "/forexai/_agenti/2026-11-30/IA-neodvisni-pregled.md"
+   }
+  ],
+  "ocene_neodvisnega": [
+   {
+    "ideja": "K1 EURUSD ↓ (👀)",
+    "ocena": "PODPIRAM Z ZADRŽKI",
+    "ugovor": "NE-BLOKIRAJOČ, pogojen s popravki P1–P3"
+   },
+   {
+    "ideja": "K2 AUDUSD ↓ (💡)",
+    "ocena": "PODPIRAM Z ZADRŽKI (kot 💡)",
+    "ugovor": "NE-BLOKIRAJOČ"
+   },
+   {
+    "ideja": "K3 USDCAD ↑ (💡)",
+    "ocena": "NE PODPIRAM",
+    "ugovor": "NE-BLOKIRAJOČ za 💡, a teza je zastarela (glej §4 K3). Predlagam ⏸️ WAIT."
+   },
+   {
+    "ideja": "K4 XAUUSD ↓ (💡)",
+    "ocena": "NE PODPIRAM",
+    "ugovor": "NE-BLOKIRAJOČ (💡 nima vstopa), a SL/TP na GC=F odstrani. Predlagam ⏸️ WAIT."
+   },
+   {
+    "ideja": "Bias USD BULLISH (srednje/tedensko)",
+    "ocena": "PODPIRAM Z ZADRŽKI",
+    "ugovor": "smer DANES drži, SMER PREMIKA »verjetno ohrani« ne drži (glej §3)"
+   }
+  ]
+ },
+ "zgodovina_biasa": [
+  {
+   "cas": "2026-11-30 21:20 CET",
+   "kaj": "vsi (prvi bias)",
+   "tocke": [
+    "Prejšnji: — (prazno) → trenutni: glej watchlist/BIAS.md (USD SR BULLISH, EUR/AUD SR BEARISH, GBP/CHF NEVTRALNO, JPY SR BEARISH/ted. NEJASNO, CAD SR BEARISH/ted. NEVTRALNO, NZD NEJASNO, XAU SR BEARISH).",
+    "Vir: prva celovita analiza reports/weekly/2026-11-30-prva-celovita-analiza.md; posnetek pred: watchlist/bias-history/2026-11-30-pred-prvo.md.",
+    "Opomba: SMER USD ≈50/50 do FOMC 9. 12.; reakcijski pogoj SR3 jun. 2027 ≥ 4,55 % (nadaljevanje) / < 4,50 % (proti NEVTRALNO)."
+   ]
+  }
+ ],
+ "danes_zate": null,
+ "pregled_trga": null,
+ "lekcije": [
+  {
+   "n": 9,
+   "naslov": "Maloprodaja in potrošnja",
+   "datum": "2. 11. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/09-maloprodaja-in-potrosnja.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 10,
+   "naslov": "Ponavljanje modula A + kviz",
+   "datum": "3. 11. 2026",
+   "modul": "A – Osnove ekonomije",
+   "datoteka": "/forexai/_lekcije/10-ponavljanje-modula-a-kviz.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 11,
+   "naslov": "Kaj je denar in kako ga ustvarjajo poslovne banke",
+   "datum": "4. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/11-kaj-je-denar-in-kako-ga-ustvarjajo-poslovne-banke.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 12,
+   "naslov": "Centralna banka – naloge in mandat, Fed proti ECB",
+   "datum": "5. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/12-centralna-banka-naloge-in-mandat-fed-proti-ecb.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 13,
+   "naslov": "Obrestna mera centralne banke in kako se prenese v gospodarstvo",
+   "datum": "6. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/13-obrestna-mera-centralne-banke-in-kako-se-prenese-v.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 14,
+   "naslov": "Zakaj višje obresti zavirajo inflacijo (in gospodarstvo)",
+   "datum": "7. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/14-zakaj-visje-obresti-zavirajo-inflacijo.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 15,
+   "naslov": "QE in QT – tiskanje denarja in krčenje bilance",
+   "datum": "8. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/15-qe-in-qt-tiskanje-denarja-in-krcenje-bilance.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 16,
+   "naslov": "Kako brati izjavo centralne banke – jastrebi, golobi in forward guidance",
+   "datum": "9. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/16-kako-brati-izjavo-centralne-banke-jastrebi-golobi-.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 17,
+   "naslov": "Dot plot, zapisniki in tiskovne konference",
+   "datum": "10. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/17-dot-plot-zapisniki-in-tiskovne-konference.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 18,
+   "naslov": "Kako trg vračuna pričakovanja – FedWatch in terminske obrestne mere",
+   "datum": "11. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/18-kako-trg-vracuna-pricakovanja-fedwatch-in-terminsk.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 19,
+   "naslov": "Glavne centralne banke na kratko – Fed, ECB, BoE, BoJ, SNB, RBA, BoC, RBNZ",
+   "datum": "12. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/19-glavne-centralne-banke-na-kratko-fed-ecb-boe-boj-s.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 20,
+   "naslov": "Ponavljanje modula B + kviz",
+   "datum": "13. 11. 2026",
+   "modul": "B – Denar, banke in centralne banke",
+   "datoteka": "/forexai/_lekcije/20-ponavljanje-modula-b-kviz.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 21,
+   "naslov": "Kredit, obrestna mera in tveganje neplačila",
+   "datum": "14. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/21-kredit-obrestna-mera-in-tveganje-neplacila.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 22,
+   "naslov": "Obveznice – kupon, cena, donosnost",
+   "datum": "15. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/22-obveznice-kupon-cena-donosnost.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 23,
+   "naslov": "Zakaj padejo cene obveznic, ko rastejo donosnosti",
+   "datum": "16. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/23-zakaj-padejo-cene-obveznic-ko-rastejo-donosnosti.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 24,
+   "naslov": "Krivulja donosnosti – normalna, ploska, obrnjena in recesija",
+   "datum": "17. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/24-krivulja-donosnosti-normalna-ploska-obrnjena-in-re.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 25,
+   "naslov": "2-letna proti 10-letni ameriški obveznici – kaj vsaka pove",
+   "datum": "18. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/25-2-letna-proti-10-letni-ameriski-obveznici-kaj-vsak.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 26,
+   "naslov": "Realne obrestne mere, inflacijska pričakovanja in TIPS",
+   "datum": "19. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/26-realne-obrestne-mere-inflacijska-pricakovanja-in-t.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 27,
+   "naslov": "Bonitetne ocene, razmiki (spreads) in visokodonosne obveznice",
+   "datum": "20. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/27-bonitetne-ocene-razmiki-in-visokodonosne-obveznice.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 28,
+   "naslov": "Državni dolg in proračunski primanjkljaj – kdaj postaneta problem",
+   "datum": "21. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/28-drzavni-dolg-in-proracunski-primanjkljaj-kdaj-post.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 29,
+   "naslov": "Kreditne krize – 2008 in evrska dolžniška kriza",
+   "datum": "22. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/29-kreditne-krize-2008-in-evrska-dolzniska-kriza.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 30,
+   "naslov": "Ponavljanje modula C – Krediti in obveznice",
+   "datum": "23. 11. 2026",
+   "modul": "C – Krediti in obveznice",
+   "datoteka": "/forexai/_lekcije/30-ponavljanje-modula-c-krediti-in-obveznice.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 31,
+   "naslov": "Kaj je delnica, lastništvo, dividenda",
+   "datum": "24. 11. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/31-kaj-je-delnica-lastnistvo-dividenda.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 32,
+   "naslov": "Kako se vrednoti podjetje – dobiček, P/E, rast",
+   "datum": "25. 11. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/32-kako-se-vrednoti-podjetje-dobicek-p-e-rast.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 33,
+   "naslov": "Borzni indeksi – S&P 500, Nasdaq, DAX",
+   "datum": "26. 11. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/33-borzni-indeksi-s-p-500-nasdaq-dax.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 34,
+   "naslov": "Zakaj obrestne mere vplivajo na cene delnic",
+   "datum": "27. 11. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/34-zakaj-obrestne-mere-vplivajo-na-cene-delnic.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 35,
+   "naslov": "Poslovni rezultati in sezona poročanja",
+   "datum": "28. 11. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/35-poslovni-rezultati-in-sezona-porocanja.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 36,
+   "naslov": "Sektorji in gospodarski cikel – cikličnost in defenzivnost",
+   "datum": "29. 11. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/36-sektorji-in-gospodarski-cikel-ciklicnost-in-defenz.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 37,
+   "naslov": "Risk-on in risk-off ter VIX",
+   "datum": "30. 11. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/37-risk-on-in-risk-off-ter-vix.md",
+   "kviz": true,
+   "danes_na_trgu": false
+  },
+  {
+   "n": 38,
+   "naslov": "Povezava delnice–valute – JPY, CHF, AUD in razpoloženje",
+   "datum": "1. 12. 2026",
+   "modul": "D – Delnice",
+   "datoteka": "/forexai/_lekcije/38-povezava-delnicevalute-jpy-chf-aud-in-razpolozenje.md",
+   "kviz": true,
+   "danes_na_trgu": false
   }
  ],
  "obresti": {

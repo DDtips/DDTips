@@ -4,16 +4,24 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const NAV_SECTIONS = [
-  { id: "ideje",    label: "TRADE IDEJE",    n: "★" },
-  { id: "rezultati", label: "STRAŽAR & REZULTATI", n: "✓" },
-  { id: "agenti",   label: "EKIPA FOREXAI",  n: "00" },
-  { id: "bias",     label: "MASTER BIAS",    n: "01" },
-  { id: "simulator",label: "SIMULATOR",       n: "02" },
-  { id: "yields",   label: "YIELD CURVE",     n: "03" },
-  { id: "sentiment",label: "SENTIMENT",        n: "04" },
-  { id: "guidance", label: "FORWARD GUIDANCE", n: "05" },
-  { id: "obresti",  label: "OBRESTI",          n: "06" },
-  { id: "makro",    label: "MAKRO & PODATKI",  n: "07" },
+  { id: "ideje",     label: "TRADE IDEJE",        n: "★",  tab: "danes" },
+  { id: "straza",    label: "STRAŽAR",            n: "!",  tab: "danes" },
+  { id: "mnenja",    label: "MNENJA AGENTOV",     n: "AI", tab: "analiza" },
+  { id: "agenti",    label: "BIAS & POROČILA",    n: "00", tab: "analiza" },
+  { id: "rezultati", label: "STRAŽAR & REZULTATI", n: "✓", tab: "analiza" },
+  { id: "bias",      label: "MASTER BIAS",        n: "01", tab: "podatki" },
+  { id: "simulator", label: "SIMULATOR",          n: "02", tab: "podatki" },
+  { id: "yields",    label: "YIELD CURVE",        n: "03", tab: "podatki" },
+  { id: "sentiment", label: "MOČ VALUT",          n: "04", tab: "podatki" },
+  { id: "guidance",  label: "FORWARD GUIDANCE",   n: "05", tab: "podatki" },
+  { id: "obresti",   label: "OBRESTI",            n: "06", tab: "podatki" },
+  { id: "makro",     label: "MAKRO & PODATKI",    n: "07", tab: "podatki" },
+];
+
+const TABS = [
+  { id: "danes", label: "DANES" },
+  { id: "analiza", label: "ANALIZA" },
+  { id: "podatki", label: "PODATKI" },
 ];
 
 const PAIR_LINKS = [
@@ -30,6 +38,12 @@ export default function ForexSidebarNav() {
   const [activeSec, setActiveSec] = useState("ideje");
   const pathname = usePathname();
   const isMain = pathname === "/forex";
+  const [tab, setTab] = useState("danes");
+  useEffect(() => {
+    const t = new URLSearchParams(window.location.search).get("zavihek");
+    setTab(t === "analiza" || t === "podatki" ? t : "danes");
+  }, [pathname]);
+  const sekcije = NAV_SECTIONS.filter((s) => s.tab === tab);
 
   const goTo = (id: string) => {
     const el = document.getElementById(id);
@@ -42,8 +56,8 @@ export default function ForexSidebarNav() {
   useEffect(() => {
     if (!isMain) return;
     const onScroll = () => {
-      let cur = NAV_SECTIONS[0].id;
-      for (const s of NAV_SECTIONS) {
+      let cur = sekcije[0]?.id ?? "";
+      for (const s of sekcije) {
         const el = document.getElementById(s.id);
         if (el && el.getBoundingClientRect().top < 120) cur = s.id;
       }
@@ -51,7 +65,7 @@ export default function ForexSidebarNav() {
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, [isMain]);
+  }, [isMain, tab]);
 
   const activeSlug = pathname.split("/pairs/")[1] ?? null;
 
@@ -64,8 +78,20 @@ export default function ForexSidebarNav() {
         {/* Section nav (only on main forex page) */}
         {isMain && (
           <>
+            <span className="px-6 mb-1 text-[8px] tracking-[0.3em] text-[#3A4048] font-bold uppercase">Zavihki</span>
+            {TABS.map((t) => (
+              <Link
+                key={t.id}
+                href={t.id === "danes" ? "/forex" : `/forex?zavihek=${t.id}`}
+                onClick={() => setTab(t.id)}
+                className={`flex items-center px-6 py-[8px] text-[10px] font-bold tracking-[0.14em] border-l-2 ${tab === t.id ? "text-[#E8B05C] border-l-[#E8B05C]" : "text-[#878E99] border-l-transparent hover:text-[#C6CAD1]"}`}
+              >
+                {t.label}
+              </Link>
+            ))}
+            <div className="mx-4 my-3 border-t border-white/[0.06]" />
             <span className="px-6 mb-1 text-[8px] tracking-[0.3em] text-[#3A4048] font-bold uppercase">Sekcije</span>
-            {NAV_SECTIONS.map((s) => (
+            {sekcije.map((s) => (
               <button
                 key={s.id}
                 onClick={() => goTo(s.id)}
@@ -88,6 +114,18 @@ export default function ForexSidebarNav() {
           className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#E8B05C] hover:text-white transition-colors border-l-2 border-l-transparent mb-2"
         >
           ▤ ANALIZE EKIPE
+        </Link>
+        <Link
+          href="/forex/backtest"
+          className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#8fb0ff] hover:text-white transition-colors border-l-2 border-l-transparent mb-2"
+        >
+          ⟲ BACKTEST
+        </Link>
+        <Link
+          href="/forex/ucenje"
+          className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#3DD68C] hover:text-white transition-colors border-l-2 border-l-transparent mb-2"
+        >
+          ✎ UČENJE
         </Link>
 
         {/* Back link when on pair page */}

@@ -8,9 +8,7 @@ import CalendarCard, { type EconomicEvent } from "./components/CalendarCard";
 import FundamentalSimulator from "./components/FundamentalSimulator";
 import ForwardGuidanceCard from "./components/ForwardGuidanceCard";
 import MacroBarometerCard from "./components/MacroBarometerCard";
-import RetailSentimentCard from "./components/RetailSentimentCard";
 import CarryTradeCard from "./components/CarryTradeCard";
-import CotReportCard from "./components/CotReportCard";
 import CurrencyStrengthCard from "./components/CurrencyStrengthCard";
 import ForexSubHeader from "./components/ForexSubHeader";
 import ForexSidebarNav from "./components/ForexSidebarNav";
@@ -22,6 +20,13 @@ import TradeIdejeCard from "./components/TradeIdejeCard";
 import DnevniKoledarCard from "./components/DnevniKoledarCard";
 import { RezultatiCard, StrazaCard } from "./components/RezultatiStrazaCard";
 import { FOREXAI } from "@/lib/forex/forexai";
+import Link from "next/link";
+import MnenjaAgentovCard from "./components/MnenjaAgentovCard";
+import ZgodovinaBiasaCard from "./components/ZgodovinaBiasaCard";
+import StatusVrstica from "./components/StatusVrstica";
+import DanesZateCard from "./components/DanesZateCard";
+import PoDomaceCard from "./components/PoDomaceCard";
+import PregledTrgaCard from "./components/PregledTrgaCard";
 
 import { fetchRates, fetchIndicators, fetchRisk, fetchYields, fetchMacroQuotes } from "@/lib/forex/data-fetchers";
 
@@ -112,7 +117,16 @@ function SectionHeading({ n, title, sub }: { n: string; title: string; sub: stri
   );
 }
 
-export default async function ForexPage() {
+const ZAVIHKI = [
+  { id: "danes", ime: "Danes", opis: "ideje · koledar · stražar" },
+  { id: "analiza", ime: "Analiza", opis: "bias · mnenja agentov · rezultati" },
+  { id: "podatki", ime: "Podatki", opis: "obresti · donosi · makro" },
+] as const;
+
+export default async function ForexPage({ searchParams }: { searchParams: { zavihek?: string } }) {
+  const zavihek = ZAVIHKI.some((z) => z.id === searchParams?.zavihek) ? searchParams.zavihek! : "danes";
+  const usd = FOREXAI.bias.valute.find((v) => v.Valuta === "USD");
+  const rezim = FOREXAI.mnenja?.agenti.find((a) => a.kratica === "SA")?.razdelek.replace(/^\d+\.\s*Trenutni režim:\s*/i, "");
   const riskData = await fetchRisk();
 
   return (
@@ -124,6 +138,22 @@ export default async function ForexPage() {
 
         <main className="flex-1 min-w-0 px-8 pb-24 pt-7 flex flex-col gap-9">
 
+          <nav className="flex flex-wrap gap-2 -mb-3">
+            {ZAVIHKI.map((z) => (
+              <Link key={z.id} href={z.id === "danes" ? "/forex" : `/forex?zavihek=${z.id}`}
+                className={`px-4 py-2 rounded-lg border text-[12px] font-bold tracking-[0.06em] ${zavihek === z.id ? "border-[#E8B05C]/60 bg-[#E8B05C]/10 text-[#E8B05C]" : "border-white/[0.08] bg-[#14161A] text-[#C6CAD1] hover:border-white/20"}`}>
+                {z.ime}
+                <span className="block text-[9px] font-normal text-[#5C6470]">{z.opis}</span>
+              </Link>
+            ))}
+          </nav>
+
+          {zavihek === "danes" && (
+            <>
+              <StatusVrstica usd={usd?.["Srednjeročni"]} razvrstitev={FOREXAI.bias.razvrstitev} rezim={rezim} dogodki={FOREXAI.koledar} />
+              <PoDomaceCard />
+              <DanesZateCard />
+              <PregledTrgaCard />
           {/* TRADE IDEJE – najprej */}
           <section id="ideje">
             <SectionHeading
@@ -139,19 +169,25 @@ export default async function ForexPage() {
             </div>
           </section>
 
-          {/* STRAŽAR IN REZULTATI */}
-          <section id="rezultati">
-            <SectionHeading
-              n="✓"
-              title="Stražar in rezultati"
-              sub="Kaj se je dogajalo pri idejah · koliko napovedi ekipe se uresniči"
-            />
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
-              <StrazaCard />
-              <RezultatiCard />
+          <section id="straza">
+            <SectionHeading n="!" title="Zadnja opozorila stražarja" sub="Cona, cilji, razveljavitve, objave – celoten seznam v zavihku Analiza" />
+            <StrazaCard najvec={6} />
+          </section>
+            </>
+          )}
+
+          {zavihek === "analiza" && (
+            <>
+              <PoDomaceCard />
+          <section id="mnenja">
+            <SectionHeading n="AI" title="Mnenja agentov in zgodovina biasa" sub="Vsak agent posebej · ocena neodvisnega · kdaj in zakaj se je pogled spremenil" />
+            <div className="grid grid-cols-1 xl:grid-cols-3 gap-5 items-start">
+              <div className="xl:col-span-2">
+                {FOREXAI.mnenja ? <MnenjaAgentovCard datum={FOREXAI.mnenja.datum} agenti={FOREXAI.mnenja.agenti} ocene={FOREXAI.mnenja.ocene_neodvisnega} /> : null}
+              </div>
+              <ZgodovinaBiasaCard />
             </div>
           </section>
-
           {/* 00 — EKIPA FOREXAI */}
           <section id="agenti">
             <SectionHeading
@@ -162,6 +198,18 @@ export default async function ForexPage() {
             <ForexAiCard />
           </section>
 
+          <section id="rezultati">
+            <SectionHeading n="✓" title="Stražar in rezultati" sub="Kaj se je dogajalo pri idejah · koliko napovedi ekipe se uresniči" />
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
+              <StrazaCard />
+              <RezultatiCard />
+            </div>
+          </section>
+            </>
+          )}
+
+          {zavihek === "podatki" && (
+            <>
           {/* 01 — MASTER BIAS */}
           <section id="bias">
             <SectionHeading
@@ -218,11 +266,9 @@ export default async function ForexPage() {
             <SectionHeading
               n="04"
               title="Sentiment & Pozicije"
-              sub="Retail (kontrarno) · institucije (C.O.T.) · relativna moč valut"
+              sub="Relativna moč valut (Retail in COT sta skrita, dokler nimata pravih podatkov)"
             />
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-5">
-              <RetailSentimentCard />
-              <CotReportCard />
               <Suspense fallback={<LoadingSkeleton />}>
                 <CurrencyStrengthSection />
               </Suspense>
@@ -283,6 +329,8 @@ export default async function ForexPage() {
             </div>
           </section>
 
+            </>
+          )}
         </main>
       </div>
 

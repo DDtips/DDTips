@@ -90,7 +90,6 @@ export const ECONOMIC_INDICATORS: Record<CurrencyCode, Record<string, string>> =
   },
   CHF: {
     "CPI Switzerland":   "CHECPIALLMINMEI",
-    "Unemployment Rate": "LRUNTTTTCHM156S",
   },
   CAD: {
     "CPI Canada":        "CPALCY01CAM661N",

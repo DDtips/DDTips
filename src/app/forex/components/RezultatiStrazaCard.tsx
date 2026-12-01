@@ -86,8 +86,8 @@ export function RezultatiCard() {
   );
 }
 
-export function StrazaCard() {
-  const z = FOREXAI.straza ?? [];
+export function StrazaCard({ najvec }: { najvec?: number } = {}) {
+  const z = (FOREXAI.straza ?? []).slice(0, najvec ?? 999);
   return (
     <div className={panel}>
       <div className="mb-4">
