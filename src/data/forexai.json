@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-01 20:34",
+ "izvozeno": "2026-12-01 22:06",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-01",
@@ -731,6 +731,195 @@
  ],
  "danes_zate": null,
  "pregled_trga": null,
+ "senca": {
+  "stanje": "Začeto: 2026-12-01 · Izbral: Dejan · Stanje: 🧪 SENČNI PREIZKUS (PENDING-CHANGES #32). To ni potrjena strategija in ni finančni nasvet. Realnih tradov ne odpiramo.",
+  "pravila": [
+   "Smer: samo v smeri fundamentalnega biasa (watchlist/BIAS.md).",
+   "Cona (1H): zadnja konsolidacija pred prebojem, torej območje, kjer je cena dlje stala (več ur, več dotikov). Narisana mora biti vnaprej, najkasneje večer pred dnem vstopa.",
+   "Vstop: limitno naročilo v sredini cone.",
+   "SL: nad cono pri sell oziroma pod cono pri buy, z rezervo ~5 pipov. Pravilo za rezervo določi Dejan.",
+   "TP: naslednja cona podpore/odpora ali zadnje dno/vrh. Alternativa je izhod v petek.",
+   "Čas: limit velja tor–čet. Pred objavami visokega pomena zapišemo, ali je bil limit aktiven čez objavo.",
+   "Beležimo vse primere, tudi tiste, kjer cena v cono ni prišla ali je cono prebila.",
+   "Ocena po ≥ 20 primerih (ne po posameznem): delež zadetkov, povprečni R, kolikokrat cena cone ni dosegla, primerjava z možnostma B in C na istih primerih."
+  ],
+  "primeri": [
+   {
+    "#": "0",
+    "Datum cone": "2026-11-30 (pon)",
+    "Par": "EURUSD",
+    "Smer": "sell",
+    "Cona": "1,0904–1,0925",
+    "Limit": "1,0915",
+    "SL": "1,0930",
+    "TP": "1,0864",
+    "Izpolnjeno?": "da (tor ~09:00 CET)",
+    "MAE (pipi)": "+11 (vrh 1,0926)",
+    "Izid": "TP 16:00 CET (dno 1,0852)",
+    "R": "+3,4",
+    "Opomba": "RETROSPEKTIVNO – ne šteje v vzorec. Cono sem določil po dogodku. Uporabljeno samo kot učni primer. Ta dan je naša sistemska cona (1,0935–1,0960) zgrešila."
+   }
+  ],
+  "steti": 0
+ },
+ "straza_spremlja": {
+  "posodobljeno": "2026-12-01 06:37 CET (XAUUSD-AU status 💡 → ⏸️, ravni nespremenjene)",
+  "ideje": [
+   {
+    "id": "EURUSD-K1",
+    "instrument": "EURUSD",
+    "smer": "sell",
+    "status": "👀",
+    "cone": [
+     "1.0935–1.099 (prodajna cona)"
+    ],
+    "cilji": [
+     "1.0867 (cilj 1)",
+     "1.0745 (cilj 2)"
+    ],
+    "razveljavitev": "nad 1.101"
+   },
+   {
+    "id": "AUDUSD-K2",
+    "instrument": "AUDUSD",
+    "smer": "sell",
+    "status": "💡",
+    "cone": [
+     "0.667–0.672 (prodajna cona)"
+    ],
+    "cilji": [
+     "0.656 (cilj 1)",
+     "0.643 (cilj 2)"
+    ],
+    "razveljavitev": "nad 0.675"
+   },
+   {
+    "id": "XAUUSD-AU",
+    "instrument": "XAUUSD",
+    "smer": "sell",
+    "status": "⏸️",
+    "cone": [
+     "3685–3701 (plitva prodajna cona)",
+     "3834–3892 (glavna prodajna cona)"
+    ],
+    "cilji": [
+     "3556 (cilj 1 (višje dno))",
+     "3500.3 (cilj 2 (zgornji rob podpore))"
+    ],
+    "razveljavitev": "nad 3892"
+   },
+   {
+    "id": "DXY-filter",
+    "instrument": "DXY",
+    "smer": "buy",
+    "status": "💡",
+    "cone": [
+     "103.48–103.85 (nakupna cona pullbacka)"
+    ],
+    "cilji": [
+     "104.59 (cilj (52-t vrh))"
+    ],
+    "razveljavitev": "pod 103.48"
+   }
+  ],
+  "obresti": [
+   "SR3 4.55: nad tem dolarska zgodba velja",
+   "SR3 4.5: pod tem USD proti nevtralno"
+  ],
+  "posebej": [
+   "JOLTS",
+   "ISM Manufacturing",
+   "Harmonized Index of Consumer Prices",
+   "Bullock"
+  ]
+ },
+ "tedensko": null,
+ "razlozeno": [
+  {
+   "datum": "2026-12-01",
+   "tema": "Naslov podatka (ISM 55,4 ≈ konsenz) skriva podkomponente: zaposlovanje↑, cene↓, JOLTS↑ – trg bere sestavo (kaj to pomeni za Fed), ne naslova; brez svežih kotacij poročila ne ponavljamo kot »novo«",
+   "raven": "2",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=1702-flash-ism-jolts-posodobitev.html"
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "Kaj od poteze ostane (T+60): obrestna pričakovanja (SOFR/2Y) obdržana = informacija o CB; delni povratek valute = verjetno pozicioniranje/likvidnost (hipoteza); različne dolžine odziva po sredstvih (zlato brez vrnitve)",
+   "raven": "2",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=1700-flash-ism-jolts-posodobitev.html"
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "Katera komponenta podatka premakne trg: ko je Fedova skrb trg dela, trg bere zaposlovanje/JOLTS, ne naslova ISM; vrstni red branja 2Y/SOFR → DXY → par; »cilj dosežen« stražarja = dotik cene, ne dobiček (vstopa ni bilo); pred-objavni drift ni ločljiv od reakcije brez podatka o tokovih",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=1628-flash-ism-jolts.html"
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "Kako ocenimo reakcijo na podatek: najprej 2Y/OIS (pričakovanja CB), šele nato valuta; ena 5M sveča ni reakcija; če meritve ni, je »ne vem« pošten odgovor",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=1200-flash-hicp-posodobitev.html"
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "Bazni učinek: sprememba y/y ≈ letošnji m/m − lanski m/m; zato velik m/m izpad premakne y/y manj (sezonski vzorec) – vedno vprašaj, kaj je bilo isti mesec lani",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=1112-flash-hicp.html"
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "y/y proti m/m: kaj gleda CB; izreden m/m izpad (jedro −0,7 %) = signal ali šum (sezonskost, enkratni učinek, napaka vira) → počakaj razčlenitev in naslednji mesec; neodziv cene lahko pomeni dvom v podatek (hipoteza)",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=1110-flash-hicp.html"
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "Ko trg odide brez nas: šibek pullback (ne doseže cone) kot znak močnega trenda; po preboju ne lovimo, čakamo test prebite ravni (točka razveljavitve)",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=1620-flash-ism-jolts.html"
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "Zakaj valuta ne pade kljub slabim podatkom: podatek vs. vračunano (whisper, predhodni nacionalni podatki) + pozicioniranje (kdo sploh še lahko prodaja) → izčrpanost biasa ≠ napačen bias",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=1107-flash-hicp.html"
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "Potrditev v coni: cona = vprašanje, ne signal; 1H zavrnitev (senčnik) → 15M nižji vrh → preboj višjega dna; zakaj ne prodajamo prvega dotika ob podatku; zapiranje kratkih ≠ novi kupci; sprejem nad cono",
+   "raven": "1",
+   "povezava": null
+  },
+  {
+   "datum": "2026-12-01",
+   "tema": "Likvidacija in margin calli: prisilna prodaja zlata ob skoku VIX; »kdo mora« proti »kdo želi«; potrjeni podatki (CME marže, COT, ETF) proti hipotezi – za nov. 2026 podatki še ❓",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-01&p=fx-analyses.html"
+  },
+  {
+   "datum": "2026-11-30",
+   "tema": "Zakaj zlato pada v ciklu dvigov (realne mere, oportunitetni strošek)",
+   "raven": "1",
+   "povezava": null
+  },
+  {
+   "datum": "2026-11-30",
+   "tema": "»Trg pred CB« in asimetrija razočaranja (sell the fact)",
+   "raven": "1",
+   "povezava": null
+  },
+  {
+   "datum": "2026-11-30",
+   "tema": "Kako trg vračunava pot CB: SOFR futures, implicirana mera = 100 − cena",
+   "raven": "1",
+   "povezava": null
+  },
+  {
+   "datum": "2026-11-30",
+   "tema": "Zakaj se donosi premikajo: kratki konec (pot CB) proti dolgemu (term premija); realna mera + breakeven",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-11-30-v2&p=fx-analyses.html"
+  }
+ ],
  "lekcije": [
   {
    "n": 1,
@@ -1274,62 +1463,30 @@
   }
  ],
  "obresti": {
-  "zajeto_utc": "2026-12-01T09:17:04Z",
+  "zajeto_utc": "2026-12-01T20:54:38Z",
   "vrstice": [
-   {
-    "id": "us2y",
-    "opis": "US 2Y nominalni donos",
-    "vrednost": 4.74,
-    "datum": "2026-11-30",
-    "sprem_5d_bp": 11.0,
-    "kakovost": "IZMERJENO"
-   },
-   {
-    "id": "us10y",
-    "opis": "US 10Y nominalni donos",
-    "vrednost": 4.93,
-    "datum": "2026-11-30",
-    "sprem_5d_bp": 1.0,
-    "kakovost": "IZMERJENO"
-   },
-   {
-    "id": "us10y_real",
-    "opis": "US 10Y REALNI donos (TIPS)",
-    "vrednost": 2.78,
-    "datum": "2026-11-30",
-    "sprem_5d_bp": 1.0,
-    "kakovost": "IZMERJENO"
-   },
-   {
-    "id": "us10y_bei",
-    "opis": "US 10Y inflacijska pričakovanja (breakeven)",
-    "vrednost": 2.15,
-    "datum": "2026-11-30",
-    "sprem_5d_bp": 0.0,
-    "kakovost": "IZMERJENO"
-   },
    {
     "id": "ea1y",
     "opis": "EA AAA 1Y spot donos",
-    "vrednost": 2.954,
-    "datum": "2026-11-27",
-    "sprem_5d_bp": 1.6,
+    "vrednost": 2.961,
+    "datum": "2026-11-30",
+    "sprem_5d_bp": 1.9,
     "kakovost": "PRIBLIŽEK"
    },
    {
     "id": "ea2y",
     "opis": "EA AAA 2Y spot donos",
-    "vrednost": 3.016,
-    "datum": "2026-11-27",
-    "sprem_5d_bp": -1.5,
+    "vrednost": 3.025,
+    "datum": "2026-11-30",
+    "sprem_5d_bp": -0.3,
     "kakovost": "PRIBLIŽEK"
    },
    {
     "id": "ea_fwd1y",
     "opis": "EA AAA terminska mera čez 1 leto (pot ECB)",
-    "vrednost": 3.117,
-    "datum": "2026-11-27",
-    "sprem_5d_bp": -0.8,
+    "vrednost": 3.13,
+    "datum": "2026-11-30",
+    "sprem_5d_bp": 0.5,
     "kakovost": "PRIBLIŽEK"
    },
    {
@@ -1339,22 +1496,6 @@
     "datum": "2026-11-30",
     "sprem_5d_bp": 0.2,
     "kakovost": "IZMERJENO"
-   },
-   {
-    "id": "us_ea_2y",
-    "opis": "Razlika 2Y US − EA AAA (gonilnik EURUSD)",
-    "vrednost": 1.674,
-    "datum": "2026-11-27",
-    "sprem_5d_bp": 3.9,
-    "kakovost": null
-   },
-   {
-    "id": "us_ea_fwd",
-    "opis": "US 2Y − EA terminska čez 1Y (razlika poti CB, PRIBLIŽEK)",
-    "vrednost": 1.573,
-    "datum": "2026-11-27",
-    "sprem_5d_bp": 6.5,
-    "kakovost": null
    }
   ]
  },

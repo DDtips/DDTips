@@ -28,6 +28,10 @@ import KoledarTedenCard from "./components/KoledarTedenCard";
 import BiasMrezaCard from "./components/BiasMrezaCard";
 import KljucneStevilkeCard from "./components/KljucneStevilkeCard";
 import NoviceCard from "./components/NoviceCard";
+import SencniPreizkusCard from "./components/SencniPreizkusCard";
+import StrazaSpremljaCard from "./components/StrazaSpremljaCard";
+import TedenskoCard from "./components/TedenskoCard";
+import MentorPrimerjavaCard from "./components/MentorPrimerjavaCard";
 import { FOREXAI } from "@/lib/forex/forexai";
 import { fetchRates, fetchIndicators, fetchRisk, fetchYields, fetchMacroQuotes } from "@/lib/forex/data-fetchers";
 
@@ -85,6 +89,9 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
   const usd = FOREXAI.bias.valute.find((v) => v.Valuta === "USD");
   const rezim = FOREXAI.mnenja?.agenti.find((a) => a.kratica === "SA")?.razdelek.replace(/^\d+\.\s*Trenutni režim:\s*/i, "");
   const riskData = await fetchRisk();
+  const dan = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Ljubljana", weekday: "short" }).format(new Date());
+  const vikend = dan === "Sat" || dan === "Sun";
+  const ted = FOREXAI.tedensko;
 
   return (
     <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
@@ -96,6 +103,7 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
         {zavihek === "pregled" && (
           <>
             <StatusVrstica usd={usd?.["Srednjeročni"]} razvrstitev={FOREXAI.bias.razvrstitev} rezim={rezim} dogodki={FOREXAI.koledar} />
+            {vikend && ted && <TedenskoCard obet={ted.obet} pregled={ted.pregled} zacetek={dan === "Sat" ? "pregled" : "obet"} />}
 
             <div className="grid grid-cols-1 xl:grid-cols-3 gap-5 items-start">
               <div className="xl:col-span-2">
@@ -109,7 +117,10 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
 
             <div className="grid grid-cols-1 xl:grid-cols-2 gap-5 items-start">
               <PoDomaceCard />
-              <DanesZateCard />
+              <div className="flex flex-col gap-5">
+                <DanesZateCard />
+                <MentorPrimerjavaCard kompaktno />
+              </div>
             </div>
 
             <section>
@@ -121,8 +132,11 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
             </section>
 
             <section>
-              <Naslov title="Opozorila stražarja" sub="Ko cena pride v cono, do cilja ali razveljavitve – stražar zapiše tu" />
-              <StrazaCard najvec={5} />
+              <Naslov title="Stražar" sub="Levo: ravni, ki jih spremlja · desno: kaj je zaznal (cona, cilj, razveljavitev, objava)" />
+              <div className="grid grid-cols-1 xl:grid-cols-2 gap-5 items-start">
+                <StrazaSpremljaCard />
+                <StrazaCard najvec={8} />
+              </div>
             </section>
           </>
         )}
@@ -143,6 +157,18 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
                   </Link>
                 </div>
               </div>
+            </section>
+
+            <MentorPrimerjavaCard />
+
+            <section>
+              <Naslov title="Tedensko" sub="Obet za teden (nedelja 19:00) in pregled preteklega tedna (sobota 08:00)" />
+              <TedenskoCard obet={ted?.obet} pregled={ted?.pregled} />
+            </section>
+
+            <section>
+              <Naslov title="Tvoj senčni preizkus" sub="Preverjamo vstop »možnost A« brez pravega denarja – odločitev po 20 primerih" />
+              <SencniPreizkusCard />
             </section>
 
             <section>

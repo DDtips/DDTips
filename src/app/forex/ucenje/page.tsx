@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import ForexZavihki from "../components/ForexZavihki";
 import { FOREXAI } from "@/lib/forex/forexai";
 import BralnikLekcije from "./BralnikLekcije";
+import RazlozenoCard from "../components/RazlozenoCard";
 
 export const metadata = { title: "Učenje – fundamentalna analiza" };
 
@@ -22,6 +23,7 @@ export default function UcenjePage({ searchParams }: { searchParams: { n?: strin
         <h1 className="mt-2 text-[20px] font-bold tracking-[0.06em]">Učenje – fundamentalna analiza</h1>
         <p className="text-[11px] text-[#5C6470] mt-1 mb-6">60 lekcij v 6 modulih, ena na dan (● = današnja). Vse so odprte – lahko greš naprej po svojem tempu. Vsaka nova lekcija poveže snov z dogajanjem na trgu tisti dan. Izobraževalna vsebina, ne finančni nasvet.</p>
 
+        <RazlozenoCard />
         <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-6 items-start">
           <aside className="lg:sticky lg:top-32 flex flex-col gap-4 max-h-[calc(100vh-150px)] overflow-y-auto pr-1">
             {moduli.map((m) => (

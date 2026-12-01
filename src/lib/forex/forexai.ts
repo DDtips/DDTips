@@ -33,6 +33,13 @@ export interface ForexAiPodatki {
   zgodovina_biasa?: { cas: string; kaj: string; tocke: string[] }[];
   danes_zate?: { mapa: string; vrstice: string[] } | null;
   pregled_trga?: { mapa: string; md: string } | null;
+  senca?: { stanje: string; pravila: string[]; primeri: Vrstica[]; steti: number } | null;
+  straza_spremlja?: {
+    posodobljeno: string; obresti: string[]; posebej: string[];
+    ideje: { id: string; instrument: string; smer: string; status: string; cone: string[]; cilji: string[]; razveljavitev: string }[];
+  } | null;
+  tedensko?: { pregled?: { datum: string; md: string }; obet?: { datum: string; md: string } } | null;
+  razlozeno?: { datum: string; tema: string; raven: string; povezava: string | null }[];
   lekcije?: { n: number; naslov: string; datum: string; modul: string; datoteka: string; kviz: boolean; danes_na_trgu: boolean }[];
   backtest?: {
     datum: string; pripravljeno: string; obdobje: Record<string, unknown[]>; osnovna: string; pravila: string;

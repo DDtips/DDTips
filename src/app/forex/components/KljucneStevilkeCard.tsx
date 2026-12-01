@@ -48,6 +48,21 @@ export default function KljucneStevilkeCard() {
           </div>
         ))}
       </div>
+      <details className="mt-2">
+        <summary className="text-[11px] text-[#9AA3AE] cursor-pointer hover:text-white">Vse meritve ekipe ({(FOREXAI.obresti?.vrstice ?? []).length})</summary>
+        <table className="w-full text-[11px] mt-2">
+          <tbody>
+            {(FOREXAI.obresti?.vrstice ?? []).map((v) => (
+              <tr key={v.id} className="border-t border-white/[0.05]">
+                <td className="py-1 pr-2 text-[#C6CAD1]">{v.opis}{v.kakovost !== "IZMERJENO" && <span className="text-[#5C6470]"> ({v.kakovost.toLowerCase()})</span>}</td>
+                <td className="py-1 pr-2 text-right font-mono text-white">{v.vrednost.toFixed(2)} %</td>
+                <td className={`py-1 pr-2 text-right font-mono ${(v.sprem_5d_bp ?? 0) > 0 ? "text-[#3DD68C]" : (v.sprem_5d_bp ?? 0) < 0 ? "text-[#FF6B7E]" : "text-[#5C6470]"}`}>{v.sprem_5d_bp != null ? `${v.sprem_5d_bp > 0 ? "+" : ""}${v.sprem_5d_bp.toFixed(0)} bt` : "–"}</td>
+                <td className="py-1 text-right text-[9px] text-[#5C6470]">{v.datum}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </details>
     </Kartica>
   );
 }
