@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-02 12:40",
+ "izvozeno": "2026-12-02 13:20",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -518,6 +518,14 @@
  },
  "straza": [
   {
+   "cas": "2026-12-02 12:46",
+   "besedilo": "EURUSD-K1-NY: približevanje coni NY cona (samo ob šibkem ADP) 1,08820–1,09000 (oddaljenost 0,00128, 0,22 ATR)"
+  },
+  {
+   "cas": "2026-12-02 12:41",
+   "besedilo": "EURUSD-K1-NY: dosežen cilj 1 1,08740"
+  },
+  {
    "cas": "2026-12-02 11:06",
    "besedilo": "JPY šibkejši od košarice (-2,5σ v 60 min) brez objave – možna nova zgodba, preveri novice"
   },
@@ -668,14 +676,6 @@
   {
    "cas": "2026-12-01 11:04",
    "besedilo": "AUDUSD ↓ -0,09 % v 15 min (3,0× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-01 11:02",
-   "besedilo": "EUR Core Harmonized Index of Consumer Prices (MoM): -0,7% (pričak. ❓, prej. 0,3)"
-  },
-  {
-   "cas": "2026-12-01 11:01",
-   "besedilo": "EUR Harmonized Index of Consumer Prices (YoY): 3,7% (pričak. 3,9, prej. 4,0)"
   }
  ],
  "backtest": null,
@@ -1612,30 +1612,30 @@
   }
  ],
  "obresti": {
-  "zajeto_utc": "2026-12-02T10:43:46Z",
+  "zajeto_utc": "2026-12-02T12:20:11Z",
   "vrstice": [
    {
     "id": "ea1y",
     "opis": "EA AAA 1Y spot donos",
-    "vrednost": 2.961,
-    "datum": "2026-11-30",
-    "sprem_5d_bp": 1.9,
+    "vrednost": 2.998,
+    "datum": "2026-12-01",
+    "sprem_5d_bp": 5.3,
     "kakovost": "PRIBLIŽEK"
    },
    {
     "id": "ea2y",
     "opis": "EA AAA 2Y spot donos",
-    "vrednost": 3.025,
-    "datum": "2026-11-30",
-    "sprem_5d_bp": -0.3,
+    "vrednost": 3.073,
+    "datum": "2026-12-01",
+    "sprem_5d_bp": 5.6,
     "kakovost": "PRIBLIŽEK"
    },
    {
     "id": "ea_fwd1y",
     "opis": "EA AAA terminska mera čez 1 leto (pot ECB)",
-    "vrednost": 3.13,
-    "datum": "2026-11-30",
-    "sprem_5d_bp": 0.5,
+    "vrednost": 3.195,
+    "datum": "2026-12-01",
+    "sprem_5d_bp": 8.1,
     "kakovost": "PRIBLIŽEK"
    },
    {
@@ -2240,6 +2240,16 @@
    "actual": "6.6%"
   },
   {
+   "title": "ECB's Kocher speech",
+   "country": "EUR",
+   "date": "2026-12-02",
+   "time": "12:15",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
    "title": "ADP Employment Change",
    "country": "USD",
    "date": "2026-12-02",
@@ -2515,7 +2525,7 @@
    "date": "2026-12-03",
    "time": "16:00",
    "impact": "High",
-   "estimate": "54.6",
+   "estimate": "54.5",
    "previous": "54.5",
    "actual": null
   },
@@ -2595,7 +2605,7 @@
    "date": "2026-12-04",
    "time": "14:30",
    "impact": "High",
-   "estimate": "20.3",
+   "estimate": "20.0",
    "previous": "-4.7",
    "actual": null
   },
@@ -2705,7 +2715,7 @@
    "date": "2026-12-04",
    "time": "16:00",
    "impact": "High",
-   "estimate": "52.5",
+   "estimate": "53.0",
    "previous": "51.5",
    "actual": null
   },
