@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-02 13:20",
+ "izvozeno": "2026-12-02 14:44",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -518,6 +518,14 @@
  },
  "straza": [
   {
+   "cas": "2026-12-02 14:42",
+   "besedilo": "XAUUSD-AU: približevanje coni plitva prodajna cona 3685,0–3701,0 (oddaljenost 19,0, 0,19 ATR)"
+  },
+  {
+   "cas": "2026-12-02 14:16",
+   "besedilo": "USD ADP Employment Change: 76 (pričak. 80,0, prej. 86,0)"
+  },
+  {
    "cas": "2026-12-02 12:46",
    "besedilo": "EURUSD-K1-NY: približevanje coni NY cona (samo ob šibkem ADP) 1,08820–1,09000 (oddaljenost 0,00128, 0,22 ATR)"
   },
@@ -668,14 +676,6 @@
   {
    "cas": "2026-12-01 14:45",
    "besedilo": "CAD močnejši od košarice (+2,7σ v 60 min) brez objave – možna nova zgodba, preveri novice"
-  },
-  {
-   "cas": "2026-12-01 11:08",
-   "besedilo": "EURUSD-K1: približevanje coni prodajna cona 1,09350–1,09900 (oddaljenost 0,00127, 0,22 ATR)"
-  },
-  {
-   "cas": "2026-12-01 11:04",
-   "besedilo": "AUDUSD ↓ -0,09 % v 15 min (3,0× običajno za to uro)"
   }
  ],
  "backtest": null,
@@ -2257,7 +2257,7 @@
    "impact": "High",
    "estimate": "80.0",
    "previous": "86.0",
-   "actual": null
+   "actual": "76.0"
   },
   {
    "title": "ECB's Lane speech",
