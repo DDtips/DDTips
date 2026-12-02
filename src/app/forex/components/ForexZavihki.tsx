@@ -6,7 +6,7 @@ import { usePathname, useSearchParams } from "next/navigation";
 export const ZAVIHKI = [
   { id: "pregled", href: "/forex", ime: "Pregled", opis: "koledar · bias · ideje", ikona: "◉" },
   { id: "novice", href: "/forex?zavihek=novice", ime: "Novice", opis: "vse na enem mestu", ikona: "≡" },
-  { id: "analiza", href: "/forex?zavihek=analiza", ime: "Analize", opis: "pregled trga · agenti", ikona: "✦" },
+  { id: "analiza", href: "/forex?zavihek=analiza", ime: "Analize", opis: "trg · novice · research", ikona: "✦" },
   { id: "mentor", href: "/forex/mentor", ime: "Mentor", opis: "vprašaj in se uči", ikona: "?" },
   { id: "ucenje", href: "/forex/ucenje", ime: "Učenje", opis: "60 lekcij", ikona: "✎" },
   { id: "podatki", href: "/forex?zavihek=podatki", ime: "Podatki", opis: "obresti · makro", ikona: "▦" },

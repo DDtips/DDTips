@@ -32,7 +32,7 @@ import SencniPreizkusCard from "./components/SencniPreizkusCard";
 import StrazaSpremljaCard from "./components/StrazaSpremljaCard";
 import TedenskoCard from "./components/TedenskoCard";
 import MentorPrimerjavaCard from "./components/MentorPrimerjavaCard";
-import AnalizaPorociloCard from "./components/AnalizaPorociloCard";
+import KanalPorociloCard from "./components/KanalPorociloCard";
 import { FOREXAI } from "@/lib/forex/forexai";
 import { fetchRates, fetchIndicators, fetchRisk, fetchYields, fetchMacroQuotes } from "@/lib/forex/data-fetchers";
 
@@ -87,7 +87,15 @@ const PARI = [
   { slug: "aud-usd", label: "AUD/USD" }, { slug: "usd-cad", label: "USD/CAD" }, { slug: "usd-chf", label: "USD/CHF" }, { slug: "xau-usd", label: "XAU/USD" },
 ];
 
-export default async function ForexPage({ searchParams }: { searchParams: { zavihek?: string } }) {
+const POGLEDI = [
+  { id: "trg", ime: "Analiza trga", opis: "cene · cone · buy/sell · napoved", ikona: "📈" },
+  { id: "novice", ime: "Novice in fundamenti", opis: "novice · geopolitika · koledar", ikona: "📰" },
+  { id: "research", ime: "Research", opis: "tema tedna v globino", ikona: "🔬" },
+  { id: "ekipa", ime: "Ekipa in rezultati", opis: "agenti · napovedi · preizkus", ikona: "👥" },
+] as const;
+
+export default async function ForexPage({ searchParams }: { searchParams: { zavihek?: string; pogled?: string } }) {
+  const pogled = POGLEDI.some((p) => p.id === searchParams?.pogled) ? searchParams.pogled! : "trg";
   const z = searchParams?.zavihek;
   const zavihek = z === "novice" || z === "analiza" || z === "podatki" ? z : "pregled";
   const usd = FOREXAI.bias.valute.find((v) => v.Valuta === "USD");
@@ -149,67 +157,86 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
 
         {zavihek === "analiza" && (
           <>
-            <section>
-              <Naslov title="Trade ideje" sub="Cona narisana vnaprej · vstop samo v oknu 09–11 ali 14–16 in samo s potrditvijo (📘 lekcija 58) · ⏸️ = zdaj ne" />
-              <TradeIdejeCard />
-            </section>
+            <nav className="flex flex-wrap gap-2">
+              {POGLEDI.map((p) => (
+                <Link key={p.id} href={`/forex?zavihek=analiza&pogled=${p.id}`}
+                  className={`px-4 py-2.5 rounded-xl border text-left ${pogled === p.id ? "border-[#E8B05C]/60 bg-[#E8B05C]/10" : "border-white/[0.08] bg-[#14161A] hover:border-white/20"}`}>
+                  <span className={`block text-[13px] font-bold ${pogled === p.id ? "text-[#E8B05C]" : "text-[#E8EAEC]"}`}>{p.ikona} {p.ime}</span>
+                  <span className="block text-[10.5px] text-[#6B7380]">{p.opis}</span>
+                </Link>
+              ))}
+            </nav>
 
-            <section>
-              <Naslov title="Analiza ekipe z grafi" sub="Celotno današnje poročilo: zgodba, grafi s conami in cilji, scenariji. Graf odpreš na celem zaslonu z gumbom zgoraj desno." />
-              <AnalizaPorociloCard mape={FOREXAI.porocila} />
-            </section>
+            {pogled === "trg" && (
+              <>
+                <section>
+                  <Naslov title="Trade ideje" sub="Cona narisana vnaprej · vstop samo v oknu 09–11 ali 14–16 in samo s potrditvijo (📘 lekcija 58) · ⏸️ = zdaj ne" />
+                  <TradeIdejeCard />
+                </section>
+                <section>
+                  <Naslov title="Analiza trga ekipe" sub="Kaj so naredile cene, kaj se je zgodilo v naših conah, zakaj je bil kje buy ali sell, kaj pričakujemo – z grafi" />
+                  <KanalPorociloCard mape={FOREXAI.porocila} datoteka="fx-analyses.html" prazno="Analiza trga nastane vsako jutro ob 08:00." />
+                </section>
+                <details className="fx-panel p-4">
+                  <summary className="cursor-pointer text-[13px] font-bold text-[#E8EAEC]">Pregled trga po domače (pripoved ekipe)</summary>
+                  <div className="mt-3"><PregledTrgaCard /></div>
+                </details>
+                <MentorPrimerjavaCard kanal="analize" />
+              </>
+            )}
 
-            <section>
-              <Naslov title="Pregled trga" sub="Kaj se dogaja na trgu – zgodba dneva, ki jo napiše ekipa (drugo mnenje poleg mentorja). Česar ne razumeš, vprašaj Mentorja." />
-              <div className="grid grid-cols-1 xl:grid-cols-3 gap-5 items-start">
-                <div className="xl:col-span-2"><PregledTrgaCard /></div>
-                <div className="flex flex-col gap-5">
+            {pogled === "novice" && (
+              <>
+                <section>
+                  <Naslov title="Novice in fundamenti ekipe" sub="Kaj se je zgodilo, geopolitika, centralne banke, koledar z urami, kaj trg gleda ta teden" />
+                  <KanalPorociloCard mape={FOREXAI.porocila} datoteka="fx-news-fundamentals.html" prazno="Novice in fundamenti nastanejo vsako jutro ob 08:00." />
+                </section>
+                <MentorPrimerjavaCard kanal="novice" />
+              </>
+            )}
+
+            {pogled === "research" && (
+              <>
+                <section>
+                  <Naslov title="Research ekipe" sub="Ena poglobljena tema tedna (nedelja 19:00): mehanizem, podatki, scenariji 6–24 mesecev, kaj pomeni za valute in zlato" />
+                  <KanalPorociloCard mape={FOREXAI.porocila} datoteka="fx-research.html" prazno="Prvi research ekipa pripravi v nedeljo ob 19:00." />
+                </section>
+                <MentorPrimerjavaCard kanal="research" />
+              </>
+            )}
+
+            {pogled === "ekipa" && (
+              <>
+                <div className="grid grid-cols-1 xl:grid-cols-2 gap-5 items-start">
                   <PoDomaceCard />
-                  <Link href="/forex/analize" className="group fx-panel p-4 flex items-center gap-3.5 hover:!border-[#E8B05C]/50 bg-gradient-to-br from-[#E8B05C]/[0.08] to-transparent">
-                    <span className="grid place-items-center w-10 h-10 rounded-xl bg-[#E8B05C]/15 text-[#E8B05C] text-[18px] shrink-0">▤</span>
-                    <span className="min-w-0">
-                      <span className="block text-[13.5px] font-semibold text-[#F5D29B]">Celotna poročila ekipe <span className="inline-block transition-transform group-hover:translate-x-1">→</span></span>
-                      <span className="block text-[11.5px] text-[#7A828E] mt-0.5">FX Analyses in FX News &amp; Fundamentals z grafi, za vsak dan.</span>
-                    </span>
-                  </Link>
+                  <TedenskoCard obet={ted?.obet} pregled={ted?.pregled} />
                 </div>
-              </div>
-            </section>
-
-            <MentorPrimerjavaCard />
-
-            <section>
-              <Naslov title="Tedensko" sub="Obet za teden (nedelja 19:00) in pregled preteklega tedna (sobota 08:00)" />
-              <TedenskoCard obet={ted?.obet} pregled={ted?.pregled} />
-            </section>
-
-            <section>
-              <Naslov title="Tvoj senčni preizkus" sub="Preverjamo vstop »možnost A« brez pravega denarja – odločitev po 20 primerih" />
-              <SencniPreizkusCard />
-            </section>
-
-            <section>
-              <Naslov title="Mnenja agentov" sub="Kaj misli vsak od 5 agentov in kako se je pogled spreminjal" />
-              <div className="grid grid-cols-1 xl:grid-cols-3 gap-5 items-start">
-                <div className="xl:col-span-2">
-                  {FOREXAI.mnenja ? <MnenjaAgentovCard datum={FOREXAI.mnenja.datum} agenti={FOREXAI.mnenja.agenti} ocene={FOREXAI.mnenja.ocene_neodvisnega} /> : null}
-                </div>
-                <ZgodovinaBiasaCard />
-              </div>
-            </section>
-
-            <section>
-              <Naslov title="Bias in ideje (podrobno)" />
-              <ForexAiCard />
-            </section>
-
-            <section>
-              <Naslov title="Kako dobro ekipa napoveduje" sub="Vse napovedi se zapišejo in kasneje ocenijo – tako vidiš, ali jim lahko zaupaš" />
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
-                <RezultatiCard />
-                <StrazaCard />
-              </div>
-            </section>
+                <details className="fx-panel p-4" open>
+                  <summary className="cursor-pointer text-[13px] font-bold text-[#E8EAEC]">Mnenja agentov in zgodovina biasa</summary>
+                  <div className="mt-3 grid grid-cols-1 xl:grid-cols-3 gap-5 items-start">
+                    <div className="xl:col-span-2">
+                      {FOREXAI.mnenja ? <MnenjaAgentovCard datum={FOREXAI.mnenja.datum} agenti={FOREXAI.mnenja.agenti} ocene={FOREXAI.mnenja.ocene_neodvisnega} /> : null}
+                    </div>
+                    <ZgodovinaBiasaCard />
+                  </div>
+                </details>
+                <details className="fx-panel p-4">
+                  <summary className="cursor-pointer text-[13px] font-bold text-[#E8EAEC]">Kako dobro ekipa napoveduje</summary>
+                  <div className="mt-3 grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
+                    <RezultatiCard />
+                    <StrazaCard />
+                  </div>
+                </details>
+                <details className="fx-panel p-4">
+                  <summary className="cursor-pointer text-[13px] font-bold text-[#E8EAEC]">Tvoj senčni preizkus »možnost A«</summary>
+                  <div className="mt-3"><SencniPreizkusCard /></div>
+                </details>
+                <details className="fx-panel p-4">
+                  <summary className="cursor-pointer text-[13px] font-bold text-[#E8EAEC]">Bias in ideje (podrobna tabela)</summary>
+                  <div className="mt-3"><ForexAiCard /></div>
+                </details>
+              </>
+            )}
           </>
         )}
 

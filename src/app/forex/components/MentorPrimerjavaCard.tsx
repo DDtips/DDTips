@@ -6,7 +6,7 @@ import Markdown from "./Markdown";
 type V = { id: string; datum: string; naslov: string; povzetek: string; primerjava: string };
 
 /** Mentor proti ekipi: slovenski povzetek mentorjeve analize in primerjava z agenti. Vidi samo lastnik. */
-export default function MentorPrimerjavaCard({ kompaktno = false }: { kompaktno?: boolean }) {
+export default function MentorPrimerjavaCard({ kompaktno = false, kanal }: { kompaktno?: boolean; kanal?: "novice" | "analize" | "research" }) {
   const [vrst, setVrst] = useState<V[] | null>(null);
   const [skrij, setSkrij] = useState(false);
   const [izbran, setIzbran] = useState(0);
@@ -19,7 +19,7 @@ export default function MentorPrimerjavaCard({ kompaktno = false }: { kompaktno?
       if (r.status === 401 || r.status === 403) { setSkrij(true); return; }
       const d = await r.json();
       if (d.napaka) setNapaka(d.napaka);
-      setVrst(d.vrstice ?? []);
+      setVrst(((d.vrstice ?? []) as V[]).filter((x) => !kanal || x.naslov.startsWith(`[${kanal}]`)).map((x) => ({ ...x, naslov: x.naslov.replace(/^\[\w+\]\s*/, "") })));
     })().catch(() => setSkrij(true));
   }, []);
 
@@ -30,7 +30,7 @@ export default function MentorPrimerjavaCard({ kompaktno = false }: { kompaktno?
     <section className="fx-panel border border-[#C792EA]/30 p-4 md:p-5">
       <div className="flex flex-wrap items-start justify-between gap-2 mb-3">
         <div>
-          <h2 className="text-[14px] font-bold text-[#E8EAEC]">Mentor proti ekipi <span className="text-[10px] font-normal text-[#C792EA] ml-1">🔒 vidiš samo ti</span></h2>
+          <h2 className="text-[14px] font-bold text-[#E8EAEC]">Mentor proti ekipi{kanal ? ` · ${({ novice: "novice", analize: "analiza trga", research: "research" } as const)[kanal]}` : ""} <span className="text-[10px] font-normal text-[#C792EA] ml-1">🔒 vidiš samo ti</span></h2>
           <p className="text-[11px] text-[#6B7380] mt-0.5">Kaj pravi mentor (povzetek v slovenščini) in kje se z agenti strinjata ali ne. Pošlji mi njegovo analizo in se pojavi tu.</p>
         </div>
         {vrst && vrst.length > 1 && (
@@ -41,7 +41,7 @@ export default function MentorPrimerjavaCard({ kompaktno = false }: { kompaktno?
       </div>
 
       {vrst === null ? <p className="text-[12px] text-[#5C6470]">Nalagam…</p>
-        : !v ? <p className="text-[12px] text-[#6B7380]">{napaka?.includes("forex_mentor") ? "Tabela v Supabase še ni ustvarjena." : "Še ni mentorjevih analiz. Prilepi mi jo v klepet in jo dodam."}</p>
+        : !v ? <p className="text-[12px] text-[#6B7380]">{napaka?.includes("forex_mentor") ? "Tabela v Supabase še ni ustvarjena." : kanal ? `Še ni mentorjeve objave iz tega kanala. Kopiraj jo v Discordu in v Terminalu napiši mentor-${kanal}.` : "Še ni mentorjevih analiz. Prilepi mi jo v klepet in jo dodam."}</p>
         : (
           <div className={kompaktno ? "" : "grid grid-cols-1 xl:grid-cols-2 gap-5"}>
             <div>
