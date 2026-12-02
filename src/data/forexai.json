@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-02 17:23",
+ "izvozeno": "2026-12-02 17:24",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -3910,6 +3910,16 @@
   "ocene": [],
   "sistem": [
    {
+    "naslov": "2026-12-02 – sestavljanke (swing zgodbe), sprotne novice, samo launchd",
+    "tocke": [
+     "Urniki samo prek launchd na Macu z najnovejšim Claude Code iz aplikacije (`streznik/mac/claude_pot.sh`, model opus); podvojene naloge v aplikaciji Claude odstranjene.",
+     "Nov zbiralnik novic `tools/novice.py` (RSS: FXStreet, Investing, MarketWatch, CNBC, Fed, ECB, BoE, Google News) vsakih 5 min → `data/novice/`.",
+     "Sestavljanke `watchlist/teze/<INSTRUMENT>.md` (predloga `templates/teza.md`): zgodba, kosi, znaki obrata (fundament + trg + tehnika), tehnične cone in graf. Prve: EURUSD, AUDUSD, XAUUSD, USDJPY.",
+     "Sprotna ocena sestavljank (`streznik/navodila/sestavljanke.md`) vsakih 30 min samo ob novih pomembnih novicah, največ 6× na dan; jutro, sobota in nedelja sestavljanke posodobijo.",
+     "Stran DDTips: razdelka »Swing sestavljanke« (cone na grafu) in »Kaj se je spremenilo« (sprotne ocene, dnevnik zgodb, pomembni naslovi, spremembe sistema)."
+    ]
+   },
+   {
     "naslov": "2026-12-01 (16:50) – Senčni preizkus vstopa »možnost A«",
     "tocke": [
      "Dejan je izbral možnost A (limit v coni) za preizkus v senčnem načinu. Vpisano kot PENDING-CHANGES #32 (stanje 🧪 SENČNI PREIZKUS). STRATEGY.md **ni** spremenjen.",
@@ -4026,19 +4036,6 @@
      ".claude/settings.json: prepoved urejanja originalnega gradiva v knowledge/ podmapah.",
      "Zabeležena dvojnika (nič izbrisano): fundamental/2.29 „kopija“ (bajtno enaka), psychology tema 1 v dveh različicah.",
      "Gradivo še ni analizirano. Strategija še ni povzeta."
-    ]
-   },
-   {
-    "naslov": "2026-11-29 – faza učenja: sklopi S2–S5 (vsi preostali PDF-ji)",
-    "tocke": [
-     "Dejanova usmeritev zapisana v `topics/BIAS-METODOLOGIJA.md` (⭐): brez umetnih uteži podatkov, pomembnost po aktualnem makro okolju, gradivo = temelj, ne omejitev. STRATEGY.md ni spremenjen.",
-     "Obdelali: risk-trading-coach (3 vzporedni zagoni A/B/C: learning/1.4, mindset/1.1–1.3, psych 1–29), sentiment-analyst (psych 30–34).",
-     "Ugotovljeno: `psychology/1.Uloga emocija u trgovanju 2.pdf` je slikovna kompilacija lekcij 01–10 → ♻️ DVOJNIK (potrdil independent-analyst).",
-     "Nove datoteke: `topics/ucenje-mindset/01–02`, `psihologija-traderja/01–08`, `psihologija-trga/01–02`, sinteze `PSIHOLOGIJA-TRADERJA.md`, `PSIHOLOGIJA-TRGA.md`, `UCENJE-IN-RAZVOJ.md`.",
-     "Neodvisni pregled: `topics/REVIEW-S2-S5.md` – PODPIRAM Z ZADRŽKI; 10 manjših popravkov (✏️). Glavni Claude vnesel vsebinske dopolnitve V1–V4 v sinteze.",
-     "Tehnično: prekinitev zaradi omejitve porabe; delo shranjeno, nadaljevano brez izgub.",
-     "PENDING-CHANGES: dodani predlogi #9–#19 (ČAKA). Nič ni potrjeno.",
-     "Status: vseh 72 PDF obdelanih; čaka 7 videov (S6)."
     ]
    }
   ]
