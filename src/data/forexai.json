@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-01 22:31",
+ "izvozeno": "2026-12-02 08:57",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-01",
@@ -499,6 +499,46 @@
  },
  "straza": [
   {
+   "cas": "2026-12-02 08:45",
+   "besedilo": "CHF Consumer Price Index (YoY): 1,4% (pričak. ❓, prej. 1,5)"
+  },
+  {
+   "cas": "2026-12-02 07:16",
+   "besedilo": "ZT ↑ +0,03 % v 60 min (5,4× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-02 05:15",
+   "besedilo": "XAUUSD ↑ +0,54 % v 60 min (3,4× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-02 03:15",
+   "besedilo": "AUD Gross Domestic Product (QoQ): 0,3% (pričak. 0,5, prej. 0,4, rev. 0,5)"
+  },
+  {
+   "cas": "2026-12-02 01:10",
+   "besedilo": "DXY: podatki zastareli (61 min, vir yahoo) – premikov ne ocenjujem"
+  },
+  {
+   "cas": "2026-12-01 23:11",
+   "besedilo": "USDCAD ↓ -0,09 % v 60 min (3,3× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 23:01",
+   "besedilo": "NZD šibkejši od košarice (-3,3σ v 60 min) brez objave – možna nova zgodba, preveri novice"
+  },
+  {
+   "cas": "2026-12-01 23:01",
+   "besedilo": "CHF močnejši od košarice (+6,1σ v 60 min) brez objave – možna nova zgodba, preveri novice"
+  },
+  {
+   "cas": "2026-12-01 23:01",
+   "besedilo": "USDCHF ↓ -0,19 % v 15 min (15,3× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-01 22:41",
+   "besedilo": "GBPUSD ↑ +0,03 % v 15 min (3,1× običajno za to uro)"
+  },
+  {
    "cas": "2026-12-01 22:31",
    "besedilo": "EUR šibkejši od košarice (-2,9σ v 60 min) brez objave – možna nova zgodba, preveri novice"
   },
@@ -617,38 +657,6 @@
   {
    "cas": "2026-12-01 09:14",
    "besedilo": "CHF močnejši od košarice (+2,8σ v 60 min) brez objave – možna nova zgodba, preveri novice"
-  },
-  {
-   "cas": "2026-12-01 09:04",
-   "besedilo": "AUDUSD ↑ +0,12 % v 15 min (3,6× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-01 09:04",
-   "besedilo": "USDCHF ↓ -0,25 % v 60 min (4,2× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-01 08:00",
-   "besedilo": "Vir swissquote nedosegljiv: vir nedosegljiv"
-  },
-  {
-   "cas": "2026-12-01 08:00",
-   "besedilo": "Vir twelvedata nedosegljiv: vir nedosegljiv"
-  },
-  {
-   "cas": "2026-12-01 08:00",
-   "besedilo": "Vir yahoo nedosegljiv: vir nedosegljiv"
-  },
-  {
-   "cas": "2026-12-01 08:00",
-   "besedilo": "Vir fxstreet nedosegljiv: vir nedosegljiv"
-  },
-  {
-   "cas": "2026-12-01 07:20",
-   "besedilo": "ZT ↓ -0,01 % v 15 min (4,0× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-01 06:30",
-   "besedilo": "CNY RatingDog Manufacturing PMI: 51,6 (pričak. 51,5, prej. 52,0)"
   }
  ],
  "backtest": null,
@@ -1479,7 +1487,7 @@
   }
  ],
  "obresti": {
-  "zajeto_utc": "2026-12-01T20:54:38Z",
+  "zajeto_utc": "2026-12-02T07:57:03Z",
   "vrstice": [
    {
     "id": "ea1y",
@@ -1508,14 +1516,544 @@
    {
     "id": "estr",
     "opis": "€STR (dnevna)",
-    "vrednost": 2.445,
-    "datum": "2026-11-30",
-    "sprem_5d_bp": 0.2,
+    "vrednost": 2.444,
+    "datum": "2026-12-01",
+    "sprem_5d_bp": 0.0,
     "kakovost": "IZMERJENO"
    }
   ]
  },
  "koledar": [
+  {
+   "title": "Large Retailer Sales",
+   "country": "JPY",
+   "date": "2026-11-30",
+   "time": "00:50",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "2.0%",
+   "actual": "2.0%"
+  },
+  {
+   "title": "Retail Trade (YoY)",
+   "country": "JPY",
+   "date": "2026-11-30",
+   "time": "00:50",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "2.3%",
+   "actual": "3.6%"
+  },
+  {
+   "title": "Retail Trade s.a (MoM)",
+   "country": "JPY",
+   "date": "2026-11-30",
+   "time": "00:50",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "-0.7%",
+   "actual": "1.8%"
+  },
+  {
+   "title": "TD-MI Inflation Gauge (YoY)",
+   "country": "AUD",
+   "date": "2026-11-30",
+   "time": "01:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "4.9%",
+   "actual": "4.3%"
+  },
+  {
+   "title": "BoJ Governor Ueda speech",
+   "country": "JPY",
+   "date": "2026-11-30",
+   "time": "02:05",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "NBS Manufacturing PMI",
+   "country": "CNY",
+   "date": "2026-11-30",
+   "time": "02:30",
+   "impact": "High",
+   "estimate": "49.5",
+   "previous": "49.3",
+   "actual": "49.4"
+  },
+  {
+   "title": "NBS Non-Manufacturing PMI",
+   "country": "CNY",
+   "date": "2026-11-30",
+   "time": "02:30",
+   "impact": "High",
+   "estimate": "49.6",
+   "previous": "49.7",
+   "actual": "49.7"
+  },
+  {
+   "title": "BoJ Governor Ueda speech",
+   "country": "JPY",
+   "date": "2026-11-30",
+   "time": "06:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Retail Sales (MoM)",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": "1.6%",
+   "previous": "-2.0%",
+   "actual": "0.5%"
+  },
+  {
+   "title": "Retail Sales (YoY)",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "08:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "-2.3%",
+   "actual": "-2.1%"
+  },
+  {
+   "title": "Gross Domestic Product (QoQ)",
+   "country": "CHF",
+   "date": "2026-11-30",
+   "time": "09:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "1.9%",
+   "actual": "-0.1%"
+  },
+  {
+   "title": "Gross Domestic Product (YoY)",
+   "country": "CHF",
+   "date": "2026-11-30",
+   "time": "09:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "2.8%",
+   "actual": "2.7%"
+  },
+  {
+   "title": "Consumer Price Index (EU Norm) (YoY)",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "5.6%",
+   "previous": "5.6%",
+   "actual": "5.6%"
+  },
+  {
+   "title": "Consumer Price Index (YoY)",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "5.6%",
+   "previous": "5.5%",
+   "actual": "5.5%"
+  },
+  {
+   "title": "Gross Domestic Product Quarterly (YoY)",
+   "country": "INR",
+   "date": "2026-11-30",
+   "time": "11:30",
+   "impact": "Medium",
+   "estimate": "7.6%",
+   "previous": "7.8%",
+   "actual": "7.9%"
+  },
+  {
+   "title": "Consumer Price Index (MoM)",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "impact": "High",
+   "estimate": "-0.3%",
+   "previous": "-0.2%",
+   "actual": "-0.5%"
+  },
+  {
+   "title": "Consumer Price Index (YoY)",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "impact": "High",
+   "estimate": "2.7%",
+   "previous": "2.8%",
+   "actual": "2.6%"
+  },
+  {
+   "title": "Harmonized Index of Consumer Prices (MoM)",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "impact": "Medium",
+   "estimate": "-0.5%",
+   "previous": "-0.1%",
+   "actual": "-0.6%"
+  },
+  {
+   "title": "Harmonized Index of Consumer Prices (YoY)",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "impact": "High",
+   "estimate": "2.7%",
+   "previous": "2.8%",
+   "actual": "2.7%"
+  },
+  {
+   "title": "Gross Domestic Product (MoM)",
+   "country": "CAD",
+   "date": "2026-11-30",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": "-0.1%",
+   "previous": "0.0%",
+   "actual": "-0.3%"
+  },
+  {
+   "title": "Gross Domestic Product (QoQ)",
+   "country": "CAD",
+   "date": "2026-11-30",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "0.8%",
+   "actual": "0.5%"
+  },
+  {
+   "title": "Gross Domestic Product Annualized",
+   "country": "CAD",
+   "date": "2026-11-30",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": "1.5%",
+   "previous": "3.3%",
+   "actual": "2.2%"
+  },
+  {
+   "title": "ECB's President Lagarde speech",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "15:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Chicago PMI",
+   "country": "USD",
+   "date": "2026-11-30",
+   "time": "15:45",
+   "impact": "Medium",
+   "estimate": "55.0",
+   "previous": "55.3",
+   "actual": "57.4"
+  },
+  {
+   "title": "ECB's President Lagarde speech",
+   "country": "EUR",
+   "date": "2026-11-30",
+   "time": "17:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Unemployment Rate",
+   "country": "JPY",
+   "date": "2026-12-01",
+   "time": "00:30",
+   "impact": "Medium",
+   "estimate": "2.4%",
+   "previous": "2.4%",
+   "actual": "2.4%"
+  },
+  {
+   "title": "Building Permits (MoM)",
+   "country": "AUD",
+   "date": "2026-12-01",
+   "time": "01:30",
+   "impact": "Medium",
+   "estimate": "-3.6%",
+   "previous": "5.1%",
+   "actual": "-1.1%"
+  },
+  {
+   "title": "RatingDog Manufacturing PMI",
+   "country": "CNY",
+   "date": "2026-12-01",
+   "time": "02:45",
+   "impact": "High",
+   "estimate": "51.5",
+   "previous": "52.0",
+   "actual": "51.6"
+  },
+  {
+   "title": "HSBC Manufacturing PMI",
+   "country": "INR",
+   "date": "2026-12-01",
+   "time": "06:00",
+   "impact": "Medium",
+   "estimate": "55.3",
+   "previous": "56.0",
+   "actual": "55.7"
+  },
+  {
+   "title": "Real Retail Sales (YoY)",
+   "country": "CHF",
+   "date": "2026-12-01",
+   "time": "08:30",
+   "impact": "Medium",
+   "estimate": "0.5%",
+   "previous": "1.6%",
+   "actual": "3.8%"
+  },
+  {
+   "title": "HCOB Manufacturing PMI",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "09:15",
+   "impact": "Medium",
+   "estimate": "52.5",
+   "previous": "52.2",
+   "actual": "52.3"
+  },
+  {
+   "title": "RBA Governor Bullock speech",
+   "country": "AUD",
+   "date": "2026-12-01",
+   "time": "09:20",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "HCOB Manufacturing PMI",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "09:45",
+   "impact": "Medium",
+   "estimate": "49.6",
+   "previous": "49.4",
+   "actual": "50.6"
+  },
+  {
+   "title": "HCOB Manufacturing PMI",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "09:55",
+   "impact": "Medium",
+   "estimate": "55.0",
+   "previous": "55.0",
+   "actual": "55.1"
+  },
+  {
+   "title": "Gross Domestic Product (QoQ)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "impact": "Medium",
+   "estimate": "0.0%",
+   "previous": "0.0%",
+   "actual": "0.1%"
+  },
+  {
+   "title": "Gross Domestic Product (YoY)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "impact": "Medium",
+   "estimate": "0.8%",
+   "previous": "0.8%",
+   "actual": "0.9%"
+  },
+  {
+   "title": "Core Harmonized Index of Consumer Prices (MoM)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "0.3%",
+   "actual": "-0.7%"
+  },
+  {
+   "title": "Core Harmonized Index of Consumer Prices (YoY)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": "2.6%",
+   "previous": "2.6%",
+   "actual": "2.4%"
+  },
+  {
+   "title": "Harmonized Index of Consumer Prices (MoM)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": "-0.4%",
+   "previous": "0.5%",
+   "actual": "-0.6%"
+  },
+  {
+   "title": "Harmonized Index of Consumer Prices (YoY)",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": "3.9%",
+   "previous": "4.0%",
+   "actual": "3.7%"
+  },
+  {
+   "title": "BoE's Breeden speech",
+   "country": "GBP",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "S&P Global Manufacturing PMI",
+   "country": "CAD",
+   "date": "2026-12-01",
+   "time": "15:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "49.6",
+   "actual": "50.1"
+  },
+  {
+   "title": "ECB's Cipollone speech",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "15:50",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Fed's Bowman speech",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "ISM Manufacturing Employment Index",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "52.4",
+   "actual": "54.2"
+  },
+  {
+   "title": "ISM Manufacturing New Orders Index",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "55.5",
+   "actual": "56.9"
+  },
+  {
+   "title": "ISM Manufacturing PMI",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "High",
+   "estimate": "55.0",
+   "previous": "55.5",
+   "actual": "55.4"
+  },
+  {
+   "title": "ISM Manufacturing Prices Paid",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": "71.0",
+   "previous": "75.2",
+   "actual": "70.2"
+  },
+  {
+   "title": "JOLTS Job Openings",
+   "country": "USD",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": "7.46",
+   "previous": "7.523",
+   "actual": "7.739"
+  },
+  {
+   "title": "ECB's Lane speech",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "16:45",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "ECB's Lane speech",
+   "country": "EUR",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Building Permits s.a. (MoM)",
+   "country": "NZD",
+   "date": "2026-12-01",
+   "time": "22:45",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "-7.9%",
+   "actual": "-1.1%"
+  },
+  {
+   "title": "AiG Industry Index",
+   "country": "AUD",
+   "date": "2026-12-01",
+   "time": "23:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "-19.1",
+   "actual": "-25.5"
+  },
   {
    "title": "Gross Domestic Product (QoQ)",
    "country": "AUD",
@@ -1524,7 +2062,27 @@
    "impact": "High",
    "estimate": "0.5%",
    "previous": "0.4%",
-   "actual": null
+   "actual": "0.3%"
+  },
+  {
+   "title": "Gross Domestic Product (YoY)",
+   "country": "AUD",
+   "date": "2026-12-02",
+   "time": "01:30",
+   "impact": "Medium",
+   "estimate": "2.1%",
+   "previous": "2.1%",
+   "actual": "1.9%"
+  },
+  {
+   "title": "Consumer Price Index (MoM)",
+   "country": "CHF",
+   "date": "2026-12-02",
+   "time": "08:30",
+   "impact": "Medium",
+   "estimate": "-0.3%",
+   "previous": "0.2%",
+   "actual": "-0.3%"
   },
   {
    "title": "Consumer Price Index (YoY)",
@@ -1534,7 +2092,7 @@
    "impact": "High",
    "estimate": null,
    "previous": "1.5%",
-   "actual": null
+   "actual": "1.4%"
   },
   {
    "title": "ECB's President Lagarde speech",
@@ -1547,6 +2105,16 @@
    "actual": null
   },
   {
+   "title": "Unemployment Rate",
+   "country": "EUR",
+   "date": "2026-12-02",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "6.5%",
+   "previous": "6.5%",
+   "actual": null
+  },
+  {
    "title": "ADP Employment Change",
    "country": "USD",
    "date": "2026-12-02",
@@ -1554,6 +2122,1266 @@
    "impact": "High",
    "estimate": "80.0",
    "previous": "86.0",
+   "actual": null
+  },
+  {
+   "title": "ECB's Lane speech",
+   "country": "EUR",
+   "date": "2026-12-02",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "ECB's Schnabel speech",
+   "country": "EUR",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "ECB's Vujčić speech",
+   "country": "EUR",
+   "date": "2026-12-02",
+   "time": "18:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "ECB's Sleijpen speech",
+   "country": "EUR",
+   "date": "2026-12-02",
+   "time": "20:05",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "S&P Global Composite PMI",
+   "country": "AUD",
+   "date": "2026-12-02",
+   "time": "23:00",
+   "impact": "Medium",
+   "estimate": "46.1",
+   "previous": "46.1",
+   "actual": null
+  },
+  {
+   "title": "S&P Global Services PMI",
+   "country": "AUD",
+   "date": "2026-12-02",
+   "time": "23:00",
+   "impact": "Medium",
+   "estimate": "46.2",
+   "previous": "46.2",
+   "actual": null
+  },
+  {
+   "title": "Exports (MoM)",
+   "country": "AUD",
+   "date": "2026-12-03",
+   "time": "01:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "2.3%",
+   "actual": null
+  },
+  {
+   "title": "Imports (MoM)",
+   "country": "AUD",
+   "date": "2026-12-03",
+   "time": "01:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "-3.3%",
+   "actual": null
+  },
+  {
+   "title": "Trade Balance (MoM)",
+   "country": "AUD",
+   "date": "2026-12-03",
+   "time": "01:30",
+   "impact": "High",
+   "estimate": "1510.0",
+   "previous": "2826.0",
+   "actual": null
+  },
+  {
+   "title": "RatingDog Services PMI",
+   "country": "CNY",
+   "date": "2026-12-03",
+   "time": "02:45",
+   "impact": "High",
+   "estimate": "50.6",
+   "previous": "50.8",
+   "actual": null
+  },
+  {
+   "title": "HSBC Composite PMI",
+   "country": "INR",
+   "date": "2026-12-03",
+   "time": "06:00",
+   "impact": "Medium",
+   "estimate": "56.3",
+   "previous": "56.3",
+   "actual": null
+  },
+  {
+   "title": "HSBC Services PMI",
+   "country": "INR",
+   "date": "2026-12-03",
+   "time": "06:00",
+   "impact": "Medium",
+   "estimate": "55.9",
+   "previous": "55.3",
+   "actual": null
+  },
+  {
+   "title": "Consumer Price Index (YoY)",
+   "country": "TRY",
+   "date": "2026-12-03",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "29.77%",
+   "actual": null
+  },
+  {
+   "title": "HCOB Services PMI",
+   "country": "EUR",
+   "date": "2026-12-03",
+   "time": "09:15",
+   "impact": "Medium",
+   "estimate": "56.5",
+   "previous": "57.2",
+   "actual": null
+  },
+  {
+   "title": "HCOB Composite PMI",
+   "country": "EUR",
+   "date": "2026-12-03",
+   "time": "09:55",
+   "impact": "Medium",
+   "estimate": "55.0",
+   "previous": "55.0",
+   "actual": null
+  },
+  {
+   "title": "HCOB Services PMI",
+   "country": "EUR",
+   "date": "2026-12-03",
+   "time": "09:55",
+   "impact": "Medium",
+   "estimate": "54.0",
+   "previous": "54.0",
+   "actual": null
+  },
+  {
+   "title": "ECB's President Lagarde speech",
+   "country": "EUR",
+   "date": "2026-12-03",
+   "time": "10:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "HCOB Composite PMI",
+   "country": "EUR",
+   "date": "2026-12-03",
+   "time": "10:00",
+   "impact": "Medium",
+   "estimate": "51.7",
+   "previous": "51.7",
+   "actual": null
+  },
+  {
+   "title": "Producer Price Index (MoM)",
+   "country": "EUR",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "1.5%",
+   "previous": "2.5%",
+   "actual": null
+  },
+  {
+   "title": "Producer Price Index (YoY)",
+   "country": "EUR",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "12.6%",
+   "previous": "11.1%",
+   "actual": null
+  },
+  {
+   "title": "Challenger Job Cuts",
+   "country": "USD",
+   "date": "2026-12-03",
+   "time": "11:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "43.994",
+   "actual": null
+  },
+  {
+   "title": "Initial Jobless Claims",
+   "country": "USD",
+   "date": "2026-12-03",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": "195.0",
+   "previous": "189.0",
+   "actual": null
+  },
+  {
+   "title": "S&P Global Composite PMI",
+   "country": "USD",
+   "date": "2026-12-03",
+   "time": "15:45",
+   "impact": "Medium",
+   "estimate": "54.6",
+   "previous": "54.6",
+   "actual": null
+  },
+  {
+   "title": "Factory Orders (MoM)",
+   "country": "USD",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": "0.4%",
+   "previous": "1.8%",
+   "actual": null
+  },
+  {
+   "title": "ISM Services Employment Index",
+   "country": "USD",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "51.4",
+   "actual": null
+  },
+  {
+   "title": "ISM Services New Orders Index",
+   "country": "USD",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "55.9",
+   "actual": null
+  },
+  {
+   "title": "ISM Services PMI",
+   "country": "USD",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "impact": "High",
+   "estimate": "54.6",
+   "previous": "54.5",
+   "actual": null
+  },
+  {
+   "title": "ISM Services Prices Paid",
+   "country": "USD",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "73.0",
+   "actual": null
+  },
+  {
+   "title": "RBI Interest Rate Decision (Repo Rate)",
+   "country": "INR",
+   "date": "2026-12-04",
+   "time": "05:30",
+   "impact": "Medium",
+   "estimate": "5.75%",
+   "previous": "5.5%",
+   "actual": null
+  },
+  {
+   "title": "ECB's Vujčić speech",
+   "country": "EUR",
+   "date": "2026-12-04",
+   "time": "09:20",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Retail Sales (MoM)",
+   "country": "EUR",
+   "date": "2026-12-04",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "0.4%",
+   "previous": "-0.7%",
+   "actual": null
+  },
+  {
+   "title": "Retail Sales (YoY)",
+   "country": "EUR",
+   "date": "2026-12-04",
+   "time": "11:00",
+   "impact": "High",
+   "estimate": "0.4%",
+   "previous": "0.4%",
+   "actual": null
+  },
+  {
+   "title": "ECB's Lane speech",
+   "country": "EUR",
+   "date": "2026-12-04",
+   "time": "14:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Average Hourly Wages (YoY)",
+   "country": "CAD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "2.0%",
+   "actual": null
+  },
+  {
+   "title": "Net Change in Employment",
+   "country": "CAD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": "20.3",
+   "previous": "-4.7",
+   "actual": null
+  },
+  {
+   "title": "Unemployment Rate",
+   "country": "CAD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": "6.6%",
+   "previous": "6.7%",
+   "actual": null
+  },
+  {
+   "title": "Average Hourly Earnings (MoM)",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": "0.3%",
+   "previous": "0.4%",
+   "actual": null
+  },
+  {
+   "title": "Average Hourly Earnings (YoY)",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": "3.0%",
+   "previous": "3.1%",
+   "actual": null
+  },
+  {
+   "title": "Labor Force Participation Rate",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "61.9%",
+   "actual": null
+  },
+  {
+   "title": "Nonfarm Payrolls",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": "90.0",
+   "previous": "165.0",
+   "actual": null
+  },
+  {
+   "title": "U6 Underemployment Rate",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "7.9%",
+   "actual": null
+  },
+  {
+   "title": "Unemployment Rate",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": "4.1%",
+   "previous": "4.1%",
+   "actual": null
+  },
+  {
+   "title": "Ivey Purchasing Managers Index",
+   "country": "CAD",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "56.4",
+   "actual": null
+  },
+  {
+   "title": "Ivey Purchasing Managers Index s.a",
+   "country": "CAD",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": "58.0",
+   "previous": "58.3",
+   "actual": null
+  },
+  {
+   "title": "Michigan Consumer Expectations Index",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "52.9",
+   "actual": null
+  },
+  {
+   "title": "Michigan Consumer Sentiment Index",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "impact": "High",
+   "estimate": "52.5",
+   "previous": "51.5",
+   "actual": null
+  },
+  {
+   "title": "UoM 1-year Consumer Inflation Expectations",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "3.7%",
+   "actual": null
+  },
+  {
+   "title": "UoM 5-year Consumer Inflation Expectation",
+   "country": "USD",
+   "date": "2026-12-04",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "3.3%",
+   "actual": null
+  },
+  {
+   "title": "ECB's Nagel speech",
+   "country": "EUR",
+   "date": "2026-12-04",
+   "time": "16:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "ECB's Lane speech",
+   "country": "EUR",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Factory Orders n.s.a. (YoY)",
+   "country": "EUR",
+   "date": "2026-12-07",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "3.3%",
+   "actual": null
+  },
+  {
+   "title": "Factory Orders s.a. (MoM)",
+   "country": "EUR",
+   "date": "2026-12-07",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "4.4%",
+   "actual": null
+  },
+  {
+   "title": "BoE's Governor Bailey speech",
+   "country": "GBP",
+   "date": "2026-12-07",
+   "time": "10:15",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Sentix Investor Confidence",
+   "country": "EUR",
+   "date": "2026-12-07",
+   "time": "10:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "2.4",
+   "actual": null
+  },
+  {
+   "title": "Employment Change (QoQ)",
+   "country": "EUR",
+   "date": "2026-12-07",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "0.0%",
+   "previous": "0.0%",
+   "actual": null
+  },
+  {
+   "title": "Gross Domestic Product s.a. (QoQ)",
+   "country": "EUR",
+   "date": "2026-12-07",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "0.4%",
+   "previous": "0.4%",
+   "actual": null
+  },
+  {
+   "title": "Gross Domestic Product s.a. (YoY)",
+   "country": "EUR",
+   "date": "2026-12-07",
+   "time": "11:00",
+   "impact": "Medium",
+   "estimate": "1.3%",
+   "previous": "1.3%",
+   "actual": null
+  },
+  {
+   "title": "BoE's Breeden speech",
+   "country": "GBP",
+   "date": "2026-12-07",
+   "time": "11:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "BoE's Ramsden speech",
+   "country": "GBP",
+   "date": "2026-12-07",
+   "time": "12:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Labor Cash Earnings (YoY)",
+   "country": "JPY",
+   "date": "2026-12-08",
+   "time": "00:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "4.6%",
+   "actual": null
+  },
+  {
+   "title": "Current Account n.s.a.",
+   "country": "JPY",
+   "date": "2026-12-08",
+   "time": "00:50",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "2372.0¥",
+   "actual": null
+  },
+  {
+   "title": "Gross Domestic Product (QoQ)",
+   "country": "JPY",
+   "date": "2026-12-08",
+   "time": "00:50",
+   "impact": "High",
+   "estimate": "0.0%",
+   "previous": "0.0%",
+   "actual": null
+  },
+  {
+   "title": "Gross Domestic Product Annualized",
+   "country": "JPY",
+   "date": "2026-12-08",
+   "time": "00:50",
+   "impact": "Medium",
+   "estimate": "-0.1%",
+   "previous": "-0.1%",
+   "actual": null
+  },
+  {
+   "title": "Gross Domestic Product Deflator (YoY)",
+   "country": "JPY",
+   "date": "2026-12-08",
+   "time": "00:50",
+   "impact": "Medium",
+   "estimate": "2.4%",
+   "previous": "2.4%",
+   "actual": null
+  },
+  {
+   "title": "BRC Like-For-Like Retail Sales (YoY)",
+   "country": "GBP",
+   "date": "2026-12-08",
+   "time": "01:01",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "1.1%",
+   "actual": null
+  },
+  {
+   "title": "Exports (YoY)",
+   "country": "CNY",
+   "date": "2026-12-08",
+   "time": "04:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "35.2%",
+   "actual": null
+  },
+  {
+   "title": "Exports (YoY) CNY",
+   "country": "CNY",
+   "date": "2026-12-08",
+   "time": "04:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "28.7%",
+   "actual": null
+  },
+  {
+   "title": "Imports (YoY)",
+   "country": "CNY",
+   "date": "2026-12-08",
+   "time": "04:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "41.6%",
+   "actual": null
+  },
+  {
+   "title": "Imports (YoY) CNY",
+   "country": "CNY",
+   "date": "2026-12-08",
+   "time": "04:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "34.7%",
+   "actual": null
+  },
+  {
+   "title": "Trade Balance CNY",
+   "country": "CNY",
+   "date": "2026-12-08",
+   "time": "04:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "712.78",
+   "actual": null
+  },
+  {
+   "title": "Trade Balance USD",
+   "country": "CNY",
+   "date": "2026-12-08",
+   "time": "04:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "105.28$",
+   "actual": null
+  },
+  {
+   "title": "Consumer Confidence",
+   "country": "IDR",
+   "date": "2026-12-08",
+   "time": "04:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "119.9",
+   "actual": null
+  },
+  {
+   "title": "RBA Interest Rate Decision",
+   "country": "AUD",
+   "date": "2026-12-08",
+   "time": "04:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": "4.85%",
+   "actual": null
+  },
+  {
+   "title": "RBA Monetary Policy Statement",
+   "country": "AUD",
+   "date": "2026-12-08",
+   "time": "04:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "RBA Rate Statement",
+   "country": "AUD",
+   "date": "2026-12-08",
+   "time": "04:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "RBA Press Conference",
+   "country": "AUD",
+   "date": "2026-12-08",
+   "time": "05:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Industrial Production n.s.a. w.d.a. (YoY)",
+   "country": "EUR",
+   "date": "2026-12-08",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "0.4%",
+   "actual": null
+  },
+  {
+   "title": "Industrial Production s.a. (MoM)",
+   "country": "EUR",
+   "date": "2026-12-08",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "0.7%",
+   "actual": null
+  },
+  {
+   "title": "ADP Employment Change 4-week average",
+   "country": "USD",
+   "date": "2026-12-08",
+   "time": "14:15",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "21.0",
+   "actual": null
+  },
+  {
+   "title": "Nonfarm Productivity",
+   "country": "USD",
+   "date": "2026-12-08",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "3.6%",
+   "actual": null
+  },
+  {
+   "title": "Unit Labor Costs",
+   "country": "USD",
+   "date": "2026-12-08",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "-0.7%",
+   "actual": null
+  },
+  {
+   "title": "Gross Domestic Product Growth (QoQ) ",
+   "country": "KRW",
+   "date": "2026-12-09",
+   "time": "00:00",
+   "impact": "Medium",
+   "estimate": "1.0%",
+   "previous": "1.0%",
+   "actual": null
+  },
+  {
+   "title": "RBNZ Interest Rate Decision",
+   "country": "NZD",
+   "date": "2026-12-09",
+   "time": "02:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "2.75%",
+   "actual": null
+  },
+  {
+   "title": "RBNZ Monetary Policy Review",
+   "country": "NZD",
+   "date": "2026-12-09",
+   "time": "02:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Consumer Price Index (MoM)",
+   "country": "CNY",
+   "date": "2026-12-09",
+   "time": "02:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "0.0%",
+   "actual": null
+  },
+  {
+   "title": "Consumer Price Index (YoY)",
+   "country": "CNY",
+   "date": "2026-12-09",
+   "time": "02:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": "0.7%",
+   "actual": null
+  },
+  {
+   "title": "Producer Price Index (YoY)",
+   "country": "CNY",
+   "date": "2026-12-09",
+   "time": "02:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "5.7%",
+   "actual": null
+  },
+  {
+   "title": "RBNZ Press Conference",
+   "country": "NZD",
+   "date": "2026-12-09",
+   "time": "03:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Trade Balance s.a.",
+   "country": "EUR",
+   "date": "2026-12-09",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "15.6€",
+   "actual": null
+  },
+  {
+   "title": "Headline Inflation",
+   "country": "MXN",
+   "date": "2026-12-09",
+   "time": "13:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "0.65%",
+   "actual": null
+  },
+  {
+   "title": "BoC Interest Rate Decision",
+   "country": "CAD",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "impact": "High",
+   "estimate": null,
+   "previous": "2.5%",
+   "actual": null
+  },
+  {
+   "title": "BoC Monetary Policy Statement",
+   "country": "CAD",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Existing Home Sales Change (MoM)",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "16:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "-5.5%",
+   "actual": null
+  },
+  {
+   "title": "BoC Press Conference",
+   "country": "CAD",
+   "date": "2026-12-09",
+   "time": "16:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Fed Interest Rate Decision",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "4.0%",
+   "actual": null
+  },
+  {
+   "title": "Fed Monetary Policy Statement",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "FOMC Economic Projections",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Interest Rate Projections - 1st year",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "4.1%",
+   "actual": null
+  },
+  {
+   "title": "Interest Rate Projections - 2nd year",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "3.9%",
+   "actual": null
+  },
+  {
+   "title": "Interest Rate Projections - 3rd year",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "3.6%",
+   "actual": null
+  },
+  {
+   "title": "Interest Rate Projections - Current",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "4.1%",
+   "actual": null
+  },
+  {
+   "title": "Interest Rate Projections - Longer",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "3.2%",
+   "actual": null
+  },
+  {
+   "title": "FOMC Press Conference",
+   "country": "USD",
+   "date": "2026-12-09",
+   "time": "20:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Consumer Inflation Expectations",
+   "country": "AUD",
+   "date": "2026-12-10",
+   "time": "01:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "5.3%",
+   "actual": null
+  },
+  {
+   "title": "Harmonized Index of Consumer Prices (MoM)",
+   "country": "EUR",
+   "date": "2026-12-10",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "-0.6%",
+   "actual": null
+  },
+  {
+   "title": "Harmonized Index of Consumer Prices (YoY)",
+   "country": "EUR",
+   "date": "2026-12-10",
+   "time": "08:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": "2.7%",
+   "actual": null
+  },
+  {
+   "title": "SNB Interest Rate Decision",
+   "country": "CHF",
+   "date": "2026-12-10",
+   "time": "09:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": "0.0%",
+   "actual": null
+  },
+  {
+   "title": "SNB Monetary Policy Assessment",
+   "country": "CHF",
+   "date": "2026-12-10",
+   "time": "09:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "SNB Press Conference",
+   "country": "CHF",
+   "date": "2026-12-10",
+   "time": "10:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "CBRT Interest Rate Decision",
+   "country": "TRY",
+   "date": "2026-12-10",
+   "time": "12:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "36.0%",
+   "actual": null
+  },
+  {
+   "title": "Consumer Price Index (MoM)",
+   "country": "USD",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": "0.4%",
+   "actual": null
+  },
+  {
+   "title": "Consumer Price Index (YoY)",
+   "country": "USD",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": "3.7%",
+   "actual": null
+  },
+  {
+   "title": "Consumer Price Index ex Food & Energy (MoM)",
+   "country": "USD",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": "0.3%",
+   "actual": null
+  },
+  {
+   "title": "Consumer Price Index ex Food & Energy (YoY)",
+   "country": "USD",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "impact": "High",
+   "estimate": null,
+   "previous": "2.6%",
+   "actual": null
+  },
+  {
+   "title": "Initial Jobless Claims",
+   "country": "USD",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Monthly Budget Statement",
+   "country": "USD",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "-404.1$",
+   "actual": null
+  },
+  {
+   "title": "Business NZ PMI",
+   "country": "NZD",
+   "date": "2026-12-10",
+   "time": "22:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "54.9",
+   "actual": null
+  },
+  {
+   "title": "Gross Domestic Product (MoM)",
+   "country": "GBP",
+   "date": "2026-12-11",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "0.2%",
+   "actual": null
+  },
+  {
+   "title": "Industrial Production (MoM)",
+   "country": "GBP",
+   "date": "2026-12-11",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "0.3%",
+   "actual": null
+  },
+  {
+   "title": "Manufacturing Production (MoM)",
+   "country": "GBP",
+   "date": "2026-12-11",
+   "time": "08:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "0.7%",
+   "actual": null
+  },
+  {
+   "title": "Consumer Price Index (EU norm) (YoY)",
+   "country": "EUR",
+   "date": "2026-12-11",
+   "time": "08:45",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "3.2%",
+   "actual": null
+  },
+  {
+   "title": "Consumer Inflation Expectations",
+   "country": "GBP",
+   "date": "2026-12-11",
+   "time": "10:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "3.2%",
+   "actual": null
+  },
+  {
+   "title": "ECB's Panetta speech",
+   "country": "EUR",
+   "date": "2026-12-11",
+   "time": "15:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Fed's Goolsbee speech",
+   "country": "USD",
+   "date": "2026-12-11",
+   "time": "15:40",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Eurogroup Meeting",
+   "country": "EUR",
+   "date": "2026-12-11",
+   "time": "ves dan",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Business NZ PSI",
+   "country": "NZD",
+   "date": "2026-12-13",
+   "time": "22:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "51.7",
    "actual": null
   }
  ],
