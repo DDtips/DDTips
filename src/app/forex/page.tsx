@@ -32,6 +32,7 @@ import SencniPreizkusCard from "./components/SencniPreizkusCard";
 import StrazaSpremljaCard from "./components/StrazaSpremljaCard";
 import TedenskoCard from "./components/TedenskoCard";
 import MentorPrimerjavaCard from "./components/MentorPrimerjavaCard";
+import AnalizaPorociloCard from "./components/AnalizaPorociloCard";
 import { FOREXAI } from "@/lib/forex/forexai";
 import { fetchRates, fetchIndicators, fetchRisk, fetchYields, fetchMacroQuotes } from "@/lib/forex/data-fetchers";
 
@@ -148,6 +149,16 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
 
         {zavihek === "analiza" && (
           <>
+            <section>
+              <Naslov title="Trade ideje" sub="Cona narisana vnaprej · vstop samo v oknu 09–11 ali 14–16 in samo s potrditvijo (📘 lekcija 58) · ⏸️ = zdaj ne" />
+              <TradeIdejeCard />
+            </section>
+
+            <section>
+              <Naslov title="Analiza ekipe z grafi" sub="Celotno današnje poročilo: zgodba, grafi s conami in cilji, scenariji. Graf odpreš na celem zaslonu z gumbom zgoraj desno." />
+              <AnalizaPorociloCard mape={FOREXAI.porocila} />
+            </section>
+
             <section>
               <Naslov title="Pregled trga" sub="Kaj se dogaja na trgu – zgodba dneva, ki jo napiše ekipa (drugo mnenje poleg mentorja). Česar ne razumeš, vprašaj Mentorja." />
               <div className="grid grid-cols-1 xl:grid-cols-3 gap-5 items-start">

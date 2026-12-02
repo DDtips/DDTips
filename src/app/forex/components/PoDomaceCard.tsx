@@ -12,6 +12,8 @@ export default function PoDomaceCard() {
   const cakamo = ideje.filter((i) => (i.Status ?? "").includes("⏸"));
   const dom = (mnenja?.agenti ?? []).filter((a) => a.po_domace);
   const ia = mnenja?.ocene_neodvisnega ?? [];
+  // čas zadnje analize iz poročila (»Pripravljeno 2. 12. 2026 ob 12:40 CET …«)
+  const analiza = (priloznosti?.pripravljeno ?? "").match(/Pripravljeno\s+(.+?(?:CET|CEST))/)?.[1];
 
   return (
     <div className="p-5 fx-panel !border-[#E8B05C]/25 bg-gradient-to-br from-[#E8B05C]/[0.07] to-transparent">
@@ -61,6 +63,11 @@ export default function PoDomaceCard() {
           })}
         </div>
       )}
+      <p className="mt-3 text-[11px] text-[#9AA3AE]">
+        🕒 Posodobljeno: <b className="text-[#E8EAEC]">{analiza ?? FOREXAI.izvozeno}</b>
+        {bias.posodobljeno && <> · bias: {bias.posodobljeno.replace(/\s*\(.*\)\s*$/, "")}</>}
+        <span className="text-[#5C6470]"> · na strani od {FOREXAI.izvozeno}</span>
+      </p>
       <p className="mt-3 text-[10px] text-[#5C6470]">Senčni način – to so razmisleki ekipe, ne signali. Odločitev in tveganje sta tvoja.</p>
     </div>
   );
