@@ -23,6 +23,8 @@ import StatusVrstica from "./components/StatusVrstica";
 import DanesZateCard from "./components/DanesZateCard";
 import PoDomaceCard from "./components/PoDomaceCard";
 import PregledTrgaCard from "./components/PregledTrgaCard";
+import SestavljankeCard from "./components/SestavljankeCard";
+import SpremembeCard from "./components/SpremembeCard";
 import ForexZavihki from "./components/ForexZavihki";
 import KoledarTedenCard from "./components/KoledarTedenCard";
 import BiasMrezaCard from "./components/BiasMrezaCard";
@@ -142,6 +144,16 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
                 <div className="xl:col-span-2"><TradeIdejeCard /></div>
                 <NoviceCard najvec={10} kompaktno />
               </div>
+            </section>
+
+            <section>
+              <Naslov title="Swing sestavljanke" sub="Zgodba po instrumentu · kosi, ki jo podpirajo · znaki obrata · tehnične cone na grafu" />
+              <SestavljankeCard />
+            </section>
+
+            <section>
+              <Naslov title="Kaj se je spremenilo" sub="Sprotne ocene ob pomembnih novicah · dnevnik zgodb · spremembe sistema" />
+              <SpremembeCard />
             </section>
 
             <section>

@@ -50,6 +50,16 @@ export interface ForexAiPodatki {
     estimate: string | null; previous: string | null; actual: string | null;
   }[];
   porocila: { mapa: string; porocila: { datoteka: string; naslov: string }[] }[];
+  sestavljanke?: {
+    instrument: string; posodobljeno: string | null; bias: string; faza: string; ideja: string; zaupanje: string;
+    po_domace: string; znaki_obrata: Vrstica[]; cone: Vrstica[]; md: string; graf: string | null;
+  }[];
+  spremembe?: {
+    sestavljanke: { cas: string; instrument: string; kaj: string; zakaj: string; vpliv: string }[];
+    ocene: { mapa: string; datoteka: string; naslov: string; po_domace: string; md: string }[];
+    sistem: { naslov: string; tocke: string[] }[];
+  } | null;
+  novice_pomembne?: { cas_slo: string | null; vir: string | null; naslov: string | null; link: string | null; valute: string[] | null; teme: string[] | null }[];
 }
 
 export const FOREXAI = podatki as unknown as ForexAiPodatki;
