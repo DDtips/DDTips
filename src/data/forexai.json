@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-02 15:25",
+ "izvozeno": "2026-12-02 16:05",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -518,6 +518,18 @@
  },
  "straza": [
   {
+   "cas": "2026-12-02 15:58",
+   "besedilo": "USDCAD ↓ -0,25 % v 60 min (3,2× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-02 15:50",
+   "besedilo": "SPX ↑ +0,44 % v 15 min (3,4× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-02 15:30",
+   "besedilo": "Vir yahoo nedosegljiv: 'open'"
+  },
+  {
    "cas": "2026-12-02 15:08",
    "besedilo": "EURUSD-K1-NY: dosežen cilj 2 1,08510"
   },
@@ -664,18 +676,6 @@
   {
    "cas": "2026-12-01 16:19",
    "besedilo": "USD ISM Manufacturing PMI: 55,4 (pričak. 55,0, prej. 55,5)"
-  },
-  {
-   "cas": "2026-12-01 16:19",
-   "besedilo": "USD ISM Manufacturing New Orders Index: 56,9 (pričak. ❓, prej. 55,5)"
-  },
-  {
-   "cas": "2026-12-01 16:19",
-   "besedilo": "USD ISM Manufacturing Employment Index: 54,2 (pričak. ❓, prej. 52,4)"
-  },
-  {
-   "cas": "2026-12-01 16:07",
-   "besedilo": "Vir twelvedata nedosegljiv: vir nedosegljiv"
   }
  ],
  "backtest": null,
