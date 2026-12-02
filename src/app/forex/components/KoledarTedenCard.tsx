@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 
 type Dogodek = { title: string; country: string; date: string; time: string; impact: string; estimate: string | null; previous: string | null; actual: string | null };
@@ -30,6 +30,12 @@ function zdajLJ() {
 }
 const stevilo = (s: string | null) => { if (!s) return null; const m = s.replace(",", ".").match(/-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : null; };
 const DNEVI = ["ned", "pon", "tor", "sre", "čet", "pet", "sob"];
+const DNEVI_DOLGO = ["nedelja", "ponedeljek", "torek", "sreda", "četrtek", "petek", "sobota"];
+function ponedeljek(d: string) {
+  const t = new Date(d + "T12:00:00Z");
+  t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7));
+  return t.toISOString().slice(0, 10);
+}
 function imeDneva(d: string, danes: string) {
   const dt = new Date(d + "T12:00:00Z");
   const jutri = new Date(danes + "T12:00:00Z"); jutri.setUTCDate(jutri.getUTCDate() + 1);
@@ -42,17 +48,21 @@ export default function KoledarTedenCard({ dogodki, izvozeno }: { dogodki: Dogod
   const [z, setZ] = useState<{ datum: string; min: number } | null>(null);
   const [samoVelike, setSamoVelike] = useState(false);
   const [dan, setDan] = useState<string | null>(null);
+  const [nacin, setNacin] = useState<"teden" | "dan">("teden");
+  const [teden, setTeden] = useState<string | null>(null);
   useEffect(() => { setZ(zdajLJ()); const t = setInterval(() => setZ(zdajLJ()), 30_000); return () => clearInterval(t); }, []);
 
   const dnevi = useMemo(() => Array.from(new Set(dogodki.map((e) => e.date))).sort(), [dogodki]);
   const danes = z?.datum ?? dnevi[0];
   const izbran = dan ?? (dnevi.includes(danes) ? danes : dnevi.find((d) => d >= danes) ?? dnevi[0]);
+  const tedni = Array.from(new Set(dnevi.map(ponedeljek))).sort();
+  const tedenIzbran = teden ?? (tedni.includes(ponedeljek(danes)) ? ponedeljek(danes) : tedni[0]);
   const vrstice = dogodki
-    .filter((e) => e.date === izbran && (!samoVelike || e.impact === "High"))
-    .sort((a, b) => a.time.localeCompare(b.time));
+    .filter((e) => (nacin === "dan" ? e.date === izbran : ponedeljek(e.date) === tedenIzbran) && (!samoVelike || e.impact === "High"))
+    .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
 
   return (
-    <section className="rounded-xl bg-[#14161A] border border-white/[0.08] p-4 md:p-5">
+    <section className="fx-panel p-4 md:p-5">
       <div className="flex flex-wrap items-start justify-between gap-3 mb-3">
         <div>
           <h2 className="text-[14px] font-bold text-[#E8EAEC]">Ekonomski koledar</h2>
@@ -64,7 +74,22 @@ export default function KoledarTedenCard({ dogodki, izvozeno }: { dogodki: Dogod
         </label>
       </div>
 
-      <div className="flex gap-1.5 overflow-x-auto pb-2 mb-2">
+      <div className="flex flex-wrap items-center gap-1.5 mb-2">
+        {(["teden", "dan"] as const).map((n) => (
+          <button key={n} onClick={() => setNacin(n)} className={`px-3 py-1.5 rounded-lg border text-[11px] font-bold ${nacin === n ? "border-[#8fb0ff]/60 bg-[#8fb0ff]/10 text-[#8fb0ff]" : "border-white/[0.08] text-[#9AA3AE] hover:border-white/20"}`}>{n === "teden" ? "Cel teden" : "Po dnevih"}</button>
+        ))}
+        {nacin === "teden" && tedni.map((t) => {
+          const kon = new Date(t + "T12:00:00Z"); kon.setUTCDate(kon.getUTCDate() + 6);
+          const ime = t === ponedeljek(danes) ? "Ta teden" : t > ponedeljek(danes) ? "Naslednji teden" : "Prejšnji teden";
+          return (
+            <button key={t} onClick={() => setTeden(t)} className={`px-3 py-1.5 rounded-lg border text-[11px] ${tedenIzbran === t ? "border-[#E8B05C]/60 bg-[#E8B05C]/10 text-[#E8B05C]" : "border-white/[0.08] text-[#C6CAD1] hover:border-white/20"}`}>
+              {ime} <span className="text-[#6B7380]">{+t.slice(8)}. {+t.slice(5, 7)}.–{kon.getUTCDate()}. {kon.getUTCMonth() + 1}.</span>
+            </button>
+          );
+        })}
+      </div>
+
+      {nacin === "dan" && <div className="flex gap-1.5 overflow-x-auto pb-2 mb-2">
         {dnevi.map((d) => {
           const st = dogodki.filter((e) => e.date === d && e.impact === "High").length;
           return (
@@ -74,12 +99,12 @@ export default function KoledarTedenCard({ dogodki, izvozeno }: { dogodki: Dogod
             </button>
           );
         })}
-      </div>
+      </div>}
 
       {vrstice.length === 0 ? (
-        <p className="text-[12px] text-[#6B7380] py-6 text-center">Ta dan ni {samoVelike ? "velikih " : ""}objav.</p>
+        <p className="text-[12px] text-[#6B7380] py-6 text-center">{nacin === "dan" ? "Ta dan" : "Ta teden"} ni {samoVelike ? "velikih " : ""}objav{nacin === "teden" ? " v podatkih (celoten teden se naloži ob naslednjem zagonu ekipe)" : ""}.</p>
       ) : (
-        <div className="overflow-x-auto">
+        <div className={`overflow-x-auto ${nacin === "teden" ? "max-h-[70vh] overflow-y-auto" : ""}`}>
           <table className="w-full text-[12px]">
             <thead>
               <tr className="text-left text-[10px] uppercase tracking-[0.08em] text-[#5C6470]">
@@ -92,14 +117,25 @@ export default function KoledarTedenCard({ dogodki, izvozeno }: { dogodki: Dogod
             </thead>
             <tbody>
               {vrstice.map((e, i) => {
+                const novDan = nacin === "teden" && (i === 0 || vrstice[i - 1].date !== e.date);
                 const m = /^\d\d:\d\d$/.test(e.time) ? +e.time.slice(0, 2) * 60 + +e.time.slice(3) : null;
                 const mimo = z && (e.date < z.datum || (e.date === z.datum && m !== null && m < z.min - 15));
                 const blizu = z && e.date === z.datum && m !== null && Math.abs(m - z.min) <= 15 && e.impact === "High";
                 const a = stevilo(e.actual), p = stevilo(e.estimate);
                 const pres = a !== null && p !== null && a !== p ? (a > p ? "▲ nad" : "▼ pod") : null;
                 const l = lekcija(e.title);
+                const dt = new Date(e.date + "T12:00:00Z");
                 return (
-                  <tr key={i} className={`border-t border-white/[0.05] ${mimo ? "opacity-50" : ""} ${blizu ? "bg-[#FF6B7E]/10" : ""}`}>
+                  <React.Fragment key={i}>
+                  {novDan && (
+                    <tr className="sticky top-0 bg-[#1A1D22] z-[1]">
+                      <td colSpan={5} className={`py-1.5 px-1 text-[11px] font-bold ${e.date === danes ? "text-[#E8B05C]" : e.date < danes ? "text-[#5C6470]" : "text-[#C6CAD1]"}`}>
+                        {e.date === danes ? "DANES · " : ""}{DNEVI_DOLGO[dt.getUTCDay()]} {dt.getUTCDate()}. {dt.getUTCMonth() + 1}.
+                        <span className="ml-2 font-normal text-[#FF6B7E]">{vrstice.filter((x) => x.date === e.date && x.impact === "High").length || ""}{vrstice.some((x) => x.date === e.date && x.impact === "High") ? "● velikih" : ""}</span>
+                      </td>
+                    </tr>
+                  )}
+                  <tr className={`border-t border-white/[0.05] ${mimo ? "opacity-50" : ""} ${blizu ? "bg-[#FF6B7E]/10" : ""}`}>
                     <td className="py-2 pr-2 font-mono text-[#C6CAD1] align-top">{e.time}</td>
                     <td className="py-2 pr-2 align-top">
                       <span className={`mr-1.5 ${e.impact === "High" ? "text-[#FF6B7E]" : "text-[#E8B05C]"}`}>●</span>
@@ -117,6 +153,7 @@ export default function KoledarTedenCard({ dogodki, izvozeno }: { dogodki: Dogod
                       {pres && <span className={`block text-[9px] ${pres.startsWith("▲") ? "text-[#3DD68C]" : "text-[#FF6B7E]"}`}>{pres} pričak.</span>}
                     </td>
                   </tr>
+                  </React.Fragment>
                 );
               })}
             </tbody>

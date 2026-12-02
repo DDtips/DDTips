@@ -139,17 +139,17 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
   const quoteTone = CB_TONE[config.quote] ?? 0;
 
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
+    <div className="min-h-screen fx-bg pt-14 text-[#E8EAEC]">
       <Suspense2><ForexZavihki /></Suspense2>
       <ForexSubHeader risk={riskData} />
 
       <div className="flex max-w-[1600px] mx-auto">
         <ForexSidebarNav />
 
-        <main className="flex-1 min-w-0 px-8 pb-24 pt-7 flex flex-col gap-8">
+        <main className="flex-1 min-w-0 px-3 md:px-8 pb-24 pt-6 flex flex-col gap-8 fx-fade-up">
 
           {/* ── Header ── */}
-          <div className="flex items-start justify-between gap-4 flex-wrap">
+          <div className="fx-panel p-5 md:p-6 flex items-start justify-between gap-4 flex-wrap bg-gradient-to-br from-[#E8B05C]/[0.07] via-transparent to-[#8fb0ff]/[0.05]">
             <div>
               <div className="flex items-center gap-3 mb-2">
                 <span className="text-[28px]">{config.baseFlag}</span>
@@ -157,16 +157,17 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
                 <span className="text-[28px]">{config.quoteFlag}</span>
                 <h1 className="text-[28px] font-black tracking-[0.04em] text-[#E8EAEC]">{config.id}</h1>
               </div>
-              <p className="text-[12px] text-[#5C6470] max-w-xl leading-relaxed">{config.desc}</p>
+              <p className="text-[12.5px] text-[#878E99] max-w-xl leading-relaxed">{config.desc}</p>
             </div>
-            <div className="text-right">
+            <div className="text-right fx-inner px-4 py-3">
+              <div className="text-[9.5px] uppercase tracking-[0.16em] text-[#6B7380] mb-1">Makro bias</div>
               <div className={`font-mono text-[22px] font-black ${verdictColor}`}>{verdict.text}</div>
               <div className="font-mono text-[14px] text-[#5C6470]">Score: {result.score > 0 ? "+" : ""}{result.score} / 5</div>
             </div>
           </div>
 
           {/* ── Bias score bar ── */}
-          <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08]">
+          <div className="p-5 fx-panel">
             <div className="flex items-center justify-between mb-3">
               <span className="text-[10px] font-bold tracking-[0.2em] text-[#5C6470] uppercase">Skupni Makro Bias Score</span>
               <span className={`font-mono text-[12px] font-bold ${verdictColor}`}>
@@ -184,7 +185,7 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
 
             {/* Left: Currency comparison */}
             {!isGold && baseStrength && quoteStrength && (
-              <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] flex flex-col gap-5">
+              <div className="p-5 fx-panel flex flex-col gap-5">
                 <h3 className="text-[11px] font-bold tracking-[0.18em] uppercase text-[#878E99]">Primerjava Valut</h3>
 
                 {[
@@ -196,7 +197,7 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
                   const toneLabel = tone > 0 ? "Hawkish" : tone < 0 ? "Dovish" : "Neutral";
                   const toneColor = tone > 0 ? "text-[#3DD68C]" : tone < 0 ? "text-[#FF6B7E]" : "text-[#9AA3AE]";
                   return (
-                    <div key={label} className="p-4 rounded-lg bg-[#111315] border border-white/[0.05]">
+                    <div key={label} className="p-4 fx-inner">
                       <div className="flex items-center justify-between mb-3">
                         <div className="flex items-center gap-2">
                           <span className="text-[18px]">{flag}</span>
@@ -212,7 +213,7 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
                           { k: "CPI", v: cpi !== null ? cpi.toFixed(1) + "%" : "—" },
                           { k: "Realna", v: real !== null ? (real >= 0 ? "+" : "") + real.toFixed(2) + "%" : "—" },
                         ].map(({ k, v }) => (
-                          <div key={k} className="p-2 rounded bg-[#0E0F11] border border-white/[0.04]">
+                          <div key={k} className="p-2 rounded-lg bg-black/25 border border-white/[0.04]">
                             <div className="font-mono text-[11px] font-bold text-[#E8EAEC]">{v}</div>
                             <div className="text-[8px] text-[#5C6470] mt-0.5">{k}</div>
                           </div>
@@ -236,7 +237,7 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
 
               {/* Bond yield spread */}
               {yieldSpread !== null && (
-                <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08]">
+                <div className="p-5 fx-panel">
                   <h3 className="text-[11px] font-bold tracking-[0.18em] uppercase text-[#878E99] mb-4">Bond Yield Spread (US10Y − {spreadForeign}10Y)</h3>
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-[13px] text-[#5C6470]">Spread</span>
@@ -291,7 +292,7 @@ export default async function PairPage({ params }: { params: Promise<{ pair: str
           </div>
 
           {/* ── Pillar breakdown ── */}
-          <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08]">
+          <div className="p-5 fx-panel">
             <h3 className="text-[11px] font-bold tracking-[0.18em] uppercase text-[#878E99] mb-4">
               Metodologija — Stebri Biasa
             </h3>

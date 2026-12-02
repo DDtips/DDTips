@@ -57,10 +57,10 @@ const BARVA: Record<string, string> = {
 
 export default function ViriPage() {
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
+    <div className="min-h-screen fx-bg pt-14 text-[#E8EAEC]">
       <Suspense><ForexZavihki /></Suspense>
-      <div className="max-w-[1000px] mx-auto px-4 md:px-8 pb-16 pt-6">
-        <h1 className="text-[20px] font-bold">Katere strani spremljati</h1>
+      <div className="max-w-[1000px] mx-auto px-4 md:px-8 pb-16 pt-8 fx-fade-up">
+        <h1 className="text-[26px] md:text-[30px] font-semibold tracking-tight bg-gradient-to-r from-white via-[#F2F3F5] to-[#F5D29B] bg-clip-text text-transparent">Katere strani spremljati</h1>
         <p className="text-[12px] text-[#6B7380] mt-1 mb-4">Manj je več. Uspešni trgovci ne berejo vsega – imajo kratko rutino in se je držijo.</p>
 
         <div className="rounded-xl border border-[#E8B05C]/30 bg-[#E8B05C]/[0.06] p-4 mb-6">
@@ -82,7 +82,7 @@ export default function ViriPage() {
               <p className="text-[11.5px] text-[#6B7380] mb-2">{s.opis}</p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {s.viri.map((v) => (
-                  <a key={v.ime} href={v.url} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-[#14161A] border border-white/[0.08] p-4 hover:border-white/20 block">
+                  <a key={v.ime} href={v.url} target="_blank" rel="noopener noreferrer" className="fx-panel p-4 hover:border-white/20 block">
                     <div className="flex items-start justify-between gap-2">
                       <span className="text-[13px] font-bold text-white">{v.ime} ↗</span>
                       {v.ocena && <span className={`text-[10px] px-2 py-0.5 rounded-full border whitespace-nowrap ${BARVA[v.ocena]}`}>{v.ocena}</span>}

@@ -6,7 +6,7 @@ export default function RazlozenoCard() {
   const r = FOREXAI.razlozeno ?? [];
   if (!r.length) return null;
   return (
-    <details className="rounded-xl bg-[#14161A] border border-white/[0.08] p-4 mb-6">
+    <details className="fx-panel p-4 mb-6">
       <summary className="cursor-pointer text-[13px] font-bold text-[#E8EAEC]">Kaj so ti agenti razložili v analizah <span className="text-[#6B7380] font-normal">({r.length})</span></summary>
       <p className="text-[11px] text-[#6B7380] mt-1 mb-2">Razlage, ki so nastale ob dejanskem dogajanju na trgu. Raven 1 = osnova, 2 = povezave, 3 = uporaba v živo.</p>
       <ul className="flex flex-col divide-y divide-white/[0.05]">

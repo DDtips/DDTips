@@ -27,14 +27,14 @@ export default function MentorPrimerjavaCard({ kompaktno = false }: { kompaktno?
   const v = vrst?.[izbran];
 
   return (
-    <section className="rounded-xl bg-[#14161A] border border-[#C792EA]/30 p-4 md:p-5">
+    <section className="fx-panel border border-[#C792EA]/30 p-4 md:p-5">
       <div className="flex flex-wrap items-start justify-between gap-2 mb-3">
         <div>
           <h2 className="text-[14px] font-bold text-[#E8EAEC]">Mentor proti ekipi <span className="text-[10px] font-normal text-[#C792EA] ml-1">🔒 vidiš samo ti</span></h2>
           <p className="text-[11px] text-[#6B7380] mt-0.5">Kaj pravi mentor (povzetek v slovenščini) in kje se z agenti strinjata ali ne. Pošlji mi njegovo analizo in se pojavi tu.</p>
         </div>
         {vrst && vrst.length > 1 && (
-          <select value={izbran} onChange={(e) => setIzbran(+e.target.value)} className="bg-[#0E0F11] border border-white/[0.1] rounded-lg px-2 py-1 text-[11px] text-[#C6CAD1]">
+          <select value={izbran} onChange={(e) => setIzbran(+e.target.value)} className="bg-black/30 border border-white/[0.1] rounded-lg px-2 py-1 text-[11px] text-[#C6CAD1]">
             {vrst.map((x, i) => <option key={x.id} value={i}>{x.naslov.slice(0, 60)}</option>)}
           </select>
         )}

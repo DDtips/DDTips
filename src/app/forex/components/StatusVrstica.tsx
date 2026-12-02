@@ -26,37 +26,54 @@ export default function StatusVrstica({ usd, razvrstitev, rezim, dogodki }: { us
   const okno = z ? (z.min >= 540 && z.min < 660 ? "London" : z.min >= 840 && z.min < 960 ? "New York" : null) : null;
   const usdBarva = (usd ?? "").includes("BULL") ? "text-[#3DD68C]" : (usd ?? "").includes("BEAR") ? "text-[#FF6B7E]" : "text-[#E8B05C]";
 
+  const usdTon = (usd ?? "").includes("BULL") ? "#3DD68C" : (usd ?? "").includes("BEAR") ? "#FF6B7E" : "#E8B05C";
+
   return (
-    <div className="flex flex-wrap items-stretch gap-2">
-      <div className="px-3 py-2 rounded-lg bg-[#14161A] border border-white/[0.08] text-[11px]">
-        <span className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470] block">USD</span>
-        <span className={`font-bold ${usdBarva}`}>{usd ?? "❓"}</span>
-      </div>
-      {rezim && (
-        <div className="px-3 py-2 rounded-lg bg-[#14161A] border border-white/[0.08] text-[11px] max-w-[320px]">
-          <span className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470] block">Režim trga</span>
-          <span className="text-[#C6CAD1] line-clamp-1" title={rezim}>{rezim}</span>
-        </div>
-      )}
-      {razvrstitev && (
-        <div className="px-3 py-2 rounded-lg bg-[#14161A] border border-white/[0.08] text-[11px] flex-1 min-w-[220px]">
-          <span className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470] block">Od najmočnejše do najšibkejše</span>
-          <span className="font-mono text-[#C6CAD1]">{razvrstitev}</span>
-        </div>
-      )}
-      <div className={`px-3 py-2 rounded-lg border text-[11px] ${okno ? "bg-[#3DD68C]/10 border-[#3DD68C]/30" : "bg-[#14161A] border-white/[0.08]"}`}>
-        <span className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470] block">Intraday okno</span>
-        <span className={okno ? "text-[#3DD68C] font-bold" : "text-[#878E99]"}>{okno ? `ODPRTO · ${okno}` : "zaprto (09–11 · 14–16)"}</span>
-      </div>
-      <div className={`px-3 py-2 rounded-lg border text-[11px] ${blizu ? "bg-[#FF6B7E]/10 border-[#FF6B7E]/40" : "bg-[#14161A] border-white/[0.08]"}`}>
-        <span className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470] block">Naslednja velika objava</span>
+    <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-[auto_minmax(0,1fr)_minmax(0,1.3fr)_auto_minmax(0,1.2fr)] gap-2.5">
+      <Ploscica oznaka="USD" ikona="$" barva={usdTon}>
+        <span className={`text-[13px] font-bold ${usdBarva}`}>{usd ?? "❓"}</span>
+      </Ploscica>
+      {rezim ? (
+        <Ploscica oznaka="Režim trga" ikona="◐" barva="#8fb0ff">
+          <span className="text-[12.5px] text-[#C6CAD1] line-clamp-1" title={rezim}>{rezim}</span>
+        </Ploscica>
+      ) : <div className="hidden xl:block" />}
+      {razvrstitev ? (
+        <Ploscica oznaka="Od najmočnejše do najšibkejše" ikona="⇅" barva="#C792EA" className="col-span-2 md:col-span-2 xl:col-span-1">
+          <span className="font-mono text-[12.5px] text-[#E8EAEC] truncate block" title={razvrstitev}>{razvrstitev}</span>
+        </Ploscica>
+      ) : <div className="hidden xl:block" />}
+      <Ploscica oznaka="Intraday okno" ikona="◷" barva={okno ? "#3DD68C" : "#5C6470"} aktivno={!!okno}>
+        <span className={`text-[12.5px] ${okno ? "text-[#3DD68C] font-bold" : "text-[#878E99]"}`}>{okno ? `ODPRTO · ${okno}` : "zaprto (09–11 · 14–16)"}</span>
+      </Ploscica>
+      <Ploscica oznaka="Naslednja velika objava" ikona="⚑" barva={blizu ? "#FF6B7E" : "#E8B05C"} aktivno={!!blizu} className="col-span-2 md:col-span-2 xl:col-span-1">
         {blizu ? (
-          <span className="text-[#FF6B7E] font-bold">⛔ {blizu.time} {blizu.country} {blizu.title} – ±15 min ne vstopaj</span>
+          <span className="text-[12.5px] text-[#FF6B7E] font-bold">⛔ {blizu.time} {blizu.country} {blizu.title} – ±15 min ne vstopaj</span>
         ) : naslednji ? (
-          <span className="text-[#E8EAEC]">{naslednji.time} {naslednji.country} · čez {naslednji.cez >= 60 ? `${Math.floor(naslednji.cez / 60)} h ${naslednji.cez % 60} min` : `${naslednji.cez} min`}</span>
+          <span className="text-[12.5px] text-[#E8EAEC]">
+            <span className="font-mono">{naslednji.time}</span> {naslednji.country}
+            <span className="ml-1.5 px-1.5 py-0.5 rounded-md bg-[#E8B05C]/10 text-[#E8B05C] text-[11px] font-mono">čez {naslednji.cez >= 60 ? `${Math.floor(naslednji.cez / 60)} h ${naslednji.cez % 60} min` : `${naslednji.cez} min`}</span>
+          </span>
         ) : (
-          <span className="text-[#878E99]">danes ni več velikih objav</span>
+          <span className="text-[12.5px] text-[#878E99]">danes ni več velikih objav</span>
         )}
+      </Ploscica>
+    </div>
+  );
+}
+
+function Ploscica({ oznaka, ikona, barva, aktivno, className = "", children }: {
+  oznaka: string; ikona: string; barva: string; aktivno?: boolean; className?: string; children: React.ReactNode;
+}) {
+  return (
+    <div
+      className={`fx-tile flex items-center gap-3 px-3.5 py-2.5 min-w-0 ${className}`}
+      style={aktivno ? { borderColor: `${barva}66`, background: `linear-gradient(180deg, ${barva}1f, ${barva}0a)` } : undefined}
+    >
+      <span className="grid place-items-center w-8 h-8 rounded-lg text-[14px] shrink-0" style={{ color: barva, background: `${barva}1a`, boxShadow: `inset 0 0 0 1px ${barva}33` }}>{ikona}</span>
+      <div className="min-w-0">
+        <span className="text-[9.5px] uppercase tracking-[0.14em] text-[#6B7380] block mb-0.5">{oznaka}</span>
+        {children}
       </div>
     </div>
   );

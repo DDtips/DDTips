@@ -35,7 +35,7 @@ export default function MnenjaAgentovCard({ datum, agenti, ocene }: { datum: str
   };
 
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] flex flex-col gap-4">
+    <div className="p-5 fx-panel flex flex-col gap-4">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <div>
           <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Mnenja agentov</h3>
@@ -75,7 +75,7 @@ export default function MnenjaAgentovCard({ datum, agenti, ocene }: { datum: str
       </div>
 
       {a && (
-        <div className="rounded-lg bg-[#111315] border border-white/[0.05] p-4">
+        <div className="fx-inner p-4">
           {a.po_domace && <p className="text-[12px] text-[#E8EAEC] mb-3 leading-relaxed"><b>Po domače:</b> {a.po_domace}</p>}
           <p className="text-[10px] text-[#5C6470] mb-2">{a.naslov} · razdelek »{a.razdelek}«</p>
           <Markdown md={celota[a.kratica] ?? a.povzetek} majhno />

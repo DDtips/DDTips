@@ -59,10 +59,10 @@ export default function TradeBiasCard({ indicatorsData, ratesData, riskData }: T
   ];
 
   return (
-    <div className="border border-white/[0.08] rounded-xl bg-[#14161A] overflow-hidden">
+    <div className="fx-panel overflow-hidden">
 
       {/* Currency Strength Strip */}
-      <div className="px-5 py-3 border-b border-white/[0.06] bg-[#111315]">
+      <div className="px-5 py-3 border-b border-white/[0.06] bg-black/20">
         <span className="font-mono text-[9px] tracking-[0.2em] text-[#5C6470] uppercase block mb-3">
           Relativna moč valut · makro score
         </span>

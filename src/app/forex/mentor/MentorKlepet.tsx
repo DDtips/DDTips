@@ -64,14 +64,14 @@ export default function MentorKlepet() {
       {pogovor.length === 0 && (
         <div className="flex flex-wrap gap-2">
           {PREDLOGI.map((p) => (
-            <button key={p} onClick={() => poslji(p)} className="px-3 py-2 rounded-lg border border-white/[0.08] bg-[#14161A] text-[12px] text-[#C6CAD1] hover:border-[#E8B05C]/50 text-left">{p}</button>
+            <button key={p} onClick={() => poslji(p)} className="px-3 py-2 rounded-lg border border-white/[0.08] bg-white/[0.03] text-[12px] text-[#C6CAD1] hover:border-[#E8B05C]/50 text-left">{p}</button>
           ))}
         </div>
       )}
 
       <div className="flex flex-col gap-3">
         {pogovor.map((m, i) => (
-          <div key={i} className={m.role === "user" ? "self-end max-w-[85%] rounded-xl bg-[#E8B05C]/10 border border-[#E8B05C]/25 px-3.5 py-2.5 text-[13px] text-[#F3E3C7]" : "max-w-full rounded-xl bg-[#14161A] border border-white/[0.08] px-4 py-3"}>
+          <div key={i} className={m.role === "user" ? "self-end max-w-[85%] rounded-xl bg-[#E8B05C]/10 border border-[#E8B05C]/25 px-3.5 py-2.5 text-[13px] text-[#F3E3C7]" : "max-w-full fx-panel px-4 py-3"}>
             {m.role === "user" ? m.content : <Markdown md={m.content} />}
           </div>
         ))}
@@ -80,12 +80,12 @@ export default function MentorKlepet() {
         <div ref={konec} />
       </div>
 
-      <form onSubmit={(e) => { e.preventDefault(); poslji(vnos); }} className="sticky bottom-3 flex gap-2 bg-[#0E0F11] pt-2">
+      <form onSubmit={(e) => { e.preventDefault(); poslji(vnos); }} className="sticky bottom-3 flex gap-2 pt-2 fx-glass rounded-xl">
         <textarea
           value={vnos} onChange={(e) => setVnos(e.target.value)} rows={2}
           onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); poslji(vnos); } }}
           placeholder="Vprašaj mentorja … (Enter pošlje)"
-          className="flex-1 resize-none rounded-xl bg-[#14161A] border border-white/[0.1] px-3.5 py-2.5 text-[13px] text-white placeholder:text-[#5C6470] focus:outline-none focus:border-[#E8B05C]/60"
+          className="flex-1 resize-none fx-panel border border-white/[0.1] px-3.5 py-2.5 text-[13px] text-white placeholder:text-[#5C6470] focus:outline-none focus:border-[#E8B05C]/60"
         />
         <div className="flex flex-col gap-1.5">
           <button disabled={caka || !vnos.trim()} className="px-4 py-2 rounded-xl bg-[#E8B05C] text-[#14161A] text-[13px] font-bold disabled:opacity-40">Pošlji</button>

@@ -45,7 +45,7 @@ export default function DnevniKoledarCard({ dogodki, valuteIdej, izvozeno }: { d
   const naslednji = zdaj && dan === zdaj.datum ? seznam.find((e) => e.time >= zdaj.ura) : seznam[0];
 
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] h-full flex flex-col">
+    <div className="p-5 fx-panel h-full flex flex-col">
       <div className="flex items-start justify-between mb-4">
         <div>
           <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Dnevni koledar</h3>
@@ -67,7 +67,7 @@ export default function DnevniKoledarCard({ dogodki, valuteIdej, izvozeno }: { d
           return (
             <div
               key={i}
-              className={`flex items-center gap-3 px-3 py-2 rounded-lg border ${jeNaslednji ? "border-[#E8B05C]/50 bg-[#E8B05C]/[0.06]" : "border-white/[0.05] bg-[#111315]"} ${mimo ? "opacity-45" : ""}`}
+              className={`flex items-center gap-3 px-3 py-2 rounded-lg border ${jeNaslednji ? "border-[#E8B05C]/50 bg-[#E8B05C]/[0.06]" : "border-white/[0.05] bg-black/20"} ${mimo ? "opacity-45" : ""}`}
             >
               <span className="font-mono text-[11px] text-[#C6CAD1] w-[38px] shrink-0">{e.time}</span>
               <span className={`font-mono text-[10px] font-bold w-[30px] shrink-0 ${BARVA_VALUTE[e.country] ?? "text-[#C6CAD1]"}`}>{e.country}</span>

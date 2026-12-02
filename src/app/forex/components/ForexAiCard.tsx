@@ -1,6 +1,6 @@
 import { FOREXAI, barvaBiasa, type Vrstica } from "@/lib/forex/forexai";
 
-const panel = "p-5 rounded-xl bg-[#14161A] border border-white/[0.08]";
+const panel = "p-5 fx-panel";
 const naslov = "text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]";
 const pod = "text-[10px] text-[#5C6470] mt-0.5";
 
@@ -79,7 +79,7 @@ export default function ForexAiCard() {
             <p className={pod}>1–2 najboljši ideji · raziskovalne hipoteze, odločitve so tvoje</p>
           </div>
           {[...ideje.watchlist.map((i): Vrstica => ({ ...i, _s: "👀 WATCHLIST" })), ...ideje.ideje.map((i): Vrstica => ({ ...i, _s: "💡 IDEJA" }))].map((i) => (
-            <div key={(i.ID ?? "") + i.Instrument} className="p-3 rounded-lg bg-[#111315] border border-white/[0.05]">
+            <div key={(i.ID ?? "") + i.Instrument} className="p-3 fx-inner">
               <div className="flex items-center justify-between">
                 <span className="font-mono text-[12px] font-bold text-[#E8EAEC]">
                   {i.Instrument} <span className={i.Smer === "↓" ? "text-[#FF6B7E]" : "text-[#3DD68C]"}>{i.Smer}</span>

@@ -64,7 +64,7 @@ export default function RealRatesCard({ ratesData, indicatorsData }: RealRatesCa
   const fallbackRates = ratesData.rates.filter((r) => r.source === "fallback").map((r) => r.currency);
 
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] flex flex-col gap-4 h-full">
+    <div className="p-5 fx-panel flex flex-col gap-4 h-full">
       <div>
         <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Realne Obrestne Mere</h3>
         <p className="text-[10px] text-[#5C6470] mt-0.5">Nominalna − CPI inflacija · kapital gre tja, kjer je realni donos višji</p>
@@ -78,7 +78,7 @@ export default function RealRatesCard({ ratesData, indicatorsData }: RealRatesCa
       </div>
 
       {/* Carry insight */}
-      <div className="mt-auto p-3 rounded-lg bg-[#111315] border border-white/[0.05]">
+      <div className="mt-auto p-3 fx-inner">
         <p className="text-[10px] text-[#5C6470] leading-relaxed">
           <span className="text-[#3DD68C] font-bold">{best.currency}</span> ima najvišjo realno obrestno mero
           {best.realRate !== null ? ` (+${best.realRate.toFixed(2)}%)` : ""}

@@ -32,7 +32,7 @@ export default function YieldCurveCard({ yields }: YieldCurveCardProps) {
     : "bg-[rgba(61,214,140,0.06)] border-[rgba(61,214,140,0.15)]";
 
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] flex flex-col gap-4 h-full">
+    <div className="p-5 fx-panel flex flex-col gap-4 h-full">
       <div>
         <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Krivulja Donosnosti</h3>
         <p className="text-[10px] text-[#5C6470] mt-0.5">
@@ -73,7 +73,7 @@ export default function YieldCurveCard({ yields }: YieldCurveCardProps) {
           { label: "10Y Yield",    val: `${us10y.toFixed(2)}%` },
           { label: "10Y−2Y Spread", val: `${usSpread > 0 ? "+" : ""}${usSpread.toFixed(2)}%`, highlight: true },
         ].map(({ label, val, highlight }) => (
-          <div key={label} className="text-center p-2 rounded-lg bg-[#111315] border border-white/[0.05]">
+          <div key={label} className="text-center p-2 fx-inner">
             <div className={`font-mono text-[12px] font-bold ${highlight ? spreadColor : "text-[#E8EAEC]"}`}>{val}</div>
             <div className="text-[9px] text-[#5C6470] mt-0.5 tracking-[0.08em]">{label}</div>
           </div>

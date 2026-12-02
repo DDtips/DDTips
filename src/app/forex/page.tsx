@@ -66,14 +66,17 @@ async function MacroBarometerSection() {
 }
 
 function LoadingSkeleton() {
-  return <div className="rounded-xl bg-[#14161A] border border-white/[0.08] animate-pulse min-h-[240px] w-full" />;
+  return <div className="fx-skeleton min-h-[240px] w-full" />;
 }
 
 function Naslov({ title, sub }: { title: string; sub?: string }) {
   return (
-    <div className="mb-3">
-      <h2 className="text-[16px] font-bold text-[#E8EAEC]">{title}</h2>
-      {sub && <p className="text-[11.5px] text-[#6B7380] mt-0.5">{sub}</p>}
+    <div className="mb-4 flex items-start gap-3">
+      <span className="mt-1 w-1 h-5 rounded-full bg-gradient-to-b from-[#E8B05C] to-[#E8B05C]/20 shrink-0" />
+      <div className="min-w-0">
+        <h2 className="text-[17px] font-semibold tracking-[0.005em] text-[#F2F3F5]">{title}</h2>
+        {sub && <p className="text-[12px] text-[#7A828E] mt-0.5 leading-snug">{sub}</p>}
+      </div>
     </div>
   );
 }
@@ -94,11 +97,11 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
   const ted = FOREXAI.tedensko;
 
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
+    <div className="min-h-screen fx-bg pt-14 text-[#E8EAEC]">
       <Suspense><ForexZavihki /></Suspense>
       {(zavihek === "pregled" || zavihek === "podatki") && <ForexSubHeader risk={riskData} />}
 
-      <main className="max-w-[1500px] mx-auto px-3 md:px-6 pb-24 pt-5 flex flex-col gap-6">
+      <main className="max-w-[1500px] mx-auto px-3 md:px-6 pb-24 pt-5 flex flex-col gap-8 fx-fade-up">
 
         {zavihek === "pregled" && (
           <>
@@ -151,9 +154,12 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
                 <div className="xl:col-span-2"><PregledTrgaCard /></div>
                 <div className="flex flex-col gap-5">
                   <PoDomaceCard />
-                  <Link href="/forex/analize" className="rounded-xl border border-white/[0.08] bg-[#14161A] p-4 hover:border-[#E8B05C]/50">
-                    <p className="text-[13px] font-bold text-[#E8B05C]">▤ Celotna poročila ekipe →</p>
-                    <p className="text-[11px] text-[#6B7380] mt-1">FX Analyses in FX News &amp; Fundamentals z grafi, za vsak dan.</p>
+                  <Link href="/forex/analize" className="group fx-panel p-4 flex items-center gap-3.5 hover:!border-[#E8B05C]/50 bg-gradient-to-br from-[#E8B05C]/[0.08] to-transparent">
+                    <span className="grid place-items-center w-10 h-10 rounded-xl bg-[#E8B05C]/15 text-[#E8B05C] text-[18px] shrink-0">▤</span>
+                    <span className="min-w-0">
+                      <span className="block text-[13.5px] font-semibold text-[#F5D29B]">Celotna poročila ekipe <span className="inline-block transition-transform group-hover:translate-x-1">→</span></span>
+                      <span className="block text-[11.5px] text-[#7A828E] mt-0.5">FX Analyses in FX News &amp; Fundamentals z grafi, za vsak dan.</span>
+                    </span>
                   </Link>
                 </div>
               </div>
@@ -198,11 +204,11 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
 
         {zavihek === "podatki" && (
           <>
-            <p className="text-[12px] text-[#6B7380] -mb-2">Napredni podatki za poglobljeno analizo. Za vsakodnevno delo zadošča Pregled.</p>
-            <div className="flex flex-wrap gap-2">
-              <span className="text-[11px] text-[#5C6470] self-center mr-1">Pari:</span>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-[12px] text-[#7A828E] mr-2">Napredni podatki za poglobljeno analizo. Za vsakodnevno delo zadošča Pregled.</span>
+              <span className="text-[10px] uppercase tracking-[0.14em] text-[#5C6470] ml-auto mr-1">Pari</span>
               {PARI.map((p) => (
-                <Link key={p.slug} href={`/forex/pairs/${p.slug}`} className="px-3 py-1.5 rounded-lg border border-white/[0.08] bg-[#14161A] text-[12px] text-[#C6CAD1] hover:border-white/25">{p.label}</Link>
+                <Link key={p.slug} href={`/forex/pairs/${p.slug}`} className="px-3.5 py-1.5 font-mono fx-chip text-[12px] text-[#C6CAD1]">{p.label}</Link>
               ))}
             </div>
 
@@ -254,9 +260,11 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
         )}
       </main>
 
-      <footer className="border-t border-white/[0.08] px-7 py-4 flex justify-between text-[9px] tracking-[0.18em] text-[#5C6470] font-semibold uppercase max-w-[1500px] mx-auto">
-        <span>DDTips — Forex</span>
-        <span>Izobraževalna vsebina, ne finančni nasvet</span>
+      <footer className="max-w-[1500px] mx-auto px-3 md:px-6 pb-8">
+        <div className="border-t border-white/[0.06] pt-5 flex flex-col sm:flex-row gap-2 justify-between text-[10px] tracking-[0.18em] text-[#5C6470] font-semibold uppercase">
+          <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-[#E8B05C]" />DDTips — Forex</span>
+          <span>Izobraževalna vsebina, ne finančni nasvet</span>
+        </div>
       </footer>
     </div>
   );

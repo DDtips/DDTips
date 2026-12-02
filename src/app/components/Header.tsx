@@ -42,7 +42,7 @@ export default function Header() {
       key={href}
       href={href}
       className={`px-3 py-1.5 rounded-md text-[11px] font-semibold tracking-[0.12em] whitespace-nowrap transition-colors ${
-        aktiven(href) ? "text-white bg-white/[0.07]" : "text-[#878E99] hover:text-[#E8EAEC]"
+        aktiven(href) ? "text-white bg-white/[0.08] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.08)]" : "text-[#878E99] hover:text-[#E8EAEC] hover:bg-white/[0.04]"
       }`}
     >
       {label}
@@ -50,11 +50,14 @@ export default function Header() {
   );
 
   return (
-    <header className="fixed top-0 inset-x-0 z-[100] h-14 bg-[#0B0C0E]/95 backdrop-blur border-b border-white/[0.08]">
+    <header className="fixed top-0 inset-x-0 z-[100] h-14 bg-[#0B0C0E]/75 backdrop-blur-xl backdrop-saturate-150 border-b border-white/[0.06]">
       <div className="h-full max-w-[1600px] mx-auto px-4 md:px-7 flex items-center gap-4">
-        <Link href="/forex" className="flex items-baseline gap-2 shrink-0">
-          <b className="text-[15px] tracking-[0.14em] font-bold text-white">DDTIPS</b>
-          <span className="text-[10px] tracking-[0.3em] text-[#E8B05C] font-semibold">FOREX</span>
+        <Link href="/forex" className="flex items-center gap-2.5 shrink-0">
+          <span className="grid place-items-center w-8 h-8 rounded-[10px] bg-gradient-to-br from-[#F5D29B] via-[#E8B05C] to-[#B9822F] text-[#1a1306] text-[13px] font-black shadow-[0_4px_14px_-4px_rgba(232,176,92,0.6)]">DD</span>
+          <span className="flex flex-col leading-none">
+            <b className="text-[14px] tracking-[0.14em] font-bold text-white">DDTIPS</b>
+            <span className="text-[9px] tracking-[0.34em] text-[#E8B05C] font-semibold mt-0.5">FOREX</span>
+          </span>
         </Link>
 
         <nav className="flex items-center gap-1 min-w-0 overflow-x-auto no-scrollbar">

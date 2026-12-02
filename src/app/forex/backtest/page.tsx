@@ -8,7 +8,7 @@ type Pov = {
   najvecji_padec_R?: number; povp_nagrada_R?: number; izhodi?: Record<string, number>;
 };
 
-const panel = "p-5 rounded-xl bg-[#14161A] border border-white/[0.08]";
+const panel = "p-5 fx-panel";
 const naslov = "text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]";
 
 function barvaR(r?: number) {
@@ -90,11 +90,11 @@ function Razlaga({ md }: { md: string }) {
 export default function BacktestPage() {
   const b = FOREXAI.backtest;
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
-      <div className="max-w-[1100px] mx-auto px-4 md:px-8 pb-16 pt-6 flex flex-col gap-5">
+    <div className="min-h-screen fx-bg pt-14 text-[#E8EAEC]">
+      <div className="max-w-[1100px] mx-auto px-4 md:px-8 pb-16 pt-8 fx-fade-up flex flex-col gap-5">
         <div>
-          <Link href="/forex" className="text-[10px] tracking-[0.18em] text-[#878E99] hover:text-white">← FOREX TERMINAL</Link>
-          <h1 className="mt-2 text-[20px] font-bold tracking-[0.06em]">Backtest – možnost A</h1>
+          <Link href="/forex" className="inline-flex items-center gap-1 px-3 py-1 fx-chip text-[10px] tracking-[0.16em] text-[#9AA3AE]">← FOREX TERMINAL</Link>
+          <h1 className="mt-2 text-[26px] md:text-[30px] font-semibold tracking-tight bg-gradient-to-r from-white via-[#F2F3F5] to-[#F5D29B] bg-clip-text text-transparent">Backtest – možnost A</h1>
           <p className="text-[11px] text-[#5C6470] mt-1">Ali vstop v zadnjo 1H konsolidacijo ob odprtju Londona in New Yorka v preteklosti deluje? Zgodovinski preizkus, ne zagotovilo za prihodnost.</p>
         </div>
 
@@ -119,7 +119,7 @@ export default function BacktestPage() {
                 <p className="text-[10px] text-[#5C6470] mt-0.5 mb-3">{opisNastavitve(b.osnovna)}</p>
                 <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mb-4">
                   {[["Posli", o.skupaj.posli], ["Zadetki", `${o.skupaj.zadetki_pct ?? "–"} %`], ["Povp. R", o.skupaj.povp_R ?? "–"], ["Skupaj R", o.skupaj.skupaj_R ?? "–"], ["Kontrola 12 m", o.kontrola_12m.povp_R ?? "–"]].map(([k, v]) => (
-                    <div key={k as string} className="p-3 rounded-lg bg-[#111315] border border-white/[0.05]">
+                    <div key={k as string} className="p-3 fx-inner">
                       <p className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470]">{k}</p>
                       <p className={`font-mono text-[18px] font-bold ${typeof v === "number" && k !== "Posli" ? barvaR(v) : "text-[#E8EAEC]"}`}>{v as string}</p>
                     </div>

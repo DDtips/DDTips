@@ -20,7 +20,7 @@ export default function CurrencyStrengthCard({ ratesData, indicatorsData, riskDa
   const weakest = rows[rows.length - 1];
 
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] flex flex-col gap-4 h-full">
+    <div className="p-5 fx-panel flex flex-col gap-4 h-full">
       <div>
         <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Moč Valut · Live</h3>
         <p className="text-[10px] text-[#5C6470] mt-0.5">Makro score — realne obr. · CB ton · zaposlovanje · sentiment</p>
@@ -53,7 +53,7 @@ export default function CurrencyStrengthCard({ ratesData, indicatorsData, riskDa
         })}
       </div>
 
-      <div className="mt-auto p-2.5 rounded-lg bg-[#111315] border border-white/[0.05]">
+      <div className="mt-auto p-2.5 fx-inner">
         <p className="text-[9px] text-[#5C6470] text-center">
           Kupi <span className="text-[#3DD68C] font-bold">{strongest.currency}</span>
           {" · "}

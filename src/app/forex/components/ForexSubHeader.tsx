@@ -17,17 +17,18 @@ function MetricItem({
   invertColor?: boolean;
 }) {
   const isUp = change > 0;
-  const upColor = invertColor ? "text-[#FF6B7E]" : "text-[#3DD68C]";
-  const downColor = invertColor ? "text-[#3DD68C]" : "text-[#FF6B7E]";
-  const changeColor = isUp ? upColor : downColor;
+  const good = invertColor ? !isUp : isUp;
+  const pill = change === 0
+    ? "text-[#878E99] bg-white/[0.04]"
+    : good ? "text-[#3DD68C] bg-[#3DD68C]/10" : "text-[#FF6B7E] bg-[#FF6B7E]/10";
 
   return (
-    <div className="flex items-baseline gap-2">
-      <span className="text-[10px] tracking-[0.2em] text-[#5C6470] font-semibold">{label}</span>
-      <span className="font-mono text-[13px] font-semibold text-white">{value}</span>
+    <div className="flex items-center gap-3 shrink-0 pr-6 border-r border-white/[0.06] last:border-r-0">
+      <span className="text-[10px] tracking-[0.18em] text-[#6B7380] font-semibold">{label}</span>
+      <span className="font-mono text-[15px] font-semibold text-white tabular-nums">{value}</span>
       {change !== 0 && (
-        <span className={`font-mono text-[11px] ${changeColor}`}>
-          {isUp ? "+" : ""}{change.toFixed(2)}%
+        <span className={`font-mono text-[11px] px-1.5 py-0.5 rounded-md tabular-nums ${pill}`}>
+          {isUp ? "▲" : "▼"} {Math.abs(change).toFixed(2)}%
         </span>
       )}
     </div>
@@ -62,69 +63,51 @@ export default function ForexSubHeader({ risk }: ForexSubHeaderProps) {
   });
   const todayFormatted = today.charAt(0).toUpperCase() + today.slice(1);
 
+  const ton = noVix
+    ? { txt: "text-[#9AA3AE]", ring: "border-white/[0.1]", bg: "from-white/[0.04]", dot: "bg-[#9AA3AE]", label: "? NI PODATKA" }
+    : isRiskOff
+    ? { txt: "text-[#FF6B7E]", ring: "border-[#FF6B7E]/35", bg: "from-[#FF6B7E]/[0.10]", dot: "bg-[#FF6B7E]", label: "RISK-OFF" }
+    : isRiskOn
+    ? { txt: "text-[#3DD68C]", ring: "border-[#3DD68C]/35", bg: "from-[#3DD68C]/[0.08]", dot: "bg-[#3DD68C]", label: "RISK-ON" }
+    : { txt: "text-[#9AA3AE]", ring: "border-white/[0.12]", bg: "from-white/[0.04]", dot: "bg-[#9AA3AE]", label: "NEVTRALNO" };
+
   return (
-    <>
-      {/* Metrics Bar */}
-      <div className="flex items-center justify-between gap-6 px-7 border-b border-white/[0.08] bg-[#0E0F11]/95 backdrop-blur-sm" style={{ height: 58 }}>
-        <div className="flex items-center gap-7 overflow-x-auto no-scrollbar">
-          <MetricItem
-            label="VIX"
-            value={vix.available ? vix.value.toFixed(2) : "—"}
-            change={vix.available ? vix.change : 0}
-            invertColor
-          />
-          <MetricItem
-            label="DXY"
-            value={dxy.available ? dxy.value.toFixed(2) : "—"}
-            change={dxy.available ? dxy.change : 0}
-          />
-          <MetricItem
-            label="S&P 500"
-            value={spx.available ? spx.value.toFixed(0) : "—"}
-            change={spx.available ? spx.change : 0}
-          />
+    <div className="max-w-[1500px] mx-auto px-3 md:px-6 pt-5">
+      <div className="fx-panel overflow-hidden">
+        {/* Tržni trak */}
+        <div className="flex items-center justify-between gap-6 px-5 py-3.5 border-b border-white/[0.05]">
+          <div className="flex items-center gap-6 overflow-x-auto no-scrollbar">
+            <MetricItem label="VIX" value={vix.available ? vix.value.toFixed(2) : "—"} change={vix.available ? vix.change : 0} invertColor />
+            <MetricItem label="DXY" value={dxy.available ? dxy.value.toFixed(2) : "—"} change={dxy.available ? dxy.change : 0} />
+            <MetricItem label="S&P 500" value={spx.available ? spx.value.toFixed(0) : "—"} change={spx.available ? spx.change : 0} />
+          </div>
+          <div className="flex items-center gap-3.5 shrink-0">
+            <span className="text-[12px] text-[#878E99] hidden lg:block">{todayFormatted}</span>
+            <span
+              title={nOk === 3 ? "VIX, DXY in S&P 500 osveženi (predpomnilnik do 5 min)" : "Del tržnih podatkov ni dosegljiv"}
+              className={`flex items-center gap-1.5 text-[9px] tracking-[0.25em] font-bold border px-2.5 py-[5px] rounded-full ${status.cls}`}
+            >
+              <span className="relative flex w-1.5 h-1.5">
+                {nOk === 3 && <span className="absolute inset-0 rounded-full bg-[#3DD68C] animate-ping opacity-60" />}
+                <span className={`relative w-1.5 h-1.5 rounded-full ${status.dot}`} />
+              </span>
+              {status.text}
+            </span>
+          </div>
         </div>
 
-        <div className="flex items-center gap-3.5 shrink-0">
-          <span className="text-[11px] text-[#878E99] tracking-[0.06em] hidden lg:block">
-            {todayFormatted}
-          </span>
-          <span
-            title={nOk === 3 ? "VIX, DXY in S&P 500 osveženi (predpomnilnik do 5 min)" : "Del tržnih podatkov ni dosegljiv"}
-            className={`flex items-center gap-1.5 text-[9px] tracking-[0.25em] font-bold border px-2.5 py-[5px] rounded-full ${status.cls}`}
-          >
-            <span className={`w-1.5 h-1.5 rounded-full ${status.dot}`} />
-            {status.text}
-          </span>
+        {/* Tržni režim */}
+        <div className={`flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 px-5 py-3 bg-gradient-to-r ${ton.bg} to-transparent`}>
+          <div className="flex items-center gap-3 shrink-0">
+            <span className="text-[10px] tracking-[0.22em] text-[#6B7380] font-semibold">TRŽNI REŽIM</span>
+            <span className={`flex items-center gap-2 font-mono text-[12px] font-bold tracking-[0.16em] border px-3 py-1 rounded-full ${ton.txt} ${ton.ring}`}>
+              <span className={`w-1.5 h-1.5 rounded-full ${ton.dot}`} />
+              {ton.label}
+            </span>
+          </div>
+          <span className="text-[12.5px] text-[#C6CAD1] leading-snug">{regimeDesc}</span>
         </div>
       </div>
-
-      {/* Regime Banner */}
-      <div
-        className={`flex items-center gap-4 px-7 py-3.5 border-b ${
-          isRiskOff
-            ? "bg-[rgba(255,107,126,0.08)] border-[rgba(255,107,126,0.2)]"
-            : isRiskOn
-            ? "bg-[rgba(61,214,140,0.06)] border-[rgba(61,214,140,0.18)]"
-            : "bg-[rgba(255,255,255,0.02)] border-white/[0.08]"
-        }`}
-      >
-        <span className="text-[10px] tracking-[0.28em] text-[#878E99] font-semibold whitespace-nowrap">
-          TRŽNI REŽIM
-        </span>
-        <span
-          className={`font-mono text-[13px] font-bold tracking-[0.18em] border px-3.5 py-[7px] rounded-[4px] whitespace-nowrap ${
-            isRiskOff
-              ? "text-[#FF6B7E] border-[rgba(255,107,126,0.45)] bg-[rgba(255,107,126,0.08)]"
-              : isRiskOn
-              ? "text-[#3DD68C] border-[rgba(61,214,140,0.45)] bg-[rgba(61,214,140,0.08)]"
-              : "text-[#9AA3AE] border-[rgba(255,255,255,0.15)] bg-[rgba(255,255,255,0.04)]"
-          }`}
-        >
-          {noVix ? "? NI PODATKA" : isRiskOff ? "⚠ RISK-OFF" : isRiskOn ? "✓ RISK-ON" : "◦ NEUTRAL"}
-        </span>
-        <span className="text-[13px] text-[#C6CAD1] leading-snug hidden sm:block">{regimeDesc}</span>
-      </div>
-    </>
+    </div>
   );
 }

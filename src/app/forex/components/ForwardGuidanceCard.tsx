@@ -41,7 +41,7 @@ export default function ForwardGuidanceCard() {
   const ujemanje = Object.fromEntries(FOREXAI.bias.valute.map((v) => [v.Valuta, v.Ujemanje ?? ""]));
 
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] flex flex-col gap-0 h-full">
+    <div className="p-5 fx-panel flex flex-col gap-0 h-full">
       <div className="mb-4">
         <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">
           Forward Guidance
@@ -55,7 +55,7 @@ export default function ForwardGuidanceCard() {
 
       <div className="flex flex-col gap-3">
         {BANKS.map(({ key, bank, region }) => (
-          <div key={key} className="p-3 rounded-lg bg-[#111315] border border-white/[0.05]">
+          <div key={key} className="p-3 fx-inner">
             <div className="flex items-center justify-between mb-0.5">
               <div className="flex items-center gap-2">
                 <span className="text-[11px] font-bold text-[#E8EAEC]">{bank}</span>

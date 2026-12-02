@@ -14,8 +14,11 @@ export default function PoDomaceCard() {
   const ia = mnenja?.ocene_neodvisnega ?? [];
 
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-[#E8B05C]/30">
-      <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8B05C]">Po domače – kaj ekipa misli</h3>
+    <div className="p-5 fx-panel !border-[#E8B05C]/25 bg-gradient-to-br from-[#E8B05C]/[0.07] to-transparent">
+      <h3 className="flex items-center gap-2.5 text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8B05C]">
+        <span className="grid place-items-center w-7 h-7 rounded-lg bg-[#E8B05C]/15 text-[14px] normal-case tracking-normal">💬</span>
+        Po domače – kaj ekipa misli
+      </h3>
       <div className="mt-3 flex flex-col gap-2.5 text-[13px] leading-relaxed text-[#E8EAEC]">
         {moc && (
           <p>
@@ -51,7 +54,7 @@ export default function PoDomaceCard() {
             const p = ocenaPoDomace(o.ocena);
             const barva = p.ton === "da" ? "text-[#3DD68C] border-[#3DD68C]/30" : p.ton === "pogojno" ? "text-[#E8B05C] border-[#E8B05C]/30" : p.ton === "ne" ? "text-[#FF6B7E] border-[#FF6B7E]/30" : "text-[#9AA3AE] border-white/10";
             return (
-              <span key={o.ideja} title={o.ugovor} className={`px-2 py-1 rounded border text-[10px] ${barva}`}>
+              <span key={o.ideja} title={o.ugovor} className={`px-2.5 py-1 rounded-full border text-[10.5px] ${barva}`}>
                 {idejaPoDomace(o.ideja)}: <b>{p.besedilo}</b>
               </span>
             );

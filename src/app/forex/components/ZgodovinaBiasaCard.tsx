@@ -3,7 +3,7 @@ import { FOREXAI } from "@/lib/forex/forexai";
 export default function ZgodovinaBiasaCard() {
   const z = FOREXAI.zgodovina_biasa ?? [];
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08]">
+    <div className="p-5 fx-panel">
       <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Zgodovina biasa</h3>
       <p className="text-[10px] text-[#5C6470] mt-0.5 mb-4">Kdaj in zakaj se je pogled ekipe spremenil – iz tega se največ naučiš</p>
       {z.length === 0 ? (

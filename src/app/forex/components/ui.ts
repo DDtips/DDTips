@@ -12,12 +12,12 @@ export const C = {
 } as const;
 
 export const ui = {
-  panel: "p-5 rounded-xl bg-[#14161A] border border-white/[0.08]",
-  inner: "rounded-lg bg-[#111315] border border-white/[0.05]",
-  title: "text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]",
-  sub: "text-[10px] text-[#5C6470] mt-0.5",
+  panel: "p-5 fx-panel",
+  inner: "fx-inner",
+  title: "flex items-center gap-2 text-[12px] font-bold tracking-[0.14em] uppercase text-[#F2F3F5] before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-[#E8B05C] before:shadow-[0_0_10px_rgba(232,176,92,0.7)] before:shrink-0",
+  sub: "text-[11px] text-[#6B7380] mt-1 leading-snug",
   label: "text-[9px] uppercase tracking-[0.14em] text-[#5C6470]",
-  note: "text-[9px] text-[#3A4048] leading-relaxed",
+  note: "text-[10px] text-[#4A515B] leading-relaxed",
   badgeSim: "ml-2 align-middle text-[8px] font-black tracking-widest px-1.5 py-0.5 rounded border border-[#E8B05C]/30 bg-[#E8B05C]/10 text-[#E8B05C]",
 } as const;
 

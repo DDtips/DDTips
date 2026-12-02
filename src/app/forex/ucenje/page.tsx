@@ -17,11 +17,11 @@ export default function UcenjePage({ searchParams }: { searchParams: { n?: strin
   const i = izbrana ? lekcije.indexOf(izbrana) : -1;
 
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
+    <div className="min-h-screen fx-bg pt-14 text-[#E8EAEC]">
       <Suspense><ForexZavihki /></Suspense>
-      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-16 pt-6">
-        <h1 className="mt-2 text-[20px] font-bold tracking-[0.06em]">Učenje – fundamentalna analiza</h1>
-        <p className="text-[11px] text-[#5C6470] mt-1 mb-6">60 lekcij v 6 modulih, ena na dan (● = današnja). Vse so odprte – lahko greš naprej po svojem tempu. Vsaka nova lekcija poveže snov z dogajanjem na trgu tisti dan. Izobraževalna vsebina, ne finančni nasvet.</p>
+      <div className="max-w-[1200px] mx-auto px-4 md:px-8 pb-16 pt-8 fx-fade-up">
+        <h1 className="mt-2 text-[26px] md:text-[30px] font-semibold tracking-tight bg-gradient-to-r from-white via-[#F2F3F5] to-[#F5D29B] bg-clip-text text-transparent">Učenje – fundamentalna analiza</h1>
+        <p className="text-[12.5px] text-[#7A828E] mt-2 mb-7 max-w-3xl leading-relaxed">60 lekcij v 6 modulih, ena na dan (● = današnja). Vse so odprte – lahko greš naprej po svojem tempu. Vsaka nova lekcija poveže snov z dogajanjem na trgu tisti dan. Izobraževalna vsebina, ne finančni nasvet.</p>
 
         <RazlozenoCard />
         <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-6 items-start">

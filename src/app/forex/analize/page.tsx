@@ -17,13 +17,13 @@ export default function AnalizePage({ searchParams }: { searchParams: { mapa?: s
   const izbrana = mapa?.porocila.find((p) => p.datoteka === searchParams.p) ?? mapa?.porocila.find((p) => p.datoteka === "fx-analyses.html") ?? mapa?.porocila[0];
 
   return (
-    <div className="min-h-screen bg-[#0E0F11] pt-14 text-[#E8EAEC]">
+    <div className="min-h-screen fx-bg pt-14 text-[#E8EAEC]">
       <Suspense><ForexZavihki /></Suspense>
-      <div className="max-w-[1100px] mx-auto px-4 md:px-8 pb-16 pt-6">
+      <div className="max-w-[1100px] mx-auto px-4 md:px-8 pb-16 pt-8 fx-fade-up">
         <div className="flex flex-wrap items-end justify-between gap-3 mb-5">
           <div>
-            <Link href="/forex?zavihek=analiza" className="text-[10px] tracking-[0.18em] text-[#878E99] hover:text-white">← ANALIZE</Link>
-            <h1 className="mt-2 text-[20px] font-bold tracking-[0.06em]">Analize ekipe ForexAI</h1>
+            <Link href="/forex?zavihek=analiza" className="inline-flex items-center gap-1 px-3 py-1 fx-chip text-[10px] tracking-[0.16em] text-[#9AA3AE]">← ANALIZE</Link>
+            <h1 className="mt-2 text-[26px] md:text-[30px] font-semibold tracking-tight bg-gradient-to-r from-white via-[#F2F3F5] to-[#F5D29B] bg-clip-text text-transparent">Analize ekipe ForexAI</h1>
             <p className="text-[11px] text-[#5C6470] mt-1">{FOREXAI.nacin}</p>
           </div>
           <span className="text-[10px] text-[#5C6470]">izvoz {FOREXAI.izvozeno}</span>
@@ -40,7 +40,7 @@ export default function AnalizePage({ searchParams }: { searchParams: { mapa?: s
                   <Link
                     key={v.datoteka}
                     href={`/forex/analize?mapa=${mapa.mapa}&p=${v.datoteka}`}
-                    className={`px-4 py-2 rounded-lg border text-[12px] font-bold ${aktiven ? "border-[#E8B05C]/60 bg-[#E8B05C]/10 text-[#E8B05C]" : "border-white/[0.08] bg-[#14161A] text-[#C6CAD1] hover:border-white/20"}`}
+                    className={`px-4 py-2 rounded-lg border text-[12px] font-bold ${aktiven ? "border-[#E8B05C]/60 bg-[#E8B05C]/10 text-[#E8B05C]" : "border-white/[0.08] bg-white/[0.03] text-[#C6CAD1] hover:border-white/20"}`}
                   >
                     {v.ime}
                     <span className="block text-[9px] font-normal text-[#5C6470]">{v.opis}</span>

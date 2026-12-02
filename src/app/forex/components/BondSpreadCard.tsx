@@ -72,7 +72,7 @@ function SpreadRow({ id, flag, note, usdBase, s, fallbackLevel }: {
 export default function BondSpreadCard({ yields }: BondSpreadCardProps) {
   const fallbackLevels = { eu: yields.euSpread, gb: yields.gbSpread, jp: yields.jpSpread, au: yields.auSpread };
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] h-full flex flex-col">
+    <div className="p-5 fx-panel h-full flex flex-col">
       <div className="mb-4">
         <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Bond Yield Spreadi</h3>
         <p className="text-[10px] text-[#5C6470] mt-0.5">

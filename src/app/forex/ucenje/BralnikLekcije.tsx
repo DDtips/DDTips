@@ -10,7 +10,7 @@ export default function BralnikLekcije({ datoteka }: { datoteka: string }) {
   if (md === null) return <p className="text-[12px] text-[#5C6470]">Nalagam lekcijo…</p>;
   const [glavno, rest] = md.split(/^###?\s+Rešitve.*$/m);
   return (
-    <article className="p-6 rounded-xl bg-[#14161A] border border-white/[0.08]">
+    <article className="p-6 fx-panel">
       <Markdown md={glavno} />
       {rest !== undefined && (
         <div className="mt-5 pt-4 border-t border-white/[0.06]">

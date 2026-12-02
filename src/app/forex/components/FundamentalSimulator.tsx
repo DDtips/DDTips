@@ -37,7 +37,7 @@ function Preklop({ label, opcije, value, onChange }: { label: string; opcije: Op
   return (
     <div className="flex flex-col gap-1.5">
       <span className={ui.label}>{label}</span>
-      <div className="flex bg-[#0E0F11] rounded-lg border border-white/[0.06] p-0.5">
+      <div className="flex bg-black/30 rounded-lg border border-white/[0.06] p-0.5">
         {opcije.map((o) => (
           <button
             key={o.v}

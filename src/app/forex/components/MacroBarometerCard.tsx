@@ -16,7 +16,7 @@ export default function MacroBarometerCard({ yields, quotes }: MacroBarometerCar
     : "bg-[rgba(61,214,140,0.06)] border-[rgba(61,214,140,0.15)]";
 
   return (
-    <div className="p-5 rounded-xl bg-[#14161A] border border-white/[0.08] flex flex-col gap-4 h-full">
+    <div className="p-5 fx-panel flex flex-col gap-4 h-full">
       <div>
         <h3 className="text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]">Makro Barometer</h3>
         <p className="text-[10px] text-[#5C6470] mt-0.5">Krivulja donosnosti · surovine · EM sentiment</p>
@@ -53,7 +53,7 @@ export default function MacroBarometerCard({ yields, quotes }: MacroBarometerCar
           const good = ch !== null && (c.invert ? ch < 0 : ch > 0);
           const chColor = ch === null || ch === 0 ? "text-[#5C6470]" : good ? "text-[#3DD68C]" : "text-[#FF6B7E]";
           return (
-            <div key={c.key} className="flex items-center justify-between p-2.5 rounded-lg bg-[#111315] border border-white/[0.05]">
+            <div key={c.key} className="flex items-center justify-between p-2.5 fx-inner">
               <div>
                 <span className="text-[10px] font-bold text-[#E8EAEC] block">{c.name}</span>
                 <span className="text-[9px] text-[#5C6470]">{c.desc}</span>

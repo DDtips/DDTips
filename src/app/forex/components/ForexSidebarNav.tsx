@@ -72,8 +72,8 @@ export default function ForexSidebarNav() {
   return (
     <aside className="hidden lg:block w-[208px] shrink-0">
       <div
-        className="sticky flex flex-col gap-0.5 py-6 border-r border-white/[0.08]"
-        style={{ top: 56, height: "calc(100vh - 56px)", overflowY: "auto" }}
+        className="sticky flex flex-col gap-0.5 py-6 pr-2 border-r border-white/[0.06]"
+        style={{ top: 112, height: "calc(100vh - 112px)", overflowY: "auto" }}
       >
         {/* Section nav (only on main forex page) */}
         {isMain && (
@@ -84,7 +84,7 @@ export default function ForexSidebarNav() {
                 key={t.id}
                 href={t.id === "danes" ? "/forex" : `/forex?zavihek=${t.id}`}
                 onClick={() => setTab(t.id)}
-                className={`flex items-center px-6 py-[8px] text-[10px] font-bold tracking-[0.14em] border-l-2 ${tab === t.id ? "text-[#E8B05C] border-l-[#E8B05C]" : "text-[#878E99] border-l-transparent hover:text-[#C6CAD1]"}`}
+                className={`flex items-center px-6 py-[8px] text-[10px] font-bold tracking-[0.14em] rounded-r-lg border-l-2 ${tab === t.id ? "text-[#E8B05C] border-l-[#E8B05C]" : "text-[#878E99] border-l-transparent hover:text-[#C6CAD1]"}`}
               >
                 {t.label}
               </Link>
@@ -95,9 +95,9 @@ export default function ForexSidebarNav() {
               <button
                 key={s.id}
                 onClick={() => goTo(s.id)}
-                className={`flex items-center gap-2.5 px-6 py-[9px] text-[10px] font-semibold tracking-[0.12em] border-l-2 transition-all whitespace-nowrap ${
+                className={`flex items-center gap-2.5 px-6 py-[9px] text-[10px] font-semibold tracking-[0.12em] rounded-r-lg border-l-2 transition-all whitespace-nowrap ${
                   activeSec === s.id
-                    ? "text-[#E8EAEC] border-l-[#E8B05C] bg-[rgba(232,176,92,0.06)]"
+                    ? "text-[#E8EAEC] border-l-[#E8B05C] bg-gradient-to-r from-[#E8B05C]/[0.12] to-transparent"
                     : "text-[#878E99] border-l-transparent hover:text-[#C6CAD1]"
                 }`}
               >
@@ -111,19 +111,19 @@ export default function ForexSidebarNav() {
 
         <Link
           href="/forex/analize"
-          className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#E8B05C] hover:text-white transition-colors border-l-2 border-l-transparent mb-2"
+          className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#E8B05C] hover:text-white transition-colors rounded-r-lg border-l-2 border-l-transparent mb-2"
         >
           ▤ ANALIZE EKIPE
         </Link>
         <Link
           href="/forex/backtest"
-          className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#8fb0ff] hover:text-white transition-colors border-l-2 border-l-transparent mb-2"
+          className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#8fb0ff] hover:text-white transition-colors rounded-r-lg border-l-2 border-l-transparent mb-2"
         >
           ⟲ BACKTEST
         </Link>
         <Link
           href="/forex/ucenje"
-          className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#3DD68C] hover:text-white transition-colors border-l-2 border-l-transparent mb-2"
+          className="flex items-center gap-2 px-6 py-[9px] text-[10px] font-bold tracking-[0.12em] text-[#3DD68C] hover:text-white transition-colors rounded-r-lg border-l-2 border-l-transparent mb-2"
         >
           ✎ UČENJE
         </Link>
@@ -132,7 +132,7 @@ export default function ForexSidebarNav() {
         {!isMain && (
           <Link
             href="/forex"
-            className="flex items-center gap-2 px-6 py-[9px] text-[10px] text-[#878E99] hover:text-[#C6CAD1] transition-colors border-l-2 border-l-transparent mb-2"
+            className="flex items-center gap-2 px-6 py-[9px] text-[10px] text-[#878E99] hover:text-[#C6CAD1] transition-colors rounded-r-lg border-l-2 border-l-transparent mb-2"
           >
             <span className="text-[#E8B05C]">←</span> FOREX MAIN
           </Link>
@@ -144,9 +144,9 @@ export default function ForexSidebarNav() {
           <Link
             key={p.slug}
             href={`/forex/pairs/${p.slug}`}
-            className={`flex items-center justify-between px-6 py-[8px] border-l-2 transition-all ${
+            className={`flex items-center justify-between px-6 py-[8px] rounded-r-lg border-l-2 transition-all ${
               activeSlug === p.slug
-                ? "text-[#E8EAEC] border-l-[#E8B05C] bg-[rgba(232,176,92,0.06)]"
+                ? "text-[#E8EAEC] border-l-[#E8B05C] bg-gradient-to-r from-[#E8B05C]/[0.12] to-transparent"
                 : "text-[#878E99] border-l-transparent hover:text-[#C6CAD1]"
             }`}
           >

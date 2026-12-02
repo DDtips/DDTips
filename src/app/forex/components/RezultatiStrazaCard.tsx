@@ -1,6 +1,6 @@
 import { FOREXAI } from "@/lib/forex/forexai";
 
-const panel = "p-5 rounded-xl bg-[#14161A] border border-white/[0.08]";
+const panel = "p-5 fx-panel";
 const naslov = "text-[12px] font-bold tracking-[0.14em] uppercase text-[#E8EAEC]";
 const pod = "text-[10px] text-[#5C6470] mt-0.5";
 
@@ -34,17 +34,17 @@ export function RezultatiCard() {
       ) : (
         <>
           <div className="grid grid-cols-3 gap-3 mb-4">
-            <div className="p-3 rounded-lg bg-[#111315] border border-white/[0.05]">
+            <div className="p-3 fx-inner">
               <p className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470]">Ocenjenih</p>
               <p className="font-mono text-[20px] font-bold text-[#E8EAEC]">{n.ocenjenih}</p>
             </div>
-            <div className="p-3 rounded-lg bg-[#111315] border border-white/[0.05]">
+            <div className="p-3 fx-inner">
               <p className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470]">Zadetki</p>
               <p className="font-mono text-[20px] font-bold text-[#3DD68C]">
                 {n.ocenjenih ? `${Math.round((n.zadetki / n.ocenjenih) * 100)} %` : "–"}
               </p>
             </div>
-            <div className="p-3 rounded-lg bg-[#111315] border border-white/[0.05]" title="Brierjeva ocena: nižje je bolje. Primerjava z naivno napovedjo (status quo).">
+            <div className="p-3 fx-inner" title="Brierjeva ocena: nižje je bolje. Primerjava z naivno napovedjo (status quo).">
               <p className="text-[9px] uppercase tracking-[0.12em] text-[#5C6470]">Brier / naivno</p>
               <p className="font-mono text-[14px] font-bold text-[#E8EAEC] mt-1">
                 {n.brier ?? "–"} <span className="text-[#5C6470]">/ {n.brier_naivno ?? "–"}</span>
