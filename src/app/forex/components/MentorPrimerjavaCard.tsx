@@ -6,7 +6,7 @@ import Markdown from "./Markdown";
 type V = { id: string; datum: string; naslov: string; povzetek: string; primerjava: string };
 
 /** Mentor proti ekipi: slovenski povzetek mentorjeve analize in primerjava z agenti. Vidi samo lastnik. */
-export default function MentorPrimerjavaCard({ kompaktno = false, kanal }: { kompaktno?: boolean; kanal?: "novice" | "analize" | "research" }) {
+export default function MentorPrimerjavaCard({ kompaktno = false, kanal, prikaz = "oboje", brezOkvirja = false }: { kompaktno?: boolean; kanal?: "novice" | "analize" | "research"; prikaz?: "oboje" | "mentor" | "primerjava"; brezOkvirja?: boolean }) {
   const [vrst, setVrst] = useState<V[] | null>(null);
   const [skrij, setSkrij] = useState(false);
   const [izbran, setIzbran] = useState(0);
@@ -27,12 +27,12 @@ export default function MentorPrimerjavaCard({ kompaktno = false, kanal }: { kom
   const v = vrst?.[izbran];
 
   return (
-    <section className="fx-panel border border-[#C792EA]/30 p-4 md:p-5">
+    <section className={brezOkvirja ? "" : "fx-panel border border-[#C792EA]/30 p-4 md:p-5"}>
       <div className="flex flex-wrap items-start justify-between gap-2 mb-3">
-        <div>
+        {brezOkvirja ? <span className="text-[11px] text-[#C792EA]">🔒 vidiš samo ti{v ? ` · ${v.naslov}` : ""}</span> : <div>
           <h2 className="text-[14px] font-bold text-[#E8EAEC]">Mentor proti ekipi{kanal ? ` · ${({ novice: "novice", analize: "analiza trga", research: "research" } as const)[kanal]}` : ""} <span className="text-[10px] font-normal text-[#C792EA] ml-1">🔒 vidiš samo ti</span></h2>
           <p className="text-[11px] text-[#6B7380] mt-0.5">Kaj pravi mentor (povzetek v slovenščini) in kje se z agenti strinjata ali ne. Pošlji mi njegovo analizo in se pojavi tu.</p>
-        </div>
+        </div>}
         {vrst && vrst.length > 1 && (
           <select value={izbran} onChange={(e) => setIzbran(+e.target.value)} className="bg-black/30 border border-white/[0.1] rounded-lg px-2 py-1 text-[11px] text-[#C6CAD1]">
             {vrst.map((x, i) => <option key={x.id} value={i}>{x.naslov.slice(0, 60)}</option>)}
@@ -43,12 +43,12 @@ export default function MentorPrimerjavaCard({ kompaktno = false, kanal }: { kom
       {vrst === null ? <p className="text-[12px] text-[#5C6470]">Nalagam…</p>
         : !v ? <p className="text-[12px] text-[#6B7380]">{napaka?.includes("forex_mentor") ? "Tabela v Supabase še ni ustvarjena." : kanal ? `Še ni mentorjeve objave iz tega kanala. Kopiraj jo v Discordu in v Terminalu napiši mentor-${kanal}.` : "Še ni mentorjevih analiz. Prilepi mi jo v klepet in jo dodam."}</p>
         : (
-          <div className={kompaktno ? "" : "grid grid-cols-1 xl:grid-cols-2 gap-5"}>
-            <div>
+          <div className={kompaktno || prikaz !== "oboje" ? "" : "grid grid-cols-1 xl:grid-cols-2 gap-5"}>
+            {prikaz !== "primerjava" && <div>
               <p className="text-[10px] uppercase tracking-[0.12em] text-[#C792EA] mb-1">Kaj pravi mentor · {v.datum}</p>
               <Markdown md={kompaktno ? v.povzetek.slice(0, 900) + (v.povzetek.length > 900 ? " …" : "") : v.povzetek} />
-            </div>
-            {!kompaktno && (
+            </div>}
+            {!kompaktno && prikaz !== "mentor" && (
               <div>
                 <p className="text-[10px] uppercase tracking-[0.12em] text-[#E8B05C] mb-1">Primerjava z ekipo</p>
                 <Markdown md={v.primerjava || "Primerjava še ni pripravljena – naredi jo naslednji zagon ekipe."} />

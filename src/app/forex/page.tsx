@@ -33,6 +33,7 @@ import StrazaSpremljaCard from "./components/StrazaSpremljaCard";
 import TedenskoCard from "./components/TedenskoCard";
 import MentorPrimerjavaCard from "./components/MentorPrimerjavaCard";
 import KanalPorociloCard from "./components/KanalPorociloCard";
+import KanalOkna from "./components/KanalOkna";
 import { FOREXAI } from "@/lib/forex/forexai";
 import { fetchRates, fetchIndicators, fetchRisk, fetchYields, fetchMacroQuotes } from "@/lib/forex/data-fetchers";
 
@@ -168,41 +169,31 @@ export default async function ForexPage({ searchParams }: { searchParams: { zavi
             </nav>
 
             {pogled === "trg" && (
-              <>
-                <section>
-                  <Naslov title="Trade ideje" sub="Cona narisana vnaprej · vstop samo v oknu 09–11 ali 14–16 in samo s potrditvijo (📘 lekcija 58) · ⏸️ = zdaj ne" />
+              <KanalOkna privzeto="ekipa" okna={[
+                { id: "ekipa", naslov: "Analiza agentov", ikona: "🤖", barva: "#E8B05C", opis: "cene, naše cone, zakaj buy/sell, kaj pričakujemo – z grafi", vsebina: (<div className="flex flex-col gap-5">
                   <TradeIdejeCard />
-                </section>
-                <section>
-                  <Naslov title="Analiza trga ekipe" sub="Kaj so naredile cene, kaj se je zgodilo v naših conah, zakaj je bil kje buy ali sell, kaj pričakujemo – z grafi" />
                   <KanalPorociloCard mape={FOREXAI.porocila} datoteka="fx-analyses.html" prazno="Analiza trga nastane vsako jutro ob 08:00." />
-                </section>
-                <details className="fx-panel p-4">
-                  <summary className="cursor-pointer text-[13px] font-bold text-[#E8EAEC]">Pregled trga po domače (pripoved ekipe)</summary>
-                  <div className="mt-3"><PregledTrgaCard /></div>
-                </details>
-                <MentorPrimerjavaCard kanal="analize" />
-              </>
+                  <details className="fx-panel p-4"><summary className="cursor-pointer text-[13px] font-bold text-[#E8EAEC]">Pregled trga po domače</summary><div className="mt-3"><PregledTrgaCard /></div></details>
+                </div>) },
+                { id: "mentor", naslov: "Analiza mentorja", ikona: "🎓", barva: "#C792EA", opis: "ct-analize v slovenščini – povzetek z njegovimi conami in cilji", vsebina: <MentorPrimerjavaCard kanal="analize" prikaz="mentor" brezOkvirja /> },
+                { id: "primerjava", naslov: "Primerjava", ikona: "⚖️", barva: "#8fb0ff", opis: "kje se strinjata, kje ne in kdo ima boljši argument", vsebina: <MentorPrimerjavaCard kanal="analize" prikaz="primerjava" brezOkvirja /> },
+              ]} />
             )}
 
             {pogled === "novice" && (
-              <>
-                <section>
-                  <Naslov title="Novice in fundamenti ekipe" sub="Kaj se je zgodilo, geopolitika, centralne banke, koledar z urami, kaj trg gleda ta teden" />
-                  <KanalPorociloCard mape={FOREXAI.porocila} datoteka="fx-news-fundamentals.html" prazno="Novice in fundamenti nastanejo vsako jutro ob 08:00." />
-                </section>
-                <MentorPrimerjavaCard kanal="novice" />
-              </>
+              <KanalOkna privzeto="ekipa" okna={[
+                { id: "ekipa", naslov: "Analiza agentov", ikona: "🤖", barva: "#E8B05C", opis: "novice, geopolitika, koledar z urami, kaj trg gleda", vsebina: (<KanalPorociloCard mape={FOREXAI.porocila} datoteka="fx-news-fundamentals.html" prazno="Novice in fundamenti nastanejo vsako jutro ob 08:00." />) },
+                { id: "mentor", naslov: "Analiza mentorja", ikona: "🎓", barva: "#C792EA", opis: "vijesti i fundamenti v slovenščini – povzetek", vsebina: <MentorPrimerjavaCard kanal="novice" prikaz="mentor" brezOkvirja /> },
+                { id: "primerjava", naslov: "Primerjava", ikona: "⚖️", barva: "#8fb0ff", opis: "kje se strinjata, kje ne in kdo ima boljši argument", vsebina: <MentorPrimerjavaCard kanal="novice" prikaz="primerjava" brezOkvirja /> },
+              ]} />
             )}
 
             {pogled === "research" && (
-              <>
-                <section>
-                  <Naslov title="Research ekipe" sub="Ena poglobljena tema tedna (nedelja 19:00): mehanizem, podatki, scenariji 6–24 mesecev, kaj pomeni za valute in zlato" />
-                  <KanalPorociloCard mape={FOREXAI.porocila} datoteka="fx-research.html" prazno="Prvi research ekipa pripravi v nedeljo ob 19:00." />
-                </section>
-                <MentorPrimerjavaCard kanal="research" />
-              </>
+              <KanalOkna privzeto="ekipa" okna={[
+                { id: "ekipa", naslov: "Analiza agentov", ikona: "🤖", barva: "#E8B05C", opis: "tema tedna v globino (nedelja 19:00)", vsebina: (<KanalPorociloCard mape={FOREXAI.porocila} datoteka="fx-research.html" prazno="Prvi research ekipa pripravi v nedeljo ob 19:00." />) },
+                { id: "mentor", naslov: "Analiza mentorja", ikona: "🎓", barva: "#C792EA", opis: "ct-research v slovenščini – povzetek", vsebina: <MentorPrimerjavaCard kanal="research" prikaz="mentor" brezOkvirja /> },
+                { id: "primerjava", naslov: "Primerjava", ikona: "⚖️", barva: "#8fb0ff", opis: "kje se strinjata, kje ne in kdo ima boljši argument", vsebina: <MentorPrimerjavaCard kanal="research" prikaz="primerjava" brezOkvirja /> },
+              ]} />
             )}
 
             {pogled === "ekipa" && (

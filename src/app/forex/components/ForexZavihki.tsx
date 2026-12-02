@@ -13,6 +13,13 @@ export const ZAVIHKI = [
   { id: "viri", href: "/forex/viri", ime: "Viri", opis: "katere strani", ikona: "↗" },
 ] as const;
 
+const POD_ANALIZE = [
+  { id: "trg", ime: "Analiza trga", opis: "agenti · mentor · primerjava", ikona: "📈" },
+  { id: "novice", ime: "Novice in fundamenti", opis: "agenti · mentor · primerjava", ikona: "📰" },
+  { id: "research", ime: "Research", opis: "tema tedna v globino", ikona: "🔬" },
+  { id: "ekipa", ime: "Rezultati in ekipa", opis: "napovedi · agenti · senčni preizkus", ikona: "👥" },
+] as const;
+
 export default function ForexZavihki() {
   const pot = usePathname();
   const sp = useSearchParams();
@@ -25,10 +32,10 @@ export default function ForexZavihki() {
     : "";
   return (
     <nav className="sticky top-14 z-30 fx-glass border-b border-white/[0.06]">
-      <div className="max-w-[1500px] mx-auto px-3 md:px-6 py-2 flex gap-1 overflow-x-auto no-scrollbar">
+      <div className="max-w-[1500px] mx-auto px-3 md:px-6 py-2 flex gap-1 overflow-x-auto md:overflow-visible no-scrollbar">
         {ZAVIHKI.map((t) => {
           const on = aktiven === t.id;
-          return (
+          const povezava = (
             <Link
               key={t.id}
               href={t.href}
@@ -51,6 +58,25 @@ export default function ForexZavihki() {
                 <span className="hidden md:block text-[10px] text-[#5C6470]">{t.opis}</span>
               </span>
             </Link>
+          );
+          if (t.id !== "analiza") return povezava;
+          return (
+            <div key={t.id} className="relative group/meni shrink-0">
+              {povezava}
+              <div className="hidden md:group-hover/meni:block absolute left-0 top-full pt-1.5 z-40">
+                <div className="w-[260px] rounded-xl border border-white/[0.1] bg-[#16181D] shadow-2xl p-1.5">
+                  {POD_ANALIZE.map((p) => (
+                    <Link key={p.id} href={`/forex?zavihek=analiza&pogled=${p.id}`} className="flex items-start gap-2.5 px-3 py-2 rounded-lg hover:bg-white/[0.06]">
+                      <span className="text-[15px]">{p.ikona}</span>
+                      <span className="flex flex-col leading-tight">
+                        <span className="text-[13px] font-semibold text-[#E8EAEC]">{p.ime}</span>
+                        <span className="text-[10.5px] text-[#6B7380]">{p.opis}</span>
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
           );
         })}
       </div>
