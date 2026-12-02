@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-02 16:05",
+ "izvozeno": "2026-12-02 16:35",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -518,6 +518,10 @@
  },
  "straza": [
   {
+   "cas": "2026-12-02 16:28",
+   "besedilo": "DXY-filter: dosežen cilj (52-t vrh) 104,590"
+  },
+  {
    "cas": "2026-12-02 15:58",
    "besedilo": "USDCAD ↓ -0,25 % v 60 min (3,2× običajno za to uro)"
   },
@@ -672,10 +676,6 @@
   {
    "cas": "2026-12-01 16:19",
    "besedilo": "USD ISM Manufacturing Prices Paid: 70,2 (pričak. 71,0, prej. 75,2)"
-  },
-  {
-   "cas": "2026-12-01 16:19",
-   "besedilo": "USD ISM Manufacturing PMI: 55,4 (pričak. 55,0, prej. 55,5)"
   }
  ],
  "backtest": null,
