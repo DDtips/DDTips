@@ -49,6 +49,9 @@ Iz lekcije 34: višje obresti zmanjšajo današnjo vrednost prihodnjih dobičkov
 - Zlom pogosto sproži hitro znižanje obresti → kasneje šibkejša valuta te centralne banke in močnejše zlato.
 - Pri intraday trgovanju v dneh panike so razmiki večji in premiki nepredvidljivi; manj je včasih več.
 
+### Danes na trgu
+Novembra 2026 smo v manjšem videli vzorec iz te lekcije. Ob razprodaji delnic umetne inteligence je indeks strahu VIX 20. 11. skočil do 35,9, zlato pa je padlo skupaj z delnicami (okoli −11 %), čeprav velja za varno zatočišče. To je enak vzorec kot marca 2020: v prvi panični fazi se prodaja vse, kar je likvidno. Odtlej se je strah polegel: VIX je 1. 12. zaprl pri 19,26 (−12 % v dnevu), Nasdaq 100 je pridobil +1,69 % na 27.524, japonski Nikkei pa je v petih dneh zrasel za 6,4 % na 60.633. Tudi to je del vzorca iz lekcije: pri vsakem padcu kupci hitro priskočijo, dokler je zgodba »AI spreminja svet« živa. Ta teden je pomembna razlika z letom 2000: Fed je takrat dvigoval obresti in prav to je bil eden od sprožilcev zloma. Tudi danes trg pričakuje, da bo Fed obresti dvigoval še dlje, ameriški 10-letni donos pa je 1. 12. poskočil na 5,05 %. Visoke obresti so za drago vrednotene delnice teža, zato je jutranji padec terminskih pogodb na Nasdaq (okoli −1 %, Reuters 2. 12.) vreden pozornosti, ne panike. Za valute to pomeni: če bi se razprodaja AI delnic ponovila, pričakuj močnejši jen in frank ter šibkejši avstralski dolar, pri zlatu pa ne predpostavljaj, da bo v prvih dneh raslo. Lekcija ne pravi, da je mehurček tu. Pove le, da ga zanesljivo prepoznamo šele za nazaj, zato spremljamo znake: VIX, obresti in to, ali se zlato prodaja skupaj z delnicami.
+
 ### Najpogostejše napake začetnikov
 
 - Prepričanje, da se mehurček prepozna z lahkoto – prepoznamo ga zanesljivo šele za nazaj.
