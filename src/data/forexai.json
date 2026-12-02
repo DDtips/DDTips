@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-02 08:57",
+ "izvozeno": "2026-12-02 11:05",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-01",
@@ -499,6 +499,22 @@
  },
  "straza": [
   {
+   "cas": "2026-12-02 09:36",
+   "besedilo": "CHF šibkejši od košarice (-3,0σ v 60 min) brez objave – možna nova zgodba, preveri novice"
+  },
+  {
+   "cas": "2026-12-02 09:36",
+   "besedilo": "XAUUSD ↑ +0,41 % v 60 min (3,2× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-02 09:16",
+   "besedilo": "USDCHF ↑ +0,38 % v 60 min (6,7× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-02 09:06",
+   "besedilo": "USDCHF ↑ +0,24 % v 60 min (4,1× običajno za to uro)"
+  },
+  {
    "cas": "2026-12-02 08:45",
    "besedilo": "CHF Consumer Price Index (YoY): 1,4% (pričak. ❓, prej. 1,5)"
   },
@@ -641,22 +657,6 @@
   {
    "cas": "2026-12-01 11:01",
    "besedilo": "EUR Harmonized Index of Consumer Prices (MoM): -0,6% (pričak. -0,4, prej. 0,5)"
-  },
-  {
-   "cas": "2026-12-01 11:01",
-   "besedilo": "EUR Core Harmonized Index of Consumer Prices (YoY): 2,4% (pričak. 2,6, prej. 2,6)"
-  },
-  {
-   "cas": "2026-12-01 10:34",
-   "besedilo": "XAUUSD-AU: približevanje coni plitva prodajna cona 3685,0–3701,0 (oddaljenost 26,9, 0,25 ATR)"
-  },
-  {
-   "cas": "2026-12-01 10:34",
-   "besedilo": "AUDUSD-K2: približevanje coni prodajna cona 0,66700–0,67200 (oddaljenost 0,00138, 0,25 ATR)"
-  },
-  {
-   "cas": "2026-12-01 09:14",
-   "besedilo": "CHF močnejši od košarice (+2,8σ v 60 min) brez objave – možna nova zgodba, preveri novice"
   }
  ],
  "backtest": null,
@@ -2112,7 +2112,7 @@
    "impact": "Medium",
    "estimate": "6.5%",
    "previous": "6.5%",
-   "actual": null
+   "actual": "6.6%"
   },
   {
    "title": "ADP Employment Change",
@@ -2250,7 +2250,7 @@
    "date": "2026-12-03",
    "time": "08:00",
    "impact": "Medium",
-   "estimate": null,
+   "estimate": "30.1%",
    "previous": "29.77%",
    "actual": null
   },
