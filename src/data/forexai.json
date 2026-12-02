@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-02 19:29",
+ "izvozeno": "2026-12-02 21:00",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -518,6 +518,14 @@
  },
  "straza": [
   {
+   "cas": "2026-12-02 20:43",
+   "besedilo": "XAUUSD-AU: približevanje coni plitva prodajna cona 3685,0–3701,0 (oddaljenost 22,0, 0,22 ATR)"
+  },
+  {
+   "cas": "2026-12-02 20:18",
+   "besedilo": "USDCAD ↑ +0,05 % v 15 min (3,6× običajno za to uro)"
+  },
+  {
    "cas": "2026-12-02 17:58",
    "besedilo": "DXY ↑ +0,15 % v 60 min (3,0× običajno za to uro)"
   },
@@ -668,14 +676,6 @@
   {
    "cas": "2026-12-01 16:30",
    "besedilo": "SOFR jun. 2027: 4,750 % (+3,0 bp danes, +4,0 bp v 60 min) – podatek 1. 12. 16:20, zamik 5,0 min"
-  },
-  {
-   "cas": "2026-12-01 16:19",
-   "besedilo": "DXY-filter: dosežen cilj (52-t vrh) 104,590"
-  },
-  {
-   "cas": "2026-12-01 16:19",
-   "besedilo": "EURUSD-K1: dosežen cilj 1 1,08670"
   }
  ],
  "backtest": null,
@@ -4042,6 +4042,77 @@
  },
  "novice_pomembne": [
   {
+   "cas_slo": "2026-12-02 20:42",
+   "vir": "google_cb",
+   "naslov": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders - WardsAuto",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQndrQWt0QVpQSDB0dmRHbkVGRjh2NGxta1pjU3loUzdxZ1NWTUxTT2ItVVdlNkFIX1o5LXlIaXpLUFp2WktueTdWaVh4Ty02dGR1NktteDRremo4c3lCUzhrdHNTbms3dWRyMURJYndXUGVLaEdabV9sRjNHcFNiSEI0b1U2a1dMZzdndXQxMG0tX3V0UHJ1em1UbVlmZVo3SU00?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 20:02",
+   "vir": "marketwatch",
+   "naslov": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
+   "link": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories",
+   "valute": [],
+   "teme": [
+    "podjetja"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 19:43",
+   "vir": "fxstreet",
+   "naslov": "Forex Today: US 'exceptionalism' to the test",
+   "link": "https://www.fxstreet.com/news/forex-today-us-exceptionalism-to-the-test-202612021843",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 19:42",
+   "vir": "google_cb",
+   "naslov": "The Job Market Is Heating Up Again, and the Fed Is Set to Hike Next Week - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3NRUE83VnJyY0k1S2lZNkRMaFhteTdoaW1OX2NYdUx1X01Da2kyZzJnaWtfT1ZNRHZHcEY3bnlsUE85VUlsR2JCbTZmQjlMQncyWVlRX1RCYy1KTS1EMVVFZHN2NmtXX1BFNjVTcGRpWlhVMnVIVk5sMzNUOG5kTXphYk9teldYdUpQQ2xpdkU4MFN5dlN6QnBfcU1QZ254QmFiTVR4RmxVSkZVWXRWek9LX3dJUQ?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 19:42",
+   "vir": "google_cb",
+   "naslov": "The Job Market Is Heating Up Again, and the Fed Is Set to Hike Next Week - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGw5Q185RGZhSm14Q2JkRXYtNDdpUUFQQ3ZFblkwSXMxVHRoSnBNbHdZNUhhWWdPSlFicTNwUVc1S2ZTcjV2YTMtMlpBSE8zRTROdDZHSGhfMGJaTnNWWXJYaU1zc0lIQXN2eUc0RHdfQmh6TzNDbmx0Xy1UdGhvSmcwZm5EYnZBcTV5T2FfTzJwSmF6YzZiSQ?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 19:14",
+   "vir": "google_cb",
+   "naslov": "Gold Price Forecast: How Will the Fed’s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy? - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeUlHVjZ4TWhveXRCTG1HMU4wVkIzd2pFVDJaaWd4VWxZdjh4LXRjYzRUVUF6RlRLN3g4bWpuelBrbWMxSDl5ZUwta0hzT3V6amJISW11QVVoVTJZQnNRQ2JnRkZvcG9ZNmJnR2NUMnFYT25tWUFPWm4yTzJ0ak1NdFE3MU1wS2lsVFMtTG84OEdMRDVycjVsaW10QQ?oc=5",
+   "valute": [
+    "USD",
+    "XAU"
+   ],
+   "teme": [
+    "inflacija"
+   ]
+  },
+  {
    "cas_slo": "2026-12-02 19:10",
    "vir": "google_cb",
    "naslov": "ECB’s Lane supports further rate rise as inflation approaches its peak - www.tmgm.com",
@@ -4068,6 +4139,39 @@
    ]
   },
   {
+   "cas_slo": "2026-12-02 19:09",
+   "vir": "cnbc",
+   "naslov": "The 'VIX' just did something it hasn't done in 40 years",
+   "link": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+   "valute": [],
+   "teme": []
+  },
+  {
+   "cas_slo": "2026-12-02 19:07",
+   "vir": "google_cb",
+   "naslov": "ECB's Brunnermeier says inflation is the most immediate challenge and need to be more careful in looking through supply shocks - Newsquawk",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM2tud2puMzhGWVNKZjh1d3FmVjhQSXNwWTM0N0g3N3g5TF95OVJ1QTBwVklyQ0wxUTFocDJ3b2M1elo4dUtHbmhWLTlTbjJjbXAwZDNiNmxUYnRIaDhNRXhrUWU5RnQ1Um53ZzFCZkl1SU1LSV9fTU1CLUpJWWhDMm5xN3FzUWs5MnJDcmhka3l4dkxNN1ItZDB5clpSc2pPODlWbkFoMmwxRm5xQVpKVTV6WDVHb2NSb3dlTUlWR1NpeWN4bWE3Zk1hdVdLQXpLTEpHS1NRTGVMaUxzemd2LU54UGM3WjZvQXhrQm03RUpKMnc?oc=5",
+   "valute": [
+    "EUR"
+   ],
+   "teme": [
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 19:04",
+   "vir": "fxstreet",
+   "naslov": "Gold: Recovery gains traction despite Fed hike risks – TD Securities",
+   "link": "https://www.fxstreet.com/news/gold-recovery-gains-traction-despite-fed-hike-risks-td-securities-202612021804",
+   "valute": [
+    "USD",
+    "XAU"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
    "cas_slo": "2026-12-02 18:59",
    "vir": "google_cb",
    "naslov": "Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts - Kitco",
@@ -4078,6 +4182,19 @@
    ],
    "teme": [
     "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 18:55",
+   "vir": "fxstreet",
+   "naslov": "Australian Dollar holds gains despite diverging Fed and RBA rate expectations",
+   "link": "https://www.fxstreet.com/news/australian-dollar-holds-gains-despite-diverging-fed-and-rba-rate-expectations-202612021755",
+   "valute": [
+    "AUD",
+    "USD"
+   ],
+   "teme": [
+    "inflacija"
    ]
   },
   {
@@ -4116,6 +4233,32 @@
    "teme": [
     "obresti",
     "podjetja"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 18:31",
+   "vir": "google_cb",
+   "naslov": "ECB's Lane backs hike as inflation peak is yet to come - Kansas City Star",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEM0Sm5qb0ZHQmEzTmtjU0FMYi0zWW1tTjlaZklRSzAxS0pweHFXdVRVWDhsZWxQTUNDVDk2dC05Z3ctUkk4OGtFbTZPUGhTQ0MyWEt4MkpCQUV1Yl9ZcldreWZ1em5TSG8xLVV0d1BFcUd2Vy0zSjByY1NVcnJodw?oc=5",
+   "valute": [
+    "EUR"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 18:31",
+   "vir": "google_cb",
+   "naslov": "ECB's Lane backs hike as inflation peak is yet to come - Lexington Herald Leader",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XMGRZbHZ1X2txSHk3bTdKWFNlbkJ0WXEzNGlfRE9wTUUzam1nb0laU1gxRU02eWZrOVZpZy1CUmZoQU5ZZ0N6eWtHX3E1bzE3R2NHcDZ4SnIwTF9JaHp5cnBZZFJxdG1rTDVwM1liNUZyRXNOQXhURHI1ZGRVQQ?oc=5",
+   "valute": [
+    "EUR"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija"
    ]
   },
   {
@@ -4178,6 +4321,18 @@
    "vir": "google_cb",
    "naslov": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms - Decrypt",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZl83dVZGQUVISmV0ckNfNE10NFpnMEo2OGZ3aW1IdEtBUG4wcklZcE9LN1FlSnR4RGJXT3A0WWsyby03NEYycHhTdTFpNllBVlRlaDNoMGdFRGpGODJIU0FBVVhWYUlZVGhsR19wanlLOUhNQUc5ZGFpaWNhN2JkbUk0d0w0Y1E0OUdid0JZTUQ?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-02 18:01",
+   "vir": "google_cb",
+   "naslov": "Key Advisors CEO Eddie Ghabour Sets the Scene for Likely Fed Rate Hike in Dec. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMmp4N2g5U2dfZzJLVmVma28zMG50S0R3T2h2RXZzb0ZiX1NuTWNUUVBzU0stSjhocFpVT2NlclNjcExvYkNhdTAtazA4bjZmUklFdUZmeENxSXI2VXRIeEh5ZVJKZXM1NEFLUlByQ1lPLTdRR19Uc2ZVSHp5ZUhsal9KOA?oc=5",
    "valute": [
     "USD"
    ],
@@ -4384,163 +4539,6 @@
     "USD"
    ],
    "teme": []
-  },
-  {
-   "cas_slo": "2026-12-02 17:10",
-   "vir": "google_cb",
-   "naslov": "ECB’s Lane signals potential rate hike if economic conditions stable - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdmZiQVVBWGZ3MnlLLTlBV3pkMmVZYVBwYzJ5X1NWeXl0M05RX2VfazNRZlI4Ml9IR08wbXJZVzE0czg4UXkzR1RWZnpsYzE5cUF5Qy1PMTg3WWlNei1tM2lPLTQwSnZ1S1RhZ2RzRGIxWFJvSlEyTGRCdHNFNGNLOGI5d1ZsUmdSUlBOc1lraDZaNGoxUTI2QkJvZw?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 17:10",
-   "vir": "google_cb",
-   "naslov": "ECB's Lane sees no sign of unmoored inflation expectations - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY090eTVCY2dJOEcydVY3MlBYZVpnYUVaeU9ZS0V5OWJldTVLZUdreXFIXzF4YnZoNEFjdDNFamRqRHd0VGdQLVFobEVMNUpYSFlpT0tNYTRxU2I2MXNlZ1BsY2tjOUNaaUNucmsxWVFHRUFHNFUxR1RUQmV0QVZNMmgtRzc4aUhjY19YSTFLeFFFbW5QRjVPZ0YyaGVuUXJtbXFGUTJxLVNVdENqUk0xYjQtN083UWRTS01JVGFNaTFUWUpCcmV0SWt4T1RaUFVsVjd6dmtQWW1NSENVVVR6Y29fQXRsSDhaclNjVGhR?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 17:09",
-   "vir": "google_cb",
-   "naslov": "ECB chief economist tells Die Zeit he backs December rate hike - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc2Z1anNIeWFXQ0YyMUttUldxNjAwa2pXOWoyMnRfaTlvUzFKWG82SFhuSHJJSGZWMEN2eTg4cFVMRUl6dGhpdlNySG02b0VuMjVDckd6NEc1UFdtNFBTaXZIY2N0dzMzOEJfT2owWHBlWGJUdThHNnNWVktZNGlWU3pWZU5fXzc0UnNVcVBhYjlDU2pXMlJ3WWZIQWNZRjVIdVhmNFhwRXVlTGtTQTZTMWg1bXFjdw?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 17:08",
-   "vir": "google_cb",
-   "naslov": "ECB chief economist tells Die Zeit he backs December rate hike - Euronext Markets: Real-time Stock Market Data | live",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdzdFTGhyTU9VVmpwbWN3YTZpZnJjLS1JSDhrbVRGWnQ0c2I4YXVhc0RNV3RvUDVwZWRIb1ZEaGo2VlZIbXQ0RXhObktmMW9UMzB4R2RJcEZIblFhYWFHN1N0bkVkTFFTZ3k2Uk9qbHBFSVNPRm1rSHJKRk16UWdad3Rfc3FrT3pvc0VpVm12UU1USVJrMkdOWmVwRVdaZXY4aU9XbzhkNm5ZQQ?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 17:08",
-   "vir": "google_cb",
-   "naslov": "ECB chief economist tells Die Zeit he backs December rate hike - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPM0l5bU9hT0RLLTlJNEJaV0tMS1JFMGlidm03eVcwaU15NTgzNWdycnNhSHZsRHAzRVBLaWR6OUhWSXQzdnA5VG1NMkZkTFhpcGJBQzczWlhwUURmc3h6aF84Y2VvcWlBU2p4QXFRX2JTalppVzhoTDZCa3U3WksyczRPVUVwZXh6MEZ0Z0RxUFJVRm9KTFZvSlhNYTMxZngwakRhX0NRNWNjak05aVEyZGdfMVNTTUdQcldEWWNrNFdfUWMtVUlwdy03cmdHVmFJZExpVzhjRXFUM05RQncxTmx3dmJGam12V0xSRlAzcThBdUhI?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 17:08",
-   "vir": "google_cb",
-   "naslov": "MORE ECB’S LANE: THIS IS A MEDIUM-SIZED ENERGY PRICE SHOCK, NOT COMPARABLE TO CONDITIONS IN 2022 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZms3VG01eXpEQm95M1Q5ZUxWQkVVbWcxcS1oNlRzdzJDcWlEeU5PdnFCV25fQXA0LXRqTGVEb0xmYUVZSWw3VjJZTWExSjNBWEZMRHlGWENsWUlDM25DNnBCSG5XOTMxYUJPNGQzZktvaDRsM3Q2RExzSmRxMWJXbzRwTFBhLVZsMWdqQ0ZubE96SUtVZnd1NnpMS3ZZRnViRXhfTjNkbzd0bEROUjM3SldaOEVvTEVweGJwclV6V1g2dkUxTkZUYWJxT2tYVjRkclBzOGk1M1ItcHNuaElsVFRHajk4TTU5?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": []
-  },
-  {
-   "cas_slo": "2026-12-02 17:08",
-   "vir": "google_cb",
-   "naslov": "ECB's Lane sees no sign of unmoored inflation expectations - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkNDS1RKZXZ5em96by1DU19WOGxHcWF3bENxSlVlMVNnVzhCNExtS1d6dlQ4TXdHdm9zM0RZMkZYZVAxSHhreGxOVzlFZVpCcmlUY0JBbGxSYmZXZDZNNTc1LVozaFhmcnFIRUJoYWJlUHpEVEpaTlJMSDZycjFCcnhEV1d0ckpQYnFBYS1KRzY5V2NfV2Q1S3d5Q0R4NmxJTUJHS1RRNGptbkpTWVRJVy14dG9CczVaQjNibG1xdHRUalhGSDJ3?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 17:08",
-   "vir": "google_cb",
-   "naslov": "ECB's Lane backs hike as inflation peak is yet to come - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTFSTXpXci1wRnpNM2pQdGJCZUZxNllpSlY4cUFiRlpUYm9JTksxcjRNcV8yVHdQYkI5SWJQX19OazdnWEVGalowYThJQmlCaFZsSVVEdUo4SnNPTlZYZ0pLNE1McE9vNkxIckl4R0pqNnVYMzR0N3lvcWZ1RUFfMGtzQVo1d1lpeC1DdHctRi1qbUFKaWRuM0Q3Yy01WmdVNjlfNnFJQ1lvendkYXdLN05sY3dmR2NHeTI1RjVrLWRLUQ?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti",
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 17:06",
-   "vir": "google_cb",
-   "naslov": "ECB CHIEF ECONOMIST PHILIP LANE TO DIE ZEIT: I BELIEVE INFLATION WILL ‘BE AT THE MID-2’S IN A YEAR AND WILL MOVE FURTHER’ TOWARD THE 2% TARGET IN 2028 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNc2lMSEJDbXpsdHBjaV9rVklwek95NURncmRFNFhuTlpYdTN6Z2xLb1VMMVZyeV8yeGxaSndxVG9Ca0tGU2VUWXpVUFhJZHM0YmFSWnhUYVdDcTQzSHk2UTlqUUhWOElfT0VYUHEyRl84ZWlpN3dZSVJGYy1ydHVuYXdncFVKS1dNZDVsTnZZSENvWE9DT3ZldjdmdEl6WGlBSHA5STh1M1hmckNNVTZlYUJGVjliRFBpajU1bzBSLXVtQUZVZlBRckE1VktGdDJZSnI5anc3b2tTREFKS1ltUFdUTHdVem9Ua2daYy02Y09HMTJZaUxYTV9PY0l6NTZSa0hyd0xUNVlmbzRmU1JCeHE3VlhVSVVWbEllell2SUhiMF9Kam9SeE5Md2JPUQ?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 17:00",
-   "vir": "google_cb",
-   "naslov": "December 9 Fed Rate Hike Has a Liquidity Twist For Crypto, Gold, and Stocks - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pbXBOTmdNdVo4N3FCMnk2WGFHV2o0cjNfLUREZUsxUWpCQjItRXpOek82elhHV1Z5WmJjcmo1VWtNYlRwT2swWWlwTTZ1SUV5bXZRMFpHTENFSTNDcW9EMWlzTQ?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 16:56",
-   "vir": "fxstreet",
-   "naslov": "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
-   "link": "https://www.fxstreet.com/news/bank-of-england-rate-peak-forecast-raised-to-45-deutsche-bank-202612021556",
-   "valute": [
-    "GBP"
-   ],
-   "teme": [
-    "obresti",
-    "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 16:54",
-   "vir": "google_cb",
-   "naslov": "ECB chief economist tells Die Zeit he backs December rate hike - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdHpDRWxIa25QREo0cWNmR216MDFsZW5rTWVGV0hlX1VxMG9fSU01bzZIRDRRcVo2UUoyMjEwQkhiVDNKck1OYTFlWjdzLUFCVWlEbGFNWVREWTdLS1ZuSzRBcjE2bEpNMnZSU3hNekZOSl9Mc1lWblROWnY1V19zTFA3b1piR3NPR0xiRldmNTZUdzhsSlZtQ3Q0dzJpS3dta2VQMmhrTEh6NHkzcG9LdER6QmMySG1FVjVGYUFRZzZURlFYcTlrQm45cFU?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-02 16:44",
-   "vir": "investing_ekonomija",
-   "naslov": "Citi now sees Fed hiking rates in January after December move",
-   "link": "https://www.investing.com/news/economy-news/citi-now-sees-fed-hiking-rates-in-january-after-december-move-93CH-5062042",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
   }
  ]
 }
