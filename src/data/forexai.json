@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-03 16:05",
+ "izvozeno": "2026-12-03 16:18",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -4109,6 +4109,19 @@
  },
  "novice_pomembne": [
   {
+   "cas_slo": "2026-12-03 16:02",
+   "vir": "google_cb",
+   "naslov": "BoE’s Greene warns bank is behind the curve, hints at further tightening - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcks5LUxTcWd4SWpsU3hmU0pSTDhDd1llT2FRdnJSdVBsclZsdDZpLWM4aDVhSjhnS1BrZlJKWktONmxzdGJSZXJzd2I5Z2RzemQtNTktTmlQZjhNb1RMb0RFNkZBazhtRGtrVzVJZW1abkthWmF0dTJnUGdoeGNCLThoVHpWNnRzNkQwQll1Y0pBajJQaDRoRF9IREJ2NElYeW82cFZBN25MWEU0UUVKWE4wWWdlazhBTk1pZEZoQy1aMExuaEk3YjZmbVBhTzI4cjgxX1Jn?oc=5",
+   "valute": [
+    "GBP"
+   ],
+   "teme": [
+    "obresti",
+    "banke_kredit"
+   ]
+  },
+  {
    "cas_slo": "2026-12-03 15:53",
    "vir": "google_cb",
    "naslov": "Fed rate decisions since the 1980s: What happened to stocks next? - bolivarmonews.com",
@@ -4237,6 +4250,19 @@
    "link": "https://www.investing.com/news/economy-news/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks-5064718",
    "valute": [],
    "teme": []
+  },
+  {
+   "cas_slo": "2026-12-03 15:17",
+   "vir": "google_cb",
+   "naslov": "Nvidia Could Do The Work Of Two Fed Rate Hikes, Apollo Economist Says - The Wealth Advisor",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzBKbnI3aWpBSktjVlpSNW42dDF1NGpoYlhfUkRHQzZPWlFpRUh4Q04wc3VvYWNOcHdWM1VtUlA5WlNKQVlWNUhLekpnUVFONnhhMGZfcXJNYlJ4aFJrRmtqbEM3UVVWRGVDSHhla3B0akZIZ3VBQmEtZmM1TFRDN0hxejBlZDJLclFhd0RhZmluejZWNkpmUVQtSjYzMVliLTllLQ?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "podjetja"
+   ]
   },
   {
    "cas_slo": "2026-12-03 15:06",
@@ -4390,6 +4416,18 @@
     "JPY"
    ],
    "teme": []
+  },
+  {
+   "cas_slo": "2026-12-03 13:31",
+   "vir": "google_cb",
+   "naslov": "ECB’s Stournaras sees high likelihood of December rate hike, but uncertainty over 2027 path - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWTZ6anF4SldOU2JfR3pabUNBdzlGbmdfaDNiMl84LVRuZUw0c1JQcUZGeW1tTnZSS1lkdGRTWGg4WHNyLXRseUlfOHpWbmp3Zl8xd0x5cVg3TGRSQW0tS002LTd6aVFOYjB1aTFQX2ZIN1ZVTkVXMGlUYjM2LVJxWkNXTFJScjZ1blZpR2hRUldJUTB5LVFqMUl2WHlvSVFjVEw2MEhMa1Y2WlBNYnJUVlo2N3otODJXNlVRYkhsel9MNWdCMFR4MkF1cVBublYtbXpTMlV4S1VWQQ?oc=5",
+   "valute": [
+    "EUR"
+   ],
+   "teme": [
+    "obresti"
+   ]
   },
   {
    "cas_slo": "2026-12-03 13:26",
@@ -4556,41 +4594,6 @@
     "obresti",
     "podjetja"
    ]
-  },
-  {
-   "cas_slo": "2026-12-03 11:57",
-   "vir": "google_cb",
-   "naslov": "Fed Hike Bets Firm as Markets Await More Key US Data - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkJqd3RaMGlBTXFoVTRNempMbjByNkpQZmFCeF9HeFJLdVI4dU9Rc29HZmRxMFJEbTByZWVFSlBra3Rac3JQTTdUU1BEVzlEU3NfbmpnZTVDSy0xcTZTbzUtdHJWYldhNy1DWXMxdE5kZzh4Q0tfRTVTNjMwUW5RQm85REtsZF9lY3BYY1NTTllJNzMzTWhhQkNIWlZjdw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 11:56",
-   "vir": "google_cb",
-   "naslov": "Bitcoin Cracks $56,000 as Quantum Alarm and Fed-Hike Bets Converge - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tdEE0QVJhUkZ5NEZXMl9ycG81b0FmSTdyc0hCb1BLWkVBNlBpc2ZzSlVEeV9KWmVmNmQ0bE5mLWVFOHh2M2ZWVk5IMENueVpmb3ZEelBLZF9tMUlNY0FPNGNiYUIzbTY4ZVZLLXU5OHpMQXhpZHc?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 11:50",
-   "vir": "investing_svet",
-   "naslov": "Dollar sweeps to 21-month peak, as Tokyo sparks yen intervention alert",
-   "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
-   "valute": [
-    "JPY",
-    "USD"
-   ],
-   "teme": []
   }
  ]
 }
