@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-03 14:48",
+ "izvozeno": "2026-12-03 15:00",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -885,11 +885,11 @@
     "Limit": "1,0918",
     "SL": "1,0931",
     "TP": "1,0851 (dno 2. 12.)",
-    "Izpolnjeno?": "čaka",
-    "MAE (pipi)": "čaka",
-    "Izid": "čaka",
-    "R": "– (načrt: +5,2)",
-    "Opomba": "Limit velja samo čet 3. 12. Aktiven bi bil čez ISM storitve 16:00 CET. Velja samo, če pogoj za #2 NI izpolnjen. Cena ob risanju 1,0865 (≈53 pipov pod limitom)."
+    "Izpolnjeno?": "ne šteje",
+    "MAE (pipi)": "–",
+    "Izid": "ni aktivirana",
+    "R": "–",
+    "Opomba": "Posodobljeno 3. 12. ≈15:10 CET: pogoj za #2 je bil izpolnjen (glej #2), zato se #1 ne šteje (tako je bilo določeno vnaprej). Prvotno: limit velja samo čet 3. 12. Aktiven bi bil čez ISM storitve 16:00 CET. Velja samo, če pogoj za #2 NI izpolnjen. Cena ob risanju 1,0865 (≈53 pipov pod limitom)."
    },
    {
     "#": "2",
@@ -900,11 +900,11 @@
     "Limit": "1,0863",
     "SL": "1,0879",
     "TP": "1,0806 (dna mar. 2025)",
-    "Izpolnjeno?": "čaka",
-    "MAE (pipi)": "čaka",
-    "Izid": "čaka",
+    "Izpolnjeno?": "ne (do 3. 12. 14:46 CET; najvišje 1,0844 v 1H sveči 3. 12. 00:00 UTC, 19 pipov pod limitom)",
+    "MAE (pipi)": "–",
+    "Izid": "čaka (limit velja do konca čet 3. 12.; brez dotika = »ni prišlo«)",
     "R": "– (načrt: +3,6)",
-    "Opomba": "Aktivira se samo, če 1H sveča zapre pod 1,0851 do 22:00 CET 2. 12. (preboj → ta postane »zadnja konsolidacija«; #1 se tedaj ne šteje). Če pogoj ni izpolnjen: izid »ni aktivirana«. Aktiven čez ISM storitve 16:00 CET."
+    "Opomba": "Posodobljeno 3. 12. ≈15:10 CET: AKTIVIRANA – 1H sveča 2. 12. 16:00 UTC (17:00 CET) je zaprla pri 1,08367 < 1,0851. Vir: Twelve Data EUR/USD 1H, data/ohlc/2026-12-03/eurusd_1h.json (zajem 13:46 UTC, zadnja sveča 13:00 UTC). Prvotno: Aktivira se samo, če 1H sveča zapre pod 1,0851 do 22:00 CET 2. 12. (preboj → ta postane »zadnja konsolidacija«; #1 se tedaj ne šteje). Če pogoj ni izpolnjen: izid »ni aktivirana«. Aktiven čez ISM storitve 16:00 CET."
    }
   ],
   "steti": 2
@@ -1634,8 +1634,41 @@
   }
  ],
  "obresti": {
-  "zajeto_utc": "2026-12-03T13:34:34Z",
-  "vrstice": []
+  "zajeto_utc": "2026-12-03T13:58:25Z",
+  "vrstice": [
+   {
+    "id": "ea1y",
+    "opis": "EA AAA 1Y spot donos",
+    "vrednost": 3.011,
+    "datum": "2026-12-02",
+    "sprem_5d_bp": 8.7,
+    "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "ea2y",
+    "opis": "EA AAA 2Y spot donos",
+    "vrednost": 3.089,
+    "datum": "2026-12-02",
+    "sprem_5d_bp": 12.0,
+    "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "ea_fwd1y",
+    "opis": "EA AAA terminska mera čez 1 leto (pot ECB)",
+    "vrednost": 3.212,
+    "datum": "2026-12-02",
+    "sprem_5d_bp": 14.6,
+    "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "estr",
+    "opis": "€STR (dnevna)",
+    "vrednost": 2.444,
+    "datum": "2026-12-02",
+    "sprem_5d_bp": 0.0,
+    "kakovost": "IZMERJENO"
+   }
+  ]
  },
  "koledar": [
   {
@@ -2466,7 +2499,7 @@
    "impact": "Medium",
    "estimate": "195.0",
    "previous": "189.0",
-   "actual": null
+   "actual": "181.0"
   },
   {
    "title": "S&P Global Composite PMI",
@@ -3395,7 +3428,7 @@
    "time": "14:30",
    "impact": "Medium",
    "estimate": null,
-   "previous": null,
+   "previous": "181.0",
    "actual": null
   },
   {
@@ -4066,6 +4099,32 @@
  },
  "novice_pomembne": [
   {
+   "cas_slo": "2026-12-03 14:53",
+   "vir": "marketwatch",
+   "naslov": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+   "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+   "valute": [
+    "USD",
+    "XAU"
+   ],
+   "teme": [
+    "inflacija",
+    "trg_dela"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 14:25",
+   "vir": "fxstreet",
+   "naslov": "US Dollar: Fed data support keeps DXY elevated – BBH",
+   "link": "https://www.fxstreet.com/news/us-dollar-fed-data-support-keeps-dxy-elevated-bbh-202612031325",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
    "cas_slo": "2026-12-03 14:24",
    "vir": "investing_ekonomija",
    "naslov": "Brazil industrial output falls unexpectedly in October as downturn persists",
@@ -4528,31 +4587,6 @@
    "vir": "google_cb",
    "naslov": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOREtINzRwM3BQd0tPN0k0b0lkYnFTbDUzR1VSQW5pNFNQM2c3VWR4WGVGRTJmOUJ1QnNiMnhUeHBmeDFqQ3U5TnlQVTg1S0hCX1dsUFU5MmxrT2Y5bEprZ0JFcDJZVzZuSC1RSjJFXzd2eXA3VmdvVXFnQmR0eWhuQTRVcVRLbUdKSmh5Nk9vUF9UVXlNd3F3Mm9veGlRWDNCN1VaT2lielJWQWV5UHc?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 08:49",
-   "vir": "fxstreet",
-   "naslov": "1.2956: British Pound hits fresh 20-month lows as the US Dollar keeps rallying",
-   "link": "https://www.fxstreet.com/news/12956-british-pound-hits-fresh-20-month-lows-as-the-us-dollar-keeps-rallying-202612030749",
-   "valute": [
-    "GBP",
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 08:45",
-   "vir": "google_cb",
-   "naslov": "ECB's Rehn: ECB may conclude December rate hike is warranted - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlVBeVpyUnR2MGF3TjRPMEN4ZnFCS2x3eWl5OEhNRDhFNGVMMEUyemc1cE5ldW1QZldwXzRwSGpJZTdyVU1KbmhUdy1Wcm1zZ01kMDhkcVU4eDNoNVpqcW15T1E5SEZPcEJMX0VnWDRINWtEcHc4R2Vva0ZZNUJfb2hBaFYxLWlEcHdzZmNTSljSAZYBQVVfeXFMTUF2eGdGWG16cGZnV2o4R2hKMTFJRWFUdXdpbVp2NkJQOHZTWkd0cjIxLVRxem5ZaENVYjdwaXVkZFoxUnRHLXE3ZzlyRS0ycDlkX1dYRVEwX2p1WXJNUW40TFBnNjMtaVFOTmdETk5tVkRzaGIya2lpemdoUEJtaEFHRkxpSjctWmZKNXp6aE1YSTM4LWln?oc=5",
    "valute": [
     "EUR"
    ],
