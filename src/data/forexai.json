@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-03 15:00",
+ "izvozeno": "2026-12-03 16:05",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -615,6 +615,30 @@
  },
  "straza": [
   {
+   "cas": "2026-12-03 16:01",
+   "besedilo": "USD ISM Services Prices Paid: 68,5 (pričak. ❓, prej. 73,0)"
+  },
+  {
+   "cas": "2026-12-03 16:01",
+   "besedilo": "USD ISM Services PMI: 55,8 (pričak. 54,5, prej. 54,5)"
+  },
+  {
+   "cas": "2026-12-03 16:01",
+   "besedilo": "USD ISM Services New Orders Index: 61,9 (pričak. ❓, prej. 55,9)"
+  },
+  {
+   "cas": "2026-12-03 16:01",
+   "besedilo": "USD ISM Services Employment Index: 48,9 (pričak. ❓, prej. 51,4)"
+  },
+  {
+   "cas": "2026-12-03 15:10",
+   "besedilo": "EURUSD-K1-NY: dosežen cilj 2 1,08510"
+  },
+  {
+   "cas": "2026-12-03 15:10",
+   "besedilo": "EURUSD-K1: dosežen cilj 1 1,08510"
+  },
+  {
    "cas": "2026-12-03 13:33",
    "besedilo": "SOFR jun. 2027: 4,720 % (-7,0 bp danes, -3,0 bp v 60 min) – podatek 3. 12. 13:23, zamik 5,2 min"
   },
@@ -749,30 +773,6 @@
   {
    "cas": "2026-12-02 14:42",
    "besedilo": "XAUUSD-AU: približevanje coni plitva prodajna cona 3685,0–3701,0 (oddaljenost 19,0, 0,19 ATR)"
-  },
-  {
-   "cas": "2026-12-02 14:16",
-   "besedilo": "USD ADP Employment Change: 76 (pričak. 80,0, prej. 86,0)"
-  },
-  {
-   "cas": "2026-12-02 12:46",
-   "besedilo": "EURUSD-K1-NY: približevanje coni NY cona (samo ob šibkem ADP) 1,08820–1,09000 (oddaljenost 0,00128, 0,22 ATR)"
-  },
-  {
-   "cas": "2026-12-02 12:41",
-   "besedilo": "EURUSD-K1-NY: dosežen cilj 1 1,08740"
-  },
-  {
-   "cas": "2026-12-02 11:06",
-   "besedilo": "JPY šibkejši od košarice (-2,5σ v 60 min) brez objave – možna nova zgodba, preveri novice"
-  },
-  {
-   "cas": "2026-12-02 09:36",
-   "besedilo": "CHF šibkejši od košarice (-3,0σ v 60 min) brez objave – možna nova zgodba, preveri novice"
-  },
-  {
-   "cas": "2026-12-02 09:36",
-   "besedilo": "XAUUSD ↑ +0,41 % v 60 min (3,2× običajno za to uro)"
   }
  ],
  "backtest": null,
@@ -2502,6 +2502,16 @@
    "actual": "181.0"
   },
   {
+   "title": "BoE's Greene speech",
+   "country": "GBP",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
    "title": "S&P Global Composite PMI",
    "country": "USD",
    "date": "2026-12-03",
@@ -2509,7 +2519,7 @@
    "impact": "Medium",
    "estimate": "54.6",
    "previous": "54.6",
-   "actual": null
+   "actual": "53.7"
   },
   {
    "title": "Factory Orders (MoM)",
@@ -2519,7 +2529,7 @@
    "impact": "Medium",
    "estimate": "0.4%",
    "previous": "1.8%",
-   "actual": null
+   "actual": "1.0%"
   },
   {
    "title": "ISM Services Employment Index",
@@ -2529,7 +2539,7 @@
    "impact": "Medium",
    "estimate": null,
    "previous": "51.4",
-   "actual": null
+   "actual": "48.9"
   },
   {
    "title": "ISM Services New Orders Index",
@@ -2539,7 +2549,7 @@
    "impact": "Medium",
    "estimate": null,
    "previous": "55.9",
-   "actual": null
+   "actual": "61.9"
   },
   {
    "title": "ISM Services PMI",
@@ -2549,7 +2559,7 @@
    "impact": "High",
    "estimate": "54.5",
    "previous": "54.5",
-   "actual": null
+   "actual": "55.8"
   },
   {
    "title": "ISM Services Prices Paid",
@@ -2559,7 +2569,7 @@
    "impact": "Medium",
    "estimate": null,
    "previous": "73.0",
-   "actual": null
+   "actual": "68.5"
   },
   {
    "title": "RBI Interest Rate Decision (Repo Rate)",
@@ -4099,6 +4109,233 @@
  },
  "novice_pomembne": [
   {
+   "cas_slo": "2026-12-03 15:53",
+   "vir": "google_cb",
+   "naslov": "Fed rate decisions since the 1980s: What happened to stocks next? - bolivarmonews.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLV93SENoWE9oeWdnNjFqLUJ1ZVFQZFVGNXp1d2ZZc09iaXQtdG9xNGZlclVGYTU3Tk5wdjdMdmotWE00Sy1FSkxNWk5DcEpYRnFfNGpVdy0tVW80Vk9tZDVOLXVPajA2V0tSdDRQbllkZm5vQUM5VmN1eVB2Y1JWdFJVZ2F6NUFndDl1aUhCN3BoTzMxWEI0MEV3NzZZQ19XMUE?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:52",
+   "vir": "google_cb",
+   "naslov": "BoE’s Greene warns bank is behind the curve, hints at further tightening - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1ZjWDZRdEtfM29vQXRxNjhvSnJXVjFrVlo4MlJzamRmelg3UEVla29vTE1oUk9hZGxvZXBmS01SaDBhcTFUeW16YW9UckVGcE1JczFVZ1NKaTN5Vk9NMTZyZHpLS0dBMVRRZEJuQWRlTFd4dHNWakc5NFZzdHRPdHgweklReER3eEYtRWx2RDBpeDFFRndtNDJKSk8xaDNabHhWTFIzNUVaSWpqZGh1bmVBUQ?oc=5",
+   "valute": [
+    "GBP"
+   ],
+   "teme": [
+    "obresti",
+    "banke_kredit"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:49",
+   "vir": "fxstreet",
+   "naslov": "160.00: USD/JPY is back in the intervention danger zone",
+   "link": "https://www.fxstreet.com/news/16000-usd-jpy-is-back-in-the-intervention-danger-zone-202612031449",
+   "valute": [
+    "JPY",
+    "USD"
+   ],
+   "teme": []
+  },
+  {
+   "cas_slo": "2026-12-03 15:44",
+   "vir": "google_cb",
+   "naslov": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUtqR0NoQXRsd3NJQVM3Q1dEaDkzVGdxVmF3RGlKNTBnYUp5Y1VwRXh6UEJNTmpLeWhQX0ZWRGxBYS1WV1dDOG9VblQxSXlZbUxIaVQ1NjVhZk5DYTFTVWRqaE1IUDFXOGRpTTNsZ0xSa3lVY2FmYThpV1NyU1BEcHVkekxacUxRd1M4WW5QRk1vWVJzbjFiWEM3dEhiLWNOeVRWQ0xGUTl6a0lDcGFFZUJ6R0JRcUFKNWFpVXlWdjZEV0R1d2M1QlRNRVI?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:44",
+   "vir": "google_cb",
+   "naslov": "MORE BOE’S GREENE: CONSUMERS NOW NOTICING INFLATION AT 3% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmlfckdZZkdNWnVlLXJXTTM1Z1ljSUx2UTIzZ0RKSGQ5MDFUbmNXMlRSRHJhZ1NpMXlxdzl0NHdiNnRldF9rb1c1SUNuV3F2Wm9QRVFsZGZRVExEYzRqOWpDMVd2bDJ2ZUVLdEZGWmR3SFI2eHdCTFQtbWwwZjVvbkltc2hYYzk5X092d05OWlQ5UmxXVnRHRUYxRjVIN0swYU1idWRqSm1LVUc2a0RMTTNSU2Q?oc=5",
+   "valute": [
+    "GBP"
+   ],
+   "teme": [
+    "inflacija",
+    "rast"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:40",
+   "vir": "google_cb",
+   "naslov": "Fed rate decisions since the 1980s: What happened to stocks next? - Athens The News Courier",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQy1iODR1UjkxeGtVelh1cm01eExvbFNic1RxVTdqLXdHODN1ZkRoZXVuVTVyVG0wY3FQOFVZRU5kQjdyM0RJa2NQR01YalJfTXdneGdwUmt0UGpJd043RTNGQVFab3hOZ1hzSU14TEh1Y2tsazdzdWNoeHRrUG1YTHFwUTR4ZUhFWG15QzN4OVlKd21jcE1jMzJtaGM0LVR4?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:35",
+   "vir": "google_cb",
+   "naslov": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUl2ZEJzM25yY3hSR3R6TzZqZjBGaTdSZGV5TFZhQjE1dkhBNGxkb3hEdmRMR3M5dmpNb0JYOWp0X29mb1dZUnpMR0V2eHphQzVhZktPMFZIME53NVZyWnBHZTg2TWwyZExHWHEwQXNsMG92YnBkREVQZjdUZUE1dFlQMA?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:28",
+   "vir": "google_cb",
+   "naslov": "Fed rate decisions since the 1980s: What happened to stocks next? - The Cullman Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSXNZSEM2SGl3YmZHTVUwT0NEdkF6eGREME5VTXI0aDRfVE1JRHZ4YmlaSGxPcGZ4SnZ2U1hRZ3Z0WWdMWVFhQVgwOUl2ckpDTE9GMmRXeVJ4LXdtdzI3WGZRSDVzelVOdHJkNVg4UnYxLXlzMEZKSE94UEhra0lBRFVlNlZTVldmdWlLVkZ3X0RYZ0JEbjBCOGpzc3JrMVow?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:25",
+   "vir": "fxstreet",
+   "naslov": "105.00: US Dollar hits 21-month high as Fed rate hike bets intensify",
+   "link": "https://www.fxstreet.com/news/10500-us-dollar-hits-21-month-high-as-fed-rate-hike-bets-intensify-202612031425",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:20",
+   "vir": "google_cb",
+   "naslov": "Nvidia stock slide, Fed rate decisions analyzed by market expert - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hRWxJVFhFbjYwaHU5aC01YVJZaWwtQzB5MUlucEp0aloycWUxM3I4SVZqRjZueWN2cFlndEUtRVJUeU1rVnpSVFZPZ0dxNnZTUEVqUTcwQVp3UDA?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "podjetja"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:18",
+   "vir": "investing_ekonomija",
+   "naslov": "UN climate body sets out reforms after collapse of COP31 talks",
+   "link": "https://www.investing.com/news/economy-news/un-climate-body-sets-out-reforms-after-collapse-of-cop31-talks-5064718",
+   "valute": [],
+   "teme": []
+  },
+  {
+   "cas_slo": "2026-12-03 15:06",
+   "vir": "investing_forex",
+   "naslov": "Weekly U.S. jobless claims unexpectedly decline, touching more than 57-year low",
+   "link": "https://www.investing.com/news/economic-indicators/weekly-us-jobless-claims-unexpectedly-decline-touching-more-than-57year-low-5064669",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "trg_dela"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:05",
+   "vir": "google_cb",
+   "naslov": "AI Trade Rebounds After White House Intervention, But The Fed's December Guidance Looms Large - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbVVCUFV5LW1tT2tkbXJEN2QtQjJkbERucTZsNG0tZkxzU0FxeGRReER2N3hfSTZMZXlTWF8xVXExWE0tUHNLbUdaYU9lOXh3c1NJcm40TkpSZUkzWG1Lam9vaHduTS1paDFnR2wyYmZjZWFLaVZzdkh5WGdaZDdpd3RsSWxFQ1Nvc094UmpKRzY3dDBYOW1BY1p3YW1PUXptdXg4Nm1maE01Y0t6aXpCOGVRNUdfSEVRc3lnOGtBRTlTNW9sSERtdm0tUlY?oc=5",
+   "valute": [
+    "JPY",
+    "USD"
+   ],
+   "teme": [
+    "podjetja"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:04",
+   "vir": "google_cb",
+   "naslov": "Daily Financial Breakfast 3 December 2026: ECB’s Stournaras Says December Hike Highly Likely While Yen Nears 161 - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kMGVmajdfZWFTU1FNb1J0MTlzandHdUlHdGoyLU1Dc0pBaXNlbW5PcWZONHFIRFVKY3kxQnZOTjMzaHhHejdQMUVNdExwa21BWi1EV3pIY1NRSWVsYzZaNFZJLTN3SW9PY1A5X0NDekVZeE5sSHk2S3ZQbVc?oc=5",
+   "valute": [
+    "EUR",
+    "JPY"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:03",
+   "vir": "fxstreet",
+   "naslov": "Japanese Yen: Intervention may curb losses against US Dollar - Commerzbank",
+   "link": "https://www.fxstreet.com/news/japanese-yen-intervention-may-curb-losses-against-us-dollar-commerzbank-202612031403",
+   "valute": [
+    "JPY",
+    "USD"
+   ],
+   "teme": []
+  },
+  {
+   "cas_slo": "2026-12-03 15:00",
+   "vir": "google_cb",
+   "naslov": "Fed rate decisions since the 1980s: What happened to stocks next? - Lincoln Journal Star",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZzR0YTFOY2ZXN3FCQTM3Z29fN185VW9hczUzS1lxZ25qZjlYV1ROd09xU21vRkdXWnk0YXhhSTAzQm5pRU44MGhKZHZQcUkzV0lucHF2M2s4VnZTVkhCU2E4LWJxcUVVOEhjQ0p3NE5MV2JYWjdFSmhZcU5uT3o4VWFlcGRjRG44UzhmT3pubGVpUmlieTZ6YXo2dUNhajVpRElidVQydm12RDQzeE1vUHJYeUpSQ3Ba?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:00",
+   "vir": "google_cb",
+   "naslov": "Fed rate decisions since the 1980s: What happened to stocks next? - Arizona Daily Star",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFIycEpmcTg3OEdENTE3WDdwaVQydjVEdjFKd2tKNmNlZjRVVWk3VzE5WWp6M1h0Y3JhZ3AtcS1RdThoZWJTSHZYNjRqNm1yU1F3ZERmNThnYTlBM0tudDJqUHJXaHlvNWV6TS16S1N3c3ZRWklnVzFGVVZ6dXlFeVl2QUVxWUtmcFZidjdzWnBGU2pyM1JEaEwzMFFHelRnMktOZkFCY05uLU83VEliZm9n?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 15:00",
+   "vir": "google_cb",
+   "naslov": "Fed rate decisions since the 1980s: What happened to stocks next? - WFTV",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uaEhQVXJyV0dmTTFQbWVXX2VhdWN4MkxPSUVBYlVzeWRRdGs5VEJmN2ltOElPY09Wdy1DSnQxUnNQdmNGM3E1UDljY0k1ZFpVMWVCYjZwZHhOWWdUelBLRUt4enVSMFlzM2hfTkVpb1Vlb3VxRjROUVM1OEjSAZABQVVfeXFMTjRkX2NMV0gtQkZZYzdZV2hOQ3N3a21kMmppQXJYODFsZU9sT0ZNeWhYSERTNy1tRzF3VkphSzdSX3NDaV9pVXB3WERJQzRaQUpaM2wyNXFLQlZlZlh4TFNuYnpmdHNyWE8yYXlaUmNJR084MjdmV1JGNXlNUllocnFwdGRzbXA2aVUya2QtWERK?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-03 14:56",
+   "vir": "google_cb",
+   "naslov": "Fed preview: Another hike with more to follow in 2027 - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUVKWGxOOWY4U0hsaTNCWmNWdkphdlpIVFB3X0pPcVVla1huRlhTR29IRGt1d3JxRXNpSnFFSFBfN1o0OWtzWGlBNmVKUUh3cWk3MTgwak85cnpGREhhWjVfaGhKMU04N0x0OHZKZ2VkZVhZcm1INHhPRmh5Zmt4aGE5YVQ0RTZuZHJFemFFZkRWU3FhNHQ0RGVHdEc3SEdQ?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
    "cas_slo": "2026-12-03 14:53",
    "vir": "marketwatch",
    "naslov": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
@@ -4271,6 +4508,19 @@
    ]
   },
   {
+   "cas_slo": "2026-12-03 12:27",
+   "vir": "google_cb",
+   "naslov": "Dollar rallies on Fed rate hike bets; holds above 160 yen - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2FTSlc4NzQ0NkZGN2hPNWx6VHlpU3JPLVNQOE5aaTZFczh0bHFHd1pSNlMtOFFoLV9jdVh4UzZESGJOSkVBeUFOOEwzQ0U0aW5nZFF1RnFmOEttZmhiRk82R0hFSW1PMHJERV9GQk9OUkNUVjY1aEhIUS1zcXY4R0ZpLVBSMUdCY1NCRm1rdVo5cGJOZDNCUGhCSVhOUQ?oc=5",
+   "valute": [
+    "JPY",
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
    "cas_slo": "2026-12-03 12:21",
    "vir": "google_cb",
    "naslov": "Issue 2026-12-03: Ueda says BOJ rate rises will continue; Itochu clears its Dentsu Soken bar - Tokyo Brief",
@@ -4341,258 +4591,6 @@
     "USD"
    ],
    "teme": []
-  },
-  {
-   "cas_slo": "2026-12-03 11:43",
-   "vir": "google_cb",
-   "naslov": "Indian Rupee Resumes Decline As Hawkish Fed Bets Fuel USD’s Rally - InsuranceNewsNet",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlVNVUpCaENyMHEzdEFfLVVMcE96OU9laWFxclVQcldfLUsxazBlY3FBWlJ2VXFoLU5DVXp4TlVUQ2VITmNDcTk5U3pHcXRVZXlwOGJzcS1wdUR0VGJ0S3JuV2IySEQtdXRYdjRzeGVPblVvZlhsbTduUlhZMW1ub1BaaXlJRWlwY0JEUm0xdFJMUUhxakNKTW9jRXR5VVJQUW5BWA?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 11:29",
-   "vir": "google_cb",
-   "naslov": "ECB’s Stournaras says December rate hike highly likely, 2027 path uncertain - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZzRNR2lpVVo5b1RETnhqR1FqZ2JBZHE2OGl1dkwwN2NxXzdoeUVXb0FDVXBhbHR5d1QxclhRenY4MkZyV05yZFpZYWV0d3NZemx3QTNhVk9FSVZZaFpEWUxIWWpyWUdLcC1XZFdTMThFdGlWbnNFWXVXbGZEVlRRUmxqbG1TM1paS25SR2IycWExRmtqWF9sSU1odUNtLXoxTDRvNS15VlAybjFFTHhCSjFLUTUwVm8?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 11:29",
-   "vir": "google_cb",
-   "naslov": "ECB’s Stournaras sees December rate hike as highly likely but remains uncertain about 2027 path - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQkVvMDBlb1p2ZTJjYllEdjlwYjJpdmdOdXptSFFQRUx6SmYyLWo0aXd2eU5pNFNvY1hzdnNEZldJUVFBcTctdXdZMjNQTEVKOTktdkQ0aFV4OUw5NnpKSkg1Q3AtUmk3Y1VEbmxSZ1JIT0RsdkE3UEZNODdTUmZ5aHhqN1VtbDI5ek1xTTVBbzNGV0dSakRBTjdBTnIxeG1iak56eG1qMkN4SkZiclAxRVY2NElzckJ6czFqR3RFcUVFRHFnTWNzeW5yNzVaTnNvaE1nYnpGcVBjQQ?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 11:28",
-   "vir": "google_cb",
-   "naslov": "Gold Prices Ease as Investors Await US Employment Data and Assess Fed Rate Outlook - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWZBZmJodFFZeGR3NEQzN0hhcHhOUVV0bUZFV3BwN0hlcVNLekxXREQwR0cwaHlvYWJRVGpZSkVnTzcwNndrb1BCckp4WVVmVXN3dGY3bHNJMFJpaW9kZXVfbjVXTERldUYyRFlYbU9sZmlOMjFoeUlUQS1LSjVNUklyeV9wMjdhOUhoZkh2X2lNTnUtVDRzX2FxZjlfNUZkUmZZMQ?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 11:26",
-   "vir": "google_cb",
-   "naslov": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVmJ0NEtIN0dva1hIMk9yc052c25URXhDa1FiR0dNaWpBSVZJUTh1UGpDajkwQ3AtMEZ0RkJXLVVnZDNxVHVYUG5ycU9uUzVjbHdiSnJPZ3dtSk1YZ3pzenFud01ZVnlSYzlWQWpTVlA0YXFjOHBWMnRqN1VRTVNxYQ?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "trg_dela"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 10:58",
-   "vir": "fxstreet",
-   "naslov": "US Dollar: Strong data keep rate hike expectations alive - Commerzbank",
-   "link": "https://www.fxstreet.com/news/us-dollar-strong-data-keep-rate-hike-expectations-alive-commerzbank-202612030958",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 10:57",
-   "vir": "google_cb",
-   "naslov": "ECB’s Stournaras Says December Hike Likely, 2027 Path Unsure - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFV6enVpR19yLU9PSnBtZzlOekhQRC04MWVSdkcteUN4VVIxcGhXSUtOMXEweDJDZm96SEZFa1c4cUV2SnoyQ25pV0hZLWlhcW5rR0FROW1adU95RDFMR0ZUZzlUenp1UnQzLVozUjh0dk5sak9qSlhRRHFEN3Mya3hMb0RQVEtrYzI4enVvLWFoVkIwdm5zT1VpcXpkckY5MlJSaml3b29kMHpMeUZz?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 10:34",
-   "vir": "google_cb",
-   "naslov": "ECB's Stournaras: High probability for December ECB hike - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDlibU90YXVyb3prNkFMc2kwc0lMYVRlM2NIQjZENWwxd0V5WW5JQ1o5WTI0Q2RteUZqd2d5Q2VRemk2X0Q1OXN1LWdpNDVmMkdHYlhmUUt3b3FTZmZpcEtvWlpHbHprNm1oaEV6TTBKQnoxcjhqelRmUS1XQ2pwYzlDVzlaZ091cXBmWUQ5aEdnam8tNC1HcjdaeC3SAaIBQVVfeXFMT2pjMExvYTA3eUVOV0Y5NVhfV0RhSnBWX01saHJ2WE1tbUVzaFoxaGVYVkhveG5IMFRRS1l1eW9MUnlTRngyLXNsV1FVa0JCODd0UmJuZlVYQjY5SWFRT2FUZ1ViY3MwYnV4UkJqUWRNRElaenJHTWNlbHE2MDNMLTEyNFdBR3FHbmkxZXVITEgwbXE3MjhSZEJFR1BsMlVmTU13?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 10:33",
-   "vir": "google_cb",
-   "naslov": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52cHNJMFA4REdnd2RpSHhES0hlZjIweng0NzFLbXRhTzhPUkZVWGtSUVpVejlOYkVWUlNadTVaS2FBTDdsMG9TSnRlejRtcTNVTUhqWDB0RlpjczQ0X2xkUVByTlMxSmZaZW1LYkFXUkxPOUM1alFvcmNOS1Rfdw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 10:30",
-   "vir": "google_cb",
-   "naslov": "Schwab sees growth holding up in 2027 despite inflation and Fed risks - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFN5MXhCWVVzenhKc1ZVT1hzWXpvcTZrc3VsaTliOFFCeWhldV9mdUplWmpXVGZSYUt1ZzV6MTAxY3MxM1JJLUJnT1ZoaGNJUlJjcVVoNmJxMTJQZEY3MUgtd1hOMmZ2R0VEWmNZNFBoU2lNT2owV0JMNEpCVVRUZC1MZXRIZFJ3anE2XzVUaVdBV3JkWWRZMUEyNmhOd0E2RUtnWTUwUEpUQkE?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "inflacija",
-    "rast"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 10:30",
-   "vir": "google_cb",
-   "naslov": "Schwab sees growth holding up in 2027 despite inflation and Fed risks - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWwzUE54NlZRX0Q5dzZ2RF82alNxT05HX2dDRXZnMEZnWlRTYXFoUHZ5cmk2ZjB1TnhfQ0hQTjFYXy13bGhUZllDaFBTMngyakt6ektPYnlEZms1dUljMEhTRWdIUEVaMWNjMjg3ZWcxU2ttS09EWHVadkdqTExCTmM5NGhIM2FPcnR0ejg1Unk4cDk5YTc5NWRfLVhCVnVxM3VjaUN0Z2RqbDV4VGlBUC1MT3M3YzRrUEVaeUFTcVFTOENKdVhMQWdqS04?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "inflacija",
-    "rast"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 10:25",
-   "vir": "google_cb",
-   "naslov": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVEV4d0xOeFB1bXRvODZzS2pmODh4d2JyVlRKdEphWG9UOEs3TG5CSndjSDBvRC1QUG56Y3NqejJIOW01dWJ5WDVNQmtydkJOYVlZNVJjTUJBRW5QU3pXX0JLdVZLTVQxZXpnQzE2WldDamF0ek9hSkZkN2FzY3dBYzBMbTVzRVI2TDBDMWlLR1JiQjFzTl9RUGR5ekIwMkNoNFBpallIRHJOMjZJWW4xLUFtWlBTVUQ0MGt2cWIweW9WcTA2WS1uMA?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 09:53",
-   "vir": "google_cb",
-   "naslov": "Gold seems vulnerable below $3,700 amid bullish USD, Fed hike bets - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHk2YXpaTDJWQlhOaHlDRE9CT014QjVfVGMzLXRxcHlWVjkzNGNDV2xYcGF4UzFCQUpUWnpZWldtYVIyQmVnY0dBcTE2ZThObFA2UlZmQzdJNWt1WjdiYVBzQXVyYWtlNGtoT0RxWWw1WlN1VVJHdkMzYVloRlh5cno3SEZ4OVQ3MUk3RHJ1di1KYUpGR1oxbHZOZkE4aER1U0xQSTJzNHZEY0tMbDFiMy1NQXkzR0JRNWFvSWFDOVBPdFE3dlNrcTN5bHE?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 09:51",
-   "vir": "google_cb",
-   "naslov": "Watch Dollar Gains Need Hawkish Fed Validation: Market Analysis - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0dkZW5BQURaMWxsalFjeGNhU2FIQlFKRHZPVy05alU0S05rdVpGMy0zQ1ZNcXVhY2RueThMYWNncWNoRzZPWlJyVnR3WFNjMXZ4Sk92Z0paRzBXQnctQWVaWWMtZDFpQmY4WDcwT0x4YlJYM3BjOHVweS1zNXQxUkNnVVlGcno4V2FiR0w1TG1ZXzlTVUxZdVE0emFWaWtrWjd5N0djbGVvV2d2aV9r?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 09:37",
-   "vir": "fxstreet",
-   "naslov": "Swiss Franc continues to slide against US Dollar amid hawkish Fed bets",
-   "link": "https://www.fxstreet.com/news/swiss-franc-continues-to-slide-against-us-dollar-amid-hawkish-fed-bets-202612030837",
-   "valute": [
-    "CHF",
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 09:37",
-   "vir": "google_cb",
-   "naslov": "Swiss Franc continues to slide against US Dollar amid hawkish Fed bets - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2xMUkFoQ21jRC1IWUJWMXV2bEE5VnNqd3g1MUd3MGttQ21obFpnb2hfUjAwTHp1b05RN3VEd3JRNmJpLUUtcFlMdC1sX2dBekxxZ0llVVRSc3VZRmRZT2QwaWZzMzJST2ZBSVo5LTZ2QlR6VDBLbVVEZmtPMHdRcW5wWEhRb29Ubjc0MEZ5N2dSQi03bTNEcVItamhhalJxZWd2dHdPbk9jeHYxVzBEa3VjNA?oc=5",
-   "valute": [
-    "CHF",
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 09:21",
-   "vir": "google_cb",
-   "naslov": "AI financial risks constrain Fed’s rate path, says GlobalData TS Lombard - Private Banker International",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbS01Y294WGpTMXd0LWo5a3hzd2dzTkVqU2lQSkQ2VHhsV0c5eGVkeFFGV2NQVFpUUXJjSHhqV0VodktEWllNWnR6ckhVNDhBOTlsc1d0LUNNM2lKOGh3ODVoQnhoS01xS3FlZHZzYmF5bHV1dllscTRzWllsbnJ2ck50dGlnTHkwc2FuaEpmaUZ3RVhFM3hZ?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "podjetja"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 09:20",
-   "vir": "google_cb",
-   "naslov": "Sterling Slides as Fed Hike Bets Push GBP/USD Below 1.3000 - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHFzTGlXV051VHFTd2hpYkJEX0dVaWR4WmdVSEI3SGxZQXVVdkpkUzc3Yk5rR0F5UFdWMlV6SzlieU1oQ0dFSF90NF9ncW5ud2xPNU5XNHpJUmJRSlU0czJGakFDS3Z0MTA5dnFOT2VwWEpuSUw3UlFWelNmSWFBdV9jdUNUbGNmNTRIc1RjR2M0SUhZUm9MeGpiN2U2N2Vj?oc=5",
-   "valute": [
-    "GBP",
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 09:16",
-   "vir": "fxstreet",
-   "naslov": "Polish Zloty: Dovish NBP outlook may cap gains against Euro - ING",
-   "link": "https://www.fxstreet.com/news/polish-zloty-dovish-nbp-outlook-may-cap-gains-against-euro-ing-202612030816",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti",
-    "inflacija",
-    "banke_kredit",
-    "fiskalno_politika"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-03 08:51",
-   "vir": "google_cb",
-   "naslov": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOREtINzRwM3BQd0tPN0k0b0lkYnFTbDUzR1VSQW5pNFNQM2c3VWR4WGVGRTJmOUJ1QnNiMnhUeHBmeDFqQ3U5TnlQVTg1S0hCX1dsUFU5MmxrT2Y5bEprZ0JFcDJZVzZuSC1RSjJFXzd2eXA3VmdvVXFnQmR0eWhuQTRVcVRLbUdKSmh5Nk9vUF9UVXlNd3F3Mm9veGlRWDNCN1VaT2lielJWQWV5UHc?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
   }
  ]
 }
