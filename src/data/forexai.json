@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-04 08:36",
+ "izvozeno": "2026-12-04 10:11",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -615,6 +615,18 @@
  },
  "straza": [
   {
+   "cas": "2026-12-04 09:20",
+   "besedilo": "Vir yahoo nedosegljiv: vir nedosegljiv"
+  },
+  {
+   "cas": "2026-12-04 08:38",
+   "besedilo": "AUD šibkejši od košarice (-2,7σ v 60 min) brez objave – možna nova zgodba, preveri novice"
+  },
+  {
+   "cas": "2026-12-04 08:38",
+   "besedilo": "AUDUSD ↓ -0,19 % v 60 min (3,8× običajno za to uro)"
+  },
+  {
    "cas": "2026-12-04 08:04",
    "besedilo": "Vir twelvedata nedosegljiv: vir nedosegljiv"
   },
@@ -761,18 +773,6 @@
   {
    "cas": "2026-12-03 17:22",
    "besedilo": "AUDUSD ↓ -0,10 % v 15 min (3,1× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-03 17:12",
-   "besedilo": "AUDUSD ↑ +0,12 % v 15 min (3,8× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-03 16:36",
-   "besedilo": "DXY-filter: dosežen cilj (52-t vrh) 104,590"
-  },
-  {
-   "cas": "2026-12-03 16:01",
-   "besedilo": "USD ISM Services Prices Paid: 68,5 (pričak. ❓, prej. 73,0)"
   }
  ],
  "backtest": null,
@@ -1634,8 +1634,40 @@
   }
  ],
  "obresti": {
-  "zajeto_utc": "2026-12-03T13:58:25Z",
+  "zajeto_utc": "2026-12-04T07:38:49Z",
   "vrstice": [
+   {
+    "id": "us2y",
+    "opis": "US 2Y nominalni donos",
+    "vrednost": 4.86,
+    "datum": "2026-12-03",
+    "sprem_5d_bp": 25.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y",
+    "opis": "US 10Y nominalni donos",
+    "vrednost": 5.08,
+    "datum": "2026-12-03",
+    "sprem_5d_bp": 23.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y_real",
+    "opis": "US 10Y REALNI donos (TIPS)",
+    "vrednost": 2.95,
+    "datum": "2026-12-03",
+    "sprem_5d_bp": 22.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y_bei",
+    "opis": "US 10Y inflacijska pričakovanja (breakeven)",
+    "vrednost": 2.13,
+    "datum": "2026-12-03",
+    "sprem_5d_bp": 1.0,
+    "kakovost": "IZMERJENO"
+   },
    {
     "id": "ea1y",
     "opis": "EA AAA 1Y spot donos",
@@ -1653,20 +1685,12 @@
     "kakovost": "PRIBLIŽEK"
    },
    {
-    "id": "ea_fwd1y",
-    "opis": "EA AAA terminska mera čez 1 leto (pot ECB)",
-    "vrednost": 3.212,
+    "id": "us_ea_2y",
+    "opis": "Razlika 2Y US − EA AAA (gonilnik EURUSD)",
+    "vrednost": 1.771,
     "datum": "2026-12-02",
-    "sprem_5d_bp": 14.6,
-    "kakovost": "PRIBLIŽEK"
-   },
-   {
-    "id": "estr",
-    "opis": "€STR (dnevna)",
-    "vrednost": 2.444,
-    "datum": "2026-12-02",
-    "sprem_5d_bp": 0.0,
-    "kakovost": "IZMERJENO"
+    "sprem_5d_bp": 15.8,
+    "kakovost": null
    }
   ]
  },
