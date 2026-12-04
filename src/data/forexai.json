@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-04 11:00",
+ "izvozeno": "2026-12-04 11:05",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-02",
@@ -627,6 +627,14 @@
  },
  "straza": [
   {
+   "cas": "2026-12-04 11:02",
+   "besedilo": "AUDUSD ↓ -0,31 % v 60 min (4,5× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-04 11:01",
+   "besedilo": "EUR Retail Sales (YoY): 0,1% (pričak. 0,4, prej. 0,4)"
+  },
+  {
    "cas": "2026-12-04 10:42",
    "besedilo": "AUDUSD-K2: dosežen cilj 1 0,65600"
   },
@@ -777,14 +785,6 @@
   {
    "cas": "2026-12-03 21:30",
    "besedilo": "USDJPY ↑ +0,06 % v 60 min (3,2× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-03 17:36",
-   "besedilo": "USDJPY ↑ +0,19 % v 60 min (3,1× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-03 17:25",
-   "besedilo": "VIX ↓ -5,84 % v 60 min (3,5× običajno za to uro)"
   }
  ],
  "backtest": null,
@@ -792,13 +792,33 @@
   "datum": "2026-12-04",
   "agenti": [
    {
+    "po_domace": "Ameriški dolar je ta teden šesti teden zapored močnejši. Razlog je isti kot prej: podatki iz ZDA so dobri, zato trg pričakuje, da bo ameriška centralna banka 9. decembra dvignila obresti in jih dvigovala še v prihodnjem letu. Evropska centralna banka je ta teden glasno napovedala svoj decembrski dvig, a evro je kljub temu padel na najnižjo raven v 20 mesecih. Ta dvig je že v ceni, ameriška stran pa se dviguje hitreje. Danes trg dodatno pretresa razprodaja tehnoloških delnic: zlato, srebro, avstralski in novozelandski dolar padajo, dolar pa raste. Glavna zgodba ostaja evro navzdol proti dolarju, vendar je cena daleč od območja, kjer jo čakamo (1,0900–1,0926), in do odločitve ameriške banke ne začenjamo nič novega. Pogled bi spremenilo zelo slabo današnje poročilo o zaposlovanju v ZDA (ob 14:30).",
+    "kratica": "FA",
+    "agent": "fundamental-analyst",
+    "opis": "Fundamentalni analitik",
+    "naslov": "FA – jutro 4. 12. 2026 (zamujen zagon, senčni način)",
+    "razdelek": "Povzetek za stran",
+    "povzetek": "- **Zaključek:** bias je zdržal. USD BULLISH in EUR BEARISH ostajata. Jastrebja ECB ne spreminja EUR biasa, ker je decembrski dvig vračunan, razlika 2Y pa se je v petih dneh vseeno razširila v korist USD (+15,8 bt). Edina sprememba: **AUD dnevni NEJASNO → BEARISH**, ker je AUD danes v razprodaji tveganja prebil 0,6600 (izčrpanost je popustila).\n- **Glavni razlog:** prijave za brezposelnost 181 tis. (pričakovano 192–195 tis.) in ISM storitve 55,8 (54,5) sta 3. 12. vrnila pričakovanja Feda na vrh dneva. SOFR jun. 27 je 4,72 % → 4,785 %. Trg ima dvig 9. 12. v celoti vračunan, za januar ≈90 %, za 50 bt 11 % (LSEG, Reuters 4. 12.).\n- **Zlato:** včeraj +2 %, danes −2,5 %. V obeh dneh se obrestna pričakovanja niso premaknila. Gibanje torej poganjajo tokovi in pozicije (danes skupaj s srebrom −5,8 %, bitcoinom in Nasdaqom), ne Fed. Kanal obresti → zlato je že četrti dan izklopljen. Bias ostaja BEARISH (srednjeročno), dnevni NEJASNO.\n- **Ideje:** K1 EURUSD ↓ ostaja fundamentalno najmočnejša, taktično pa je cena (1,0803) ≈100 pipov pod plitvo cono. Pred Fedom ni nove ideje. Kandidata s križnim parom, ki ga trg še ne bi vračunal, ni.\n- **Kaj bi spremenilo pogled:** NFP pod 50 tis. ali stopnja brezposelnosti ≥4,2 % (SOFR jun. 27 proti 4,65 %). Za EUR: ECB 17. 12. v projekcijah nakaže dvige v 2027. Za JPY: posredovanje MoF, ki ga je Bessent tokrat izrecno podprl.\n\n---",
+    "datoteka": "/forexai/_agenti/2026-12-04/FA-jutro.md"
+   },
+   {
+    "po_domace": "Včeraj je bitcoin v nekaj urah izgubil več kot desetino vrednosti, ker so velika tehnološka podjetja opozorila, da bi lahko nova tehnologija zlomila njegovo šifriranje. Del denarja je takrat odtekel v zlato in srebro, ki sta močno zrasla, a ponoči sta skoraj vse vrnila. To kaže, da je šlo bolj za kratek beg in zapiranje stav kot za trajen nakup. Danes zjutraj se je strah preselil na tehnološke delnice (poročilo, da OpenAI zasluži manj od načrtov), azijske borze so padle, dolar pa je še vedno najmočnejši v skoraj dveh letih. Avstralski in novozelandski dolar sta danes najšibkejša. Avstralski je padel pod mejo 0,6600, ki smo jo vnaprej določili kot znak, da se prodajna zgodba vrača, a ga je hkrati prodalo že rekordno veliko vlagateljev, zato bi ga šibko ameriško poročilo o zaposlovanju ob 14:30 lahko hitro dvignilo. Pred tem poročilom ne vstopamo nikamor.",
+    "kratica": "SA",
+    "agent": "sentiment-analyst",
+    "opis": "Sentiment in tokovi",
+    "naslov": "SA – jutranji sentiment in celoten trg, petek 4. 12. 2026",
+    "razdelek": "Povzetek za stran",
+    "povzetek": "- **Režim: MEŠANO z nagibom v RISK-OFF.** 3. 12. je bil šok omejen na kripto (bitcoin −10,4 %), ameriške delnice so ostale ravne (S&P 500 +0,06 %), VIX je zaprl pri 18,46. Danes se je strah razširil na AI delnice: Nikkei −2,7 %, Hang Seng −1,3 %, VIX 21,0 (+14 %), baker −1,7 %, srebro −5,4 %.\n- **Dolar je zatočišče in obrestna stava hkrati:** DXY 105,22 (21-mesečni vrh) raste tudi ob rastočem VIX. Jen in frank ne zaščitita (USDJPY 161,0, USDCHF 0,8539), zlato pada skupaj z delnicami.\n- **Zlato (+2,7 % → −3,2 %):** nakup 3. 12. ni bil trajen. Spot 3640 je spet pod prebito cono 3685–3701. Diagnoza: (3) zapiranje pozicij in likvidacija, ne sprememba pričakovanj (SOFR krivulja nespremenjena). Tokov ETF ne morem potrditi.\n- **AUD (−1,1 % na 0,6559):** prvič pod 0,6600, prodaja se je vrnila skupaj z azijskim risk-offom, padcem bakra in pričakovanjem dolge pavze RBA. »Izčrpanost« prodajalcev ni dokazano končana, saj je COT star (24. 11.).\n- **Pred NFP (14:30):** Fed +25 bt 9. 12. je skoraj v celoti vračunan, nadaljnji dvig do pomladi delno (SOFR jun. 27 4,775 %). Močni podatki 3. 12. (zahtevki 181 tis., ISM storitve 55,8) obrestnih pričakovanj niso več premaknili. **Asimetrija:** šibek NFP bi dolar bolj prizadel kot močan pomagal.\n…",
+    "datoteka": "/forexai/_agenti/2026-12-04/SA-jutro.md"
+   },
+   {
     "po_domace": "Danes se je dokončno odločila ena stara napoved. Pričakovali smo, da se bo evro pred nadaljnjim padcem še enkrat odbil navzgor do 1,0935. Odboja ni bilo: evro je danes zjutraj padel pod 1,0800, zato napoved ni uspela. Smer zgodbe pa drži, ker je evro na najnižji ravni po približno 20 mesecih in dolar je močan. Pri zlatu se je včerajšnji skok obrnil: zlato je z 3.776 padlo nazaj na približno 3.640. Danes popoldne ob 14:30 je ameriško poročilo o zaposlovanju, ki lahko še premakne vse napovedi z rokom danes.",
     "kratica": "IA",
     "agent": "independent-analyst",
     "opis": "Neodvisni analitik",
     "naslov": "IA-ocene-napovedi.md",
     "razdelek": "Povzetek za stran",
-    "povzetek": "- Uradno ocenjena 1 napoved: **P-01 = 0** (EURUSD ni prišel do 1,0935, ampak je 4. 12. ob 08:30 padel pod 1,0800; Twelve Data, Yahoo ni v zajemu).\n- Nobena napoved z rokom 4. 12. še ni zapadla (zaprtja in fiksing ECB bodo popoldne/zvečer, po NFP). Vse štiri so trenutno daleč na pravi strani praga.\n- Skupaj 9 uradnih ocen: **sistem 0,250 / naivna 0,239**. Sistem je še vedno malo slabši od naivne osnove, razlika je šum (≈4 neodvisne stave).\n- Neuradno (predlog 2. 12.): TA-1 = 1 in FA-J04 = 1, torej je skupina »EURUSD in AUD dol« letela v pravo smer.\n- Kaj bi spremenilo pogled: močno šibek NFP (padec EURUSD čez noč se obrne nad 1,0870), ki bi naenkrat ogrozil SA-02/SA-09 in skupino G1.\n\n| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| P-01 EURUSD 1,0935 pred 1,0800 | 0 – ni uspela | Brownov p0 ≈0,67 – odboj je bil po naključnem sprehodu celo verjetnejši; vir je zamenjan (Yahoo ni v zajemu) |\n| TA-1 (neuradno) EURUSD ≤1,0806 pred ≥1,0926 | 1 – uspela | ista stava kot P-01/FA-01/P-02 (USD/Fed), ne štej ločeno |\n| FA-J04 (neuradno) AUDUSD 1H <0,6600 | 1 – uspela | p 0,40 < p0 0,45: sistem je dal manj kot naivna osnova in vseeno »zadel« – Brier slabši od naivnega |\n| Zlato (FA-04, AU-02..04, P-03/04) | na poti / razdeljeno | včerajšnji »odklop zlata« se je v enem dnevu obrnil (−3,6 %). Moj alarm 3. 12. je bil delno recency |\n…",
+    "povzetek": "- Uradno ocenjena 1 napoved: **P-01 = 0** (EURUSD ni prišel do 1,0935, ampak je 4. 12. ob 08:30 padel pod 1,0800; Twelve Data, Yahoo ni v zajemu).\n- Nobena napoved z rokom 4. 12. še ni zapadla (zaprtja in fiksing ECB bodo popoldne/zvečer, po NFP). Vse štiri so trenutno daleč na pravi strani praga.\n- Skupaj 9 uradnih ocen: **sistem 0,250 / naivna 0,239**. Sistem je še vedno malo slabši od naivne osnove, razlika je šum (≈4 neodvisne stave).\n- Neuradno (predlog 2. 12.): TA-1 = 1 in FA-J04 = 1, torej je skupina »EURUSD in AUD dol« letela v pravo smer.\n- Kaj bi spremenilo pogled: zelo šibek NFP danes ob 14:30, ki bi naenkrat obrnil celo skupino USD (G1). Današnje roke (SA-02/SA-09) bi lahko ogrozil le skrajen premik (>1,7 %).\n\n| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| P-01 EURUSD 1,0935 pred 1,0800 | 0 – ni uspela | Brownov p0 ≈0,67 – odboj je bil po naključnem sprehodu celo verjetnejši; vir je zamenjan (Yahoo ni v zajemu) |\n| TA-1 (neuradno) EURUSD ≤1,0806 pred ≥1,0926 | 1 – uspela | ista stava kot P-01/FA-01/P-02 (USD/Fed), ne štej ločeno |\n| FA-J04 (neuradno) AUDUSD 1H <0,6600 | 1 – uspela | p 0,40 < p0 0,45: sistem je dal manj kot naivna osnova in vseeno »zadel« – Brier slabši od naivnega |\n| Zlato (FA-04, AU-02..04, P-03/04) | na poti / razdeljeno | včerajšnji »odklop zlata« se je v enem dnevu obrnil (−3,6 %). Moj alarm 3. 12. je bil delno recency |\n…",
     "datoteka": "/forexai/_agenti/2026-12-04/IA-ocene-napovedi.md"
    }
   ],
@@ -2644,7 +2664,7 @@
    "impact": "Medium",
    "estimate": "5.75%",
    "previous": "5.5%",
-   "actual": null
+   "actual": "6.0%"
   },
   {
    "title": "ECB's Vujčić speech",
@@ -2664,7 +2684,7 @@
    "impact": "Medium",
    "estimate": "0.4%",
    "previous": "-0.7%",
-   "actual": null
+   "actual": "0.4%"
   },
   {
    "title": "Retail Sales (YoY)",
@@ -2674,7 +2694,7 @@
    "impact": "High",
    "estimate": "0.4%",
    "previous": "0.4%",
-   "actual": null
+   "actual": "0.1%"
   },
   {
    "title": "ECB's Lane speech",
@@ -3082,7 +3102,7 @@
    "date": "2026-12-08",
    "time": "04:30",
    "impact": "High",
-   "estimate": null,
+   "estimate": "4.85%",
    "previous": "4.85%",
    "actual": null
   },
@@ -3182,7 +3202,7 @@
    "date": "2026-12-09",
    "time": "02:00",
    "impact": "High",
-   "estimate": null,
+   "estimate": "3.0%",
    "previous": "2.75%",
    "actual": null
   },
@@ -3257,6 +3277,16 @@
    "actual": null
   },
   {
+   "title": "ECB's Sleijpen speech",
+   "country": "EUR",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
    "title": "BoC Interest Rate Decision",
    "country": "CAD",
    "date": "2026-12-09",
@@ -3292,6 +3322,16 @@
    "date": "2026-12-09",
    "time": "16:30",
    "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "ECB's Nagel speech",
+   "country": "EUR",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "impact": "Medium",
    "estimate": null,
    "previous": null,
    "actual": null
@@ -3462,7 +3502,7 @@
    "date": "2026-12-10",
    "time": "14:30",
    "impact": "High",
-   "estimate": null,
+   "estimate": "0.0%",
    "previous": "0.4%",
    "actual": null
   },
@@ -3482,7 +3522,7 @@
    "date": "2026-12-10",
    "time": "14:30",
    "impact": "High",
-   "estimate": null,
+   "estimate": "0.2%",
    "previous": "0.3%",
    "actual": null
   },
@@ -3562,7 +3602,7 @@
    "date": "2026-12-11",
    "time": "08:45",
    "impact": "Medium",
-   "estimate": null,
+   "estimate": "3.2%",
    "previous": "3.2%",
    "actual": null
   },
@@ -3591,6 +3631,26 @@
    "country": "USD",
    "date": "2026-12-11",
    "time": "15:40",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Fed's Waller speech",
+   "country": "USD",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "Fed's Cook speech",
+   "country": "USD",
+   "date": "2026-12-11",
+   "time": "20:15",
    "impact": "Medium",
    "estimate": null,
    "previous": null,
@@ -4240,6 +4300,30 @@
    ]
   },
   {
+   "cas_slo": "2026-12-04 10:01",
+   "vir": "google_cb",
+   "naslov": "BOE’s Breeden Says Another Rate Rise Isn’t Guaranteed - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjFwVzNMOUx1RkliN0UtSUpfclE5V0JFdXBJMm01blJaODVUYlBzM25YZGgwMTZNbEZFeDgzWEM4N3BJZVBqU1I3LXpINmdUdXo0aHpScHFFTTBHSUF1UldudDFGb3JTRDRWUERZOGFtZi1KZlVIdGdXSmxBT3oxVE9kaG1NZjFNQzZVdUxiUQ?oc=5",
+   "valute": [
+    "GBP"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-04 09:54",
+   "vir": "google_cb",
+   "naslov": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "inflacija"
+   ]
+  },
+  {
    "cas_slo": "2026-12-04 09:49",
    "vir": "fxstreet",
    "naslov": "Japanese Yen: Intervention risks offer support against US Dollar - MUFG",
@@ -4356,6 +4440,18 @@
     "EUR"
    ],
    "teme": []
+  },
+  {
+   "cas_slo": "2026-12-04 08:38",
+   "vir": "google_cb",
+   "naslov": "🚨 December Fed Shock Ahead? Rate Hike or Not, Here's My Investment Game Plan! 📈💰 - Longbridge",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PNmt2RGx0NkNQYXpkdEsxdGJGb29Tb2JIMjFNb1NpRkR0c2FLWEQ2ZFJyaHE0MmZraFRYOXJtVUtIdjVqZGdDemhqcjdzR0JmQnd3MmZkd20?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
   },
   {
    "cas_slo": "2026-12-04 08:19",
@@ -4619,42 +4715,6 @@
    "vir": "google_cb",
    "naslov": "Dollar heads for sixth weekly gain as bets on Fed tightening grow - Miami Herald",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iQ0IxRW81WG5GaVdWRHF2dHJwLWhuT3FuemJvaVlvYTFTVGItcVd0QUkyU1k3Z3ltMlpXelBjUzIxRXpZRXUtZ2IxRGhLNEFnOWJwcXN5dE41eFhEOHNlSGRLMjljSUVWQ3V0bFFGVU4?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-04 03:22",
-   "vir": "google_cb",
-   "naslov": "Dollar heads for sixth weekly gain as bets on Fed tightening grow - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-04 03:18",
-   "vir": "investing_ekonomija",
-   "naslov": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-   "link": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-04 03:15",
-   "vir": "google_cb",
-   "naslov": "Dollar heads for sixth weekly gain as bets on Fed tightening grow - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQN0pzOWpCQkh3M3Z0NV9FRDZuRWxteUNsR1dkZU10QUF3ckxscHo0bVdTYUFkMWlscTNFUmF4STNqNERIcURZUXpucmxFZmNFY1dvMzM2Y3FITTVvRUE4VUJKOW4tcFo0aWg1MS0ydDdRTUxKYjJEMEc5bmg0Q0ZtMHVMOXhrSzFEc3p1Ym5CcHNnRHRDNEtySXBVemZFVkpfU1FDSkpMRDZhWWV0RDdJaTE4V3JBaXlLZy11cjZhSDZQLUg0R0EyNkJWNXZRWGluLVRZdGdwWDhTb2EwVzlBUUNXV21ZR2tTUWFJQWU1MGRzdDl3eTRfUw?oc=5",
    "valute": [
     "USD"
    ],

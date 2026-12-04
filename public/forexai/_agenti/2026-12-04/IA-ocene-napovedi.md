@@ -6,7 +6,7 @@ Danes se je dokončno odločila ena stara napoved. Pričakovali smo, da se bo ev
 - Nobena napoved z rokom 4. 12. še ni zapadla (zaprtja in fiksing ECB bodo popoldne/zvečer, po NFP). Vse štiri so trenutno daleč na pravi strani praga.
 - Skupaj 9 uradnih ocen: **sistem 0,250 / naivna 0,239**. Sistem je še vedno malo slabši od naivne osnove, razlika je šum (≈4 neodvisne stave).
 - Neuradno (predlog 2. 12.): TA-1 = 1 in FA-J04 = 1, torej je skupina »EURUSD in AUD dol« letela v pravo smer.
-- Kaj bi spremenilo pogled: močno šibek NFP (padec EURUSD čez noč se obrne nad 1,0870), ki bi naenkrat ogrozil SA-02/SA-09 in skupino G1.
+- Kaj bi spremenilo pogled: zelo šibek NFP danes ob 14:30, ki bi naenkrat obrnil celo skupino USD (G1). Današnje roke (SA-02/SA-09) bi lahko ogrozil le skrajen premik (>1,7 %).
 
 | Ideja | Ocena IA | Končni ugovor |
 |---|---|---|
@@ -84,7 +84,7 @@ Viri: Twelve Data spot (FX, XAU) 15M/1H do 09:48 UTC; Yahoo DXY, GC=F, CL=F, SR3
 | 12-02/FA-J03 NEURADNO (USDJPY ≤159,00) | 9. 12. | proti | najnižje od 2. 12. 160,19; zdaj 161,06 |
 
 ## Kaj se učimo
-1. **Protiodboji na podlagi neizmerjenega pozicioniranja** (P-01, V2-06, ID-01, TA-3: »gneča kratkih«, »odboj ob HICP/ADP«) so 0/4. Vse štiri so bile stava proti trendu brez COT podatka. To je zdaj najbolj ponovljiv vzorec napak v dnevniku.
+1. **Protiodboji na podlagi neizmerjenega pozicioniranja** (P-01, V2-06, ID-01, TA-3: »gneča kratkih«, »odboj ob HICP/ADP«) so 0/4. Vse štiri so bile stava proti trendu brez COT podatka. Edini uspešen protiodboj je AU-01 (zlato 3.685), ki pa je uspel zaradi vzroka, ki ga ekipa ni napovedala. Skupaj je to 1/5. To je zdaj najbolj ponovljiv vzorec napak v dnevniku.
 2. **p0 še vedno ni izračunan:** pri P-01 bi Brown dal ≈0,67, glavni Claude je dal 0,55. Pri FA-08 je bilo obratno (0,78 proti ≈0,52). Napaka p0 gre v obe smeri, zato primerjava »sistem proti naivni« ni zanesljiva, dokler p0 ne računa skripta.
 3. **Moja napaka (recency):** zlato 3. 12. sem enodnevni +5,7 % razglasil za odklop kanala. Pred razglasitvijo razcepa zahtevam vsaj 2 dni ali podatek o tokovih.
 4. **Danes ob 14:30 NFP:** pet napovedi (SA-01/02/07/09, FA-J02) ima rok danes. Po G1 so vse ena stava na močan USD. En šibek podatek jih lahko ogrozi hkrati (oddaljenosti pa so velike: DXY 1,7 %, EURUSD 1,8 %).
