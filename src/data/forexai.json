@@ -1,46 +1,56 @@
 {
- "izvozeno": "2026-12-04 11:05",
+ "izvozeno": "2026-12-04 11:19",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
-  "mapa": "2026-12-02",
-  "porocilo": "/forexai/2026-12-02/fx-analyses.html",
-  "pripravljeno": "Pripravljeno 2. 12. 2026 ob 12:40 CET (zamujen zagon) · EURUSD sveče do 11:30 CET (Twelve Data), SOFR do 11:24 CET (Yahoo) · intraday velja samo okno New York 14:00–16:00 · grafe klikni za povečavo · senčni način – ideje so raziskovalne hipoteze, odločitve so tvoje",
+  "mapa": "2026-12-04",
+  "porocilo": "/forexai/2026-12-04/fx-analyses.html",
+  "pripravljeno": "Pripravljeno 4. 12. 2026 ob 11:17 CET (zamujen zagon) · FX sveče do 10:45 CET (Twelve Data 15M), SOFR do 10:35 CET (Yahoo) · London je mimo, intraday velja samo okno New York, vstopi šele od 14:45 (NFP 14:30) · grafe klikni za povečavo · senčni način – ideje so raziskovalne hipoteze, odločitve so tvoje",
   "ideje": [
    {
-    "Par": "EURUSD",
+    "Par": "EURUSD (swing)",
     "Smer": "prodaja",
-    "Status": "👀 (zaupanje NIZKA)",
-    "Cona": "1,0900–1,0926 (rezerva 1,0935–1,0990)",
-    "Cilji": "1,0851 / 1,0806 / 1,0744",
-    "Tehnična razveljavitev": "4H nad 1,0935 (plitva) · D1 nad 1,1010",
-    "Fundamentalni pogoj": "SR3 jun. 27 pod 4,50 %",
+    "Status": "👀 (NIZKA–SREDNJA)",
+    "Cona": "1,0835–1,0851 (rezervi 1,0900–1,0926 / 1,0935–1,0990)",
+    "Cilji": "1,0799 / 1,0768 / 1,0734",
+    "Tehnična razveljavitev": "4H nad 1,0866 · D1 nad 1,1010",
+    "Fundamentalni pogoj": "SR3 jun. 27 ≥ 4,65 %; ne pred Fedom",
     "Horizont": "do 16. 12."
    },
    {
-    "Par": "AUDUSD",
+    "Par": "AUDUSD (swing)",
     "Smer": "prodaja",
+    "Status": "💡",
+    "Cona": "0,6600–0,6612",
+    "Cilji": "0,6555 / 0,6540 / 0,6500",
+    "Tehnična razveljavitev": "4H nad 0,6630 · D1 nad 0,6668",
+    "Fundamentalni pogoj": "šele po RBA 8. 12. in COT; jastrebja RBA = ideja pade",
+    "Horizont": "po 8. 12."
+   },
+   {
+    "Par": "AUDUSD (NY danes)",
+    "Smer": "–",
     "Status": "⏸️",
-    "Opomba": "fundament slab, a AUD ne pade (rekordni kratki, baker) – do RBA 8. 12."
+    "Opomba": "postavitve ni – cilj na ceni, premalo prostora ob NFP (neodvisni analitik ne podpira)"
+   },
+   {
+    "Par": "XAUUSD",
+    "Smer": "–",
+    "Status": "⏸️",
+    "Opomba": "±3 % brez premika obresti – gibljejo ga pozicije, ne Fed"
    },
    {
     "Par": "USDJPY",
     "Smer": "nakup",
     "Status": "⏸️",
-    "Opomba": "nad 161 – tveganje posredovanja ministrstva za finance v obe smeri"
-   },
-   {
-    "Par": "XAUUSD",
-    "Smer": "prodaja",
-    "Status": "⏸️",
-    "Opomba": "geopolitika prevlada nad obrestmi"
+    "Opomba": "161 – posredovanje ministrstva ima ameriško soglasje"
    }
   ],
   "razlaga": [
-   "Zakaj EURUSD in zakaj ne zdaj po trgu: razlika poti Fed–ECB se je včeraj še povečala, vendar je cena štiri dni padala brez odboja. Na 1,0865 je do prvega cilja 14 pipov – ni razmerja. Moj nasvet, ne pravilo: čakaj odboj v plitvo cono; ena dolarska ideja hkrati; od 7. do 10. 12. raje opazovati. Zavrnjeni kandidati: AUDUSD (izčrpanost), USDCAD nakup (umaknjen – nafta podpira CAD), CADJPY (logika nafte drži, a jen je talec posredovanja in BoJ 18. 12.), NZD pari (jastrebja RBNZ je v ceni, NZD kljub temu na dnu – ni prednosti)."
+   "Ena stava na Fed: EURUSD in AUDUSD navzdol sta ista stava na dolar z istim falsifikatorjem. Hkrati naj bo odprta največ ena. Ker AUD swing pride v poštev po 8. 12., evro pa po 10. 12., se lahko prekrivata – vnaprej določeno: prednost ima EURUSD (izmerjeni obe strani, brez rekordne gneče). Zavrnjeni kandidati: EURAUD nakup (AUD ima višjo realno mero, rekordne kratke in RBA kot dvosmerno tveganje), EURGBP prodaja (par drugič ne reagira na razliko poti), GBPUSD prodaja (BoE lahko preseneti, sentiment že slabši od biasa), USDCAD nakup (BoC in Fed v istem dnevu), NZD pari (RBNZ 9. 12. vračunan). Drugega para z jasno razliko, ki je trg še ne bi vračunal, danes ne vidim."
   ]
  },
  "bias": {
-  "posodobljeno": "2026-12-02 12:45 CET (jutranje poročilo, SENČNI NAČIN)",
+  "posodobljeno": "2026-12-04 (jutranje poročilo, SENČNI NAČIN)",
   "valute": [
    {
     "Valuta": "USD",
@@ -48,9 +58,9 @@
     "Srednjeročni": "BULLISH",
     "Tedenski": "BULLISH",
     "Dnevni/intraday": "BULLISH",
-    "Sentiment": "BULLISH",
-    "Ujemanje": "✅ (vrh vračunanosti; Fed 9. 12. +25 bp ≈90 %)",
-    "Zadnja sprememba": "2026-11-30 prvi · potrjeno 2. 12."
+    "Sentiment": "MOČNO BULLISH (obresti + zatočišče)",
+    "Ujemanje": "✅ (vrh vračunanosti: Fed 9. 12. v celoti, jan. ≈90 %; prenatrpano pred NFP)",
+    "Zadnja sprememba": "2026-11-30 prvi · potrjeno 4. 12."
    },
    {
     "Valuta": "EUR",
@@ -59,8 +69,8 @@
     "Tedenski": "BEARISH",
     "Dnevni/intraday": "BEARISH",
     "Sentiment": "BEARISH",
-    "Ujemanje": "✅ (kratki se zapirajo; nafta = tveganje)",
-    "Zadnja sprememba": "2026-11-30 prvi · potrjeno 2. 12."
+    "Ujemanje": "✅ (jastrebja ECB 17. 12. vračunana, EUR kljub temu 20-mes. dno; tveganje: projekcije ECB 17. 12.)",
+    "Zadnja sprememba": "2026-11-30 prvi · potrjeno 4. 12."
    },
    {
     "Valuta": "GBP",
@@ -68,8 +78,8 @@
     "Srednjeročni": "NEVTRALNO",
     "Tedenski": "NEVTRALNO",
     "Dnevni/intraday": "NEVTRALNO",
-    "Sentiment": "NEVTR.–BEAR.",
-    "Ujemanje": "✅",
+    "Sentiment": "BEARISH (20-mes. dno)",
+    "Ujemanje": "⚠️ NEUJEMANJE (sentiment slabši od biasa; BoE 17. 12. lahko preseneti)",
     "Zadnja sprememba": "2026-11-30 prvi"
    },
    {
@@ -78,8 +88,8 @@
     "Srednjeročni": "BEARISH",
     "Tedenski": "NEJASNO",
     "Dnevni/intraday": "NEJASNO",
-    "Sentiment": "MOČNO BEARISH",
-    "Ujemanje": "⚠️ NEUJEMANJE (USDJPY 161,4 nad mejo MoF 160)",
+    "Sentiment": "BEARISH (vs USD; v križnih parih ob risk-offu močnejši)",
+    "Ujemanje": "⚠️ NEUJEMANJE (USDJPY 161,0 nad mejo MoF 160; MoF z ameriškim soglasjem)",
     "Zadnja sprememba": "2026-11-30 prvi"
    },
    {
@@ -98,8 +108,8 @@
     "Srednjeročni": "BEARISH",
     "Tedenski": "NEVTRALNO",
     "Dnevni/intraday": "NEVTRALNO",
-    "Sentiment": "NEVTRALNO (nafta)",
-    "Ujemanje": "✅ (kratkoročno podpira nafta)",
+    "Sentiment": "NEVTR.–BEAR. (nafta −5 % v 2 dneh)",
+    "Ujemanje": "✅ (opora nafte popušča; LFS 4. 12., BoC 9. 12.)",
     "Zadnja sprememba": "2026-11-30 prvi"
    },
    {
@@ -107,10 +117,10 @@
     "Dolgoročni": "NEVTRALNO",
     "Srednjeročni": "BEARISH",
     "Tedenski": "BEARISH",
-    "Dnevni/intraday": "NEJASNO",
-    "Sentiment": "NEVTR.–BEAR. (odporen)",
-    "Ujemanje": "⚠️ NEUJEMANJE (izčrpanost, rekordni kratki)",
-    "Zadnja sprememba": "2026-12-02"
+    "Dnevni/intraday": "BEARISH",
+    "Sentiment": "BEARISH (risk-off, baker)",
+    "Ujemanje": "✅ (1H zaprtje 0,6559 < 0,6600; ⚠️ rekordni kratki + RBA 8. 12. = tveganje ostrega odboja)",
+    "Zadnja sprememba": "2026-12-04"
    },
    {
     "Valuta": "NZD",
@@ -128,66 +138,68 @@
     "Srednjeročni": "BEARISH",
     "Tedenski": "BEARISH (slabi)",
     "Dnevni/intraday": "NEJASNO",
-    "Sentiment": "NEVTRALNO",
-    "Ujemanje": "⏸️ (geopolitika prevlada nad realnimi merami)",
+    "Sentiment": "BEARISH–NEVTR. (likvidacija)",
+    "Ujemanje": "⏸️ (±3 % v dveh dneh brez premika obresti – gibljejo ga tokovi, ne Fed)",
     "Zadnja sprememba": "2026-11-30 prvi"
    }
   ],
-  "razvrstitev": "USD > CAD ≈ GBP > CHF > AUD (izčrpan) > NZD > EUR > JPY (branjen z grožnjo MoF)",
+  "razvrstitev": "USD > JPY (branjen: MoF z ameriškim soglasjem, risk-off) ≈ CAD > EUR ≈ CHF > GBP > NZD ≈ AUD (4. 12.)",
   "opozorila": [
-   "USD: pot Feda podaljšana (SOFR jun. 28 +12 bp 1. 12.); reakcijski prag SR3 jun. 2027 ≥ 4,55 % = velja · 4,50–4,55 % = NEJASNO · < 4,50 % = proti NEVTRALNO (2. 12.: 4,755 %). Prodaja EUR v coni samo, če SR3 jun. 27 ≥ ≈4,65 %.",
-   "Najmočnejši argument proti K1: SOFR krivulja je še pod ravnmi s 13. 11., EURUSD pa 160 pipov nižje – EA stran izmerjena samo do 30. 11.",
+   "USD: reakcijski prag SR3 jun. 2027 ≥ 4,55 % = velja · 4,50–4,55 % = NEJASNO · < 4,50 % = proti NEVTRALNO (4. 12. 10:32: 4,775 %). NFP 4. 12. 14:30 (konsenz 90 tis., 4,1 %): < 50 tis. ali ≥ 4,2 % = SR3 jun. 27 proti 4,65 %. Prodaja EUR v coni samo, če SR3 jun. 27 ≥ ≈4,65 %.",
+   "Najmočnejši argument proti K1: cena 1,080 je ≈100 pipov pod cono, trend 7 dni brez odboja; ECB 17. 12. lahko nakaže dvige v 2027 (EA terminska ≥3,30 % = EUR srednjeročni → NEVTRALNO). EA stran izmerjena do 2. 12.",
    "Skupni falsifikator USD idej: dot 2027 ≤ 4,125 % · SR3 jun. 2027 < 4,50 % · DXY D1 pod 103,48 · NFP < 0.",
    "USDJPY 161+: tveganje posredovanja MoF v obe smeri (špekulanti neto dolgo JPY +139,7 tis., COT 24. 11.).",
-   "Nafta (Hormuz): Brent ≈95,9 (Reuters 2. 12.) – nad ≈100 USD bi ECB lahko dobila razlog za jastrebji ton (tveganje za EUR BEARISH).",
-   "COT: AUD −184,8 tis. (najnižje od začetka serije jan. 2025) → tveganje pokrivanja.",
+   "Nafta: Brent 90,9 (4. 12. 10:38, z 95,3 1. 12.) – geopolitična premija izzveneva (presežek ponudbe); nad ≈100 USD bi ECB dobila razlog za jastrebji ton.",
+   "COT: AUD −184,8 tis. (24. 11., najnižje od začetka serije jan. 2025) → tveganje pokrivanja; nov COT 4. 12. 21:30 (stanje 1. 12.).",
+   "Zlato: 3. 12. +2,7 % (vrh 3.776), 4. 12. −3,2 % (3.640) – obe smeri brez premika SOFR; diagnoza (3) likvidacija/zapiranje pozicij (hipoteza, ETF/COT ❓).",
+   "JPY: Katayama–Bessent 3. 12. »tesno usklajevanje« – posredovanje MoF ima ameriško soglasje (Reuters).",
    "Največja asimetrija vračunano ↔ ekonomija: SNB (10. 12.), BoE (17. 12.)."
   ]
  },
  "ideje": {
-  "posodobljeno": "2026-12-02 12:45 CET",
+  "posodobljeno": "2026-12-04 11:17 CET",
   "watchlist": [
    {
     "ID": "K1",
     "Instrument": "EURUSD",
     "Tip": "swing",
     "Smer": "↓",
-    "Območje interesa": "plitva 1,0900–1,0926 (4H > 1,0935 = pade); rezerva 1,0935–1,0990; D1 > 1,1010 = projekcija neveljavna; cilji 1,0851 / 1,0806 / 1,0744",
-    "Kaj čakamo": "odboj v cono pred NFP/ISM storitve, ne ob objavi; SR3 jun. 27 mora ostati ≥ ≈4,65 %; pred vstopom osvežiti EA stran; velja do 16. 12.",
-    "Zaupanje": "NIZKA",
-    "Datoteka": "reports/working/2026-12-02/TA-jutro.md"
-   },
-   {
-    "ID": "K1-NY",
-    "Instrument": "EURUSD",
-    "Tip": "intraday 2. 12. 14:00–16:00",
-    "Smer": "↓",
-    "Območje interesa": "1,0882–1,0900 samo ob šibkem ADP (≤ ≈40 tis.); 15M > 1,0905 = pade; cilj 1,0874 → 1,0851",
-    "Kaj čakamo": "zavrnitev + nižji vrh in preboj manjšega dna na 5M; 14:00–14:30 brez vstopov",
-    "Zaupanje": "NIZKA",
-    "Datoteka": "reports/fx/2026-12-02/pregled-trga.md"
+    "Območje interesa": "realna cona 1,0835–1,0851 (4H > 1,0866 = pade); rezervi 1,0900–1,0926 in 1,0935–1,0990; D1 > 1,1010 = projekcija neveljavna; dno 1,0799, cilja 1,0768 / 1,0734",
+    "Kaj čakamo": "odboj v cono, vstop praviloma po Fedu (od ≈10.–11. 12.); ob dotiku najprej preveri SR3 jun. 27 ≥ ≈4,65 % (cono bo cena verjetno dosegla ob šibkem NFP/mehkem Fedu – past); velja do 16. 12.",
+    "Zaupanje": "NIZKA–SREDNJA",
+    "Datoteka": "reports/working/2026-12-04/TA-jutro.md"
    }
   ],
-  "ideje": [],
+  "ideje": [
+   {
+    "ID": "K2",
+    "Instrument": "AUDUSD",
+    "Tip": "swing",
+    "Smer": "↓",
+    "Območje": "0,6600–0,6612 (4H > 0,6630 = pade; D1 > 0,6668 = projekcija); cilji 0,6556 / 0,6540 / 0,6500",
+    "Pogoj": "šele po RBA 8. 12. in COT (4. 12. 21:30); jastrebja RBA = ideja pade; rekordni kratki = tveganje ostrega odboja",
+    "Datoteka": "reports/working/2026-12-04/TA-jutro.md"
+   }
+  ],
   "wait": [
    {
-    "Instrument": "AUDUSD ↓ (K2, od 2. 12.)",
-    "Razlog": "fundament slab (BDP 0,3 %), AUD ne pade; COT rekordno kratko, baker gor",
-    "Kaj bi to spremenilo": "AUD spet pade ob slabem podatku (npr. 1H zaprtje < 0,6600) ali golobja RBA 8. 12."
+    "Instrument": "AUDUSD intraday NY 4. 12.",
+    "Razlog": "postavitve ni: AUD že −1,3 povprečnega dnevnega razpona, cilj na ceni, premalo prostora ob NFP (IA ne podpira)",
+    "Kaj bi to spremenilo": "– (samo opazovanje 0,6580–0,6591)"
    },
    {
     "Instrument": "XAUUSD ↓ (K4)",
-    "Razlog": "geopolitika (Hormuz) prevlada nad realnimi merami",
-    "Kaj bi to spremenilo": "zlato spet pada z rastjo obresti; nad 3.701 geopolitika prevlada"
+    "Razlog": "±3 % v dveh dneh brez premika obresti – vodijo pozicije/likvidacija",
+    "Kaj bi to spremenilo": "zlato spet reagira na obresti ob NFP/Fedu; D1 nad 3.892 = medvedja zgodba pade"
    },
    {
     "Instrument": "USDJPY ↑",
-    "Razlog": "161+ nad mejo MoF, grožnja posredovanja",
+    "Razlog": "161, MoF z ameriškim soglasjem za posredovanje",
     "Kaj bi to spremenilo": "BoJ 18. 12. / umik MoF"
    },
    {
     "Instrument": "NZD pari",
-    "Razlog": "RBNZ +25 bp vračunan, NZD kljub temu na dnu – ni prednosti",
+    "Razlog": "RBNZ +25 bp vračunan, NZD na 17-letnem dnu – ni prednosti",
     "Kaj bi to spremenilo": "MPS 9. 12."
    },
    {
@@ -196,14 +208,19 @@
     "Kaj bi to spremenilo": "BoE/ECB 17. 12."
    },
    {
+    "Instrument": "GBPUSD ↓",
+    "Razlog": "sentiment slabši od NEVTRALNEGA biasa; BoE lahko preseneti z dvigom",
+    "Kaj bi to spremenilo": "Bailey 7. 12., UK CPI 16. 12., BoE 17. 12."
+   },
+   {
     "Instrument": "CHF pari",
     "Razlog": "SNB 10. 12.",
     "Kaj bi to spremenilo": "izid SNB"
    },
    {
     "Instrument": "CADJPY ↑ (tema, ne ideja)",
-    "Razlog": "logika nafte drži, a jen je talec MoF in BoJ",
-    "Kaj bi to spremenilo": "umiritev MoF + nafta nad 95"
+    "Razlog": "nafta pada, jen je talec MoF in BoJ",
+    "Kaj bi to spremenilo": "–"
    }
   ]
  },
@@ -323,6 +340,66 @@
    }
   ],
   "odprte": [
+   {
+    "id": "2026-12-04/TA-01",
+    "datum": "2026-12-04",
+    "napoved": "spot doseže ≤ 1,0768 prej kot ≥ 1,0851 (če ni ne eno ne drugo = 0)",
+    "horizont": "4. 12. 11:16 – 16. 12. 22:00 CET",
+    "p": 0.6,
+    "p0": 0.55,
+    "preveri": "",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "2026-12-04/SA-03",
+    "datum": "2026-12-04",
+    "napoved": "Legacy nekomercialni neto AUD na 1. 12. (objava 4. 12. 21:30) manj kratko kot −184.828",
+    "horizont": "objava 4. 12. 21:30 CET",
+    "p": 0.6,
+    "p0": 0.5,
+    "preveri": "",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "2026-12-04/FA-05",
+    "datum": "2026-12-04",
+    "napoved": "spot doseže ≥ 3.776,0 (vrh 3. 12.)",
+    "horizont": "4. 12. 11:16 – 11. 12. 22:00 CET",
+    "p": 0.3,
+    "p0": 0.42,
+    "preveri": "",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "2026-12-04/FA-04",
+    "datum": "2026-12-04",
+    "napoved": "spot doseže ≤ 159,00",
+    "horizont": "4. 12. 11:16 – 11. 12. 22:00 CET",
+    "p": 0.3,
+    "p0": 0.2,
+    "preveri": "",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "2026-12-04/FA-02",
+    "datum": "2026-12-04",
+    "napoved": "Mediana dot plota FOMC za konec 2027 ≥ 4,375 %",
+    "horizont": "9. 12. 20:00 CET",
+    "p": 0.5,
+    "p0": 0.35,
+    "preveri": "",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "2026-12-04/FA-01",
+    "datum": "2026-12-04",
+    "napoved": "NFP nov. (prvotna objava BLS) ≥ 90 tis.",
+    "horizont": "objava 4. 12. 14:30 CET",
+    "p": 0.55,
+    "p0": 0.5,
+    "preveri": "",
+    "zaupanje": "NIZKA"
+   },
    {
     "id": "FA-10",
     "datum": "2026-11-30",
@@ -562,70 +639,18 @@
     "p0": 0.35,
     "preveri": "21. 12.",
     "zaupanje": "NIZKA"
-   },
-   {
-    "id": "V2-03",
-    "datum": "2026-11-30",
-    "napoved": "WTI (CL=F) doseže 77,78 ali manj",
-    "horizont": "1.–31. 12.",
-    "p": 0.4,
-    "p0": 0.35,
-    "preveri": "4. 1. 2027",
-    "zaupanje": "NIZKA"
-   },
-   {
-    "id": "V2-02",
-    "datum": "2026-11-30",
-    "napoved": "SR3M27 implicirana mera ob zaprtju 8. 12. ≥ 4,550 %",
-    "horizont": "do 8. 12.",
-    "p": 0.65,
-    "p0": 0.7,
-    "preveri": "9. 12.",
-    "zaupanje": "SREDNJA"
-   },
-   {
-    "id": "P-06",
-    "datum": "2026-11-30",
-    "napoved": "EURUSD doseže 1,0640 ali manj",
-    "horizont": "1. 12. 2026 – 31. 3. 2027",
-    "p": 0.3,
-    "p0": 0.25,
-    "preveri": "1. 4. 2027",
-    "zaupanje": "NIZKA"
-   },
-   {
-    "id": "P-05",
-    "datum": "2026-11-30",
-    "napoved": "AUDUSD doseže 0,6670 ali več preden zapre dan pod 0,6560",
-    "horizont": "1.–8. 12.",
-    "p": 0.55,
-    "p0": 0.5,
-    "preveri": "9. 12.",
-    "zaupanje": "NIZKA"
-   },
-   {
-    "id": "P-04",
-    "datum": "2026-11-30",
-    "napoved": "GC=F doseže 3.430 ali manj",
-    "horizont": "1. 12. 2026 – 15. 1. 2027",
-    "p": 0.5,
-    "p0": 0.45,
-    "preveri": "18. 1. 2027",
-    "zaupanje": "NIZKA"
-   },
-   {
-    "id": "P-03",
-    "datum": "2026-11-30",
-    "napoved": "GC=F doseže 3.835 ali več preden doseže 3.425",
-    "horizont": "1.–18. 12.",
-    "p": 0.45,
-    "p0": 0.45,
-    "preveri": "21. 12.",
-    "zaupanje": "NIZKA"
    }
   ]
  },
  "straza": [
+  {
+   "cas": "2026-12-04 11:17",
+   "besedilo": "AUDUSD-K2: dosežen cilj 1 0,65560"
+  },
+  {
+   "cas": "2026-12-04 11:17",
+   "besedilo": "AUDUSD-NY: dosežen cilj 1 (dno dneva) 0,65553"
+  },
   {
    "cas": "2026-12-04 11:02",
    "besedilo": "AUDUSD ↓ -0,31 % v 60 min (4,5× običajno za to uro)"
@@ -777,14 +802,6 @@
   {
    "cas": "2026-12-03 21:46",
    "besedilo": "USDJPY ↑ +0,10 % v 60 min (4,8× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-03 21:46",
-   "besedilo": "GBPUSD ↓ -0,09 % v 60 min (3,2× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-03 21:30",
-   "besedilo": "USDJPY ↑ +0,06 % v 60 min (3,2× običajno za to uro)"
   }
  ],
  "backtest": null,
@@ -812,6 +829,26 @@
     "datoteka": "/forexai/_agenti/2026-12-04/SA-jutro.md"
    },
    {
+    "po_domace": "Evro je dosegel naš cilj (1,0806) in danes padel še do 1,0799, a brez enega samega večjega odboja – vsak dan naredi nekoliko nižji vrh. Ker ne prodajamo na dnu, smo prodajno območje prestavili bliže ceni, na 1,0835–1,0851: to je staro dvoletno dno, ki je bilo v torek prebito, in tam bi prodajali tisti, ki so takrat kupovali in zdaj želijo ven brez izgube. Avstralski dolar je danes zaradi razprodaje tehnoloških delnic v Aziji padel pod 0,6600. Prodajo bi popoldne (po 14:45) premislili samo, če se po ameriškem poročilu o zaposlovanju vrne do 0,6580–0,6591 in tam jasno obstane. Če bo poročilo zelo slabo (pod 50 tisoč novih delovnih mest), ne prodajamo ničesar, ker se lahko rekordne stave proti avstralskemu dolarju hitro zapirajo.",
+    "kratica": "TA",
+    "agent": "technical-analyst",
+    "opis": "Tehnični analitik",
+    "naslov": "TA-jutro.md",
+    "razdelek": "Povzetek za stran",
+    "povzetek": "- **EURUSD (swing, prodaja):** cilj 1,0806 dosežen (dno 1,07988, 1H 4. 12. 09:00 UTC). Nova realna cona **1,0835–1,0851** (prebito 20-mesečno dno + konsolidacija 2. 12. 17–23 UTC); plitva 1,0900–1,0926 in glavna 1,0935–1,0990 ostajata rezervi. Cilji 1,0799 → 1,0768 → 1,0734. Razveljavitev cone: 4H zaprtje nad 1,0866; projekcije: D1 nad 1,1010. 👀 WATCHLIST.\n- **AUDUSD (NY okno 14:45–16:00, prodaja):** pogojna cona **0,6580–0,6591** (londonska konsolidacija pred zadnjim sunkom), 15M zaprtje nad 0,6595 = ideje ni; cilja 0,6555 / 0,6540; R:R ≈2,6–4,0. Samo pri NFP ≈50–150 tis.; pri NFP < 50 tis. ali brezposelnosti ≥ 4,2 % in pri močnem NFP brez odboja – ni postavitve. Swing cona 0,6600–0,6612 (💡, ne pred RBA/FOMC).\n- **Ena stava:** obe ideji sta stava na močan USD (Fed) – največ ena hkrati; 7.–10. 12. brez novih. Prednost ima EURUSD (jasnejša fundamentalna razlika, manj enostransko pozicioniranje).\n- **Zlato in USDJPY:** samo ravni za sestavljanki, brez idej.\n- **Kaj bi spremenilo pogled:** NFP < 50 tis. ali brezposelnost ≥ 4,2 % (fundament), D1 zaprtje EURUSD nad 1,1010 ali AUDUSD nad 0,6668 (tehnika – ni sprememba biasa).\n\nℹ️ Strategija še ni potrjena – uporabljen splošni okvir (struktura, cone, multi-timeframe) in senčni okvir »Kdaj vstopiti« iz CLAUDE.md.\n\nPripravljeno: 2026-12-04 ≈11:45 CET · agent technical-analyst · senčni način.\n…",
+    "datoteka": "/forexai/_agenti/2026-12-04/TA-jutro.md"
+   },
+   {
+    "po_domace": "Evro pada že sedem dni in je na najnižji ravni v skoraj dveh letih, zato je skušnjava, da bi skočil na vlak, velika. Ravno zdaj pa je najslabši trenutek za to: cena je daleč od mesta, kjer jo čakamo, ob 14:30 pride ameriško poročilo o zaposlovanju, ki trg lahko vrže sem in tja, potem pa je vikend. Prodaja evra in prodaja avstralskega dolarja sta v resnici ista stava na močan dolar, zato je ob istem času smiselna največ ena. Danes je »ne naredim nič in zapišem, kaj sem videl« dober trgovalni dan.",
+    "kratica": "RC",
+    "agent": "risk-trading-coach",
+    "opis": "Trener",
+    "naslov": "RC – jutro, petek 4. 12. 2026 (senčni način)",
+    "razdelek": "Povzetek za stran",
+    "povzetek": "- **Zaključek:** danes je dan za opazovanje, ne za lov. Okno New Yorka je stisnjeno med NFP (14:30) in Michigan (16:00), zato realno ostane ≈14:45–15:45.\n- **Korelacija:** EURUSD ↓ in AUDUSD ↓ sta ena stava na Fed in USD. Šibek NFP bi obe zadel hkrati, zato je smiselna največ ena.\n- **Glavna past:** FOMO po sedmih dneh padca evra in prodaja na 20-mesečnem dnu, ko je cona ≈100 pipov višje. Druga past: AUD je že rekordno prodan, zato je odboj lahko oster.\n- **Vikend:** petek pred tednom RBA, Fed, SNB in CPI. Kar ostane odprto čez vikend, nosi tveganje ponedeljkovega odprtja in novic v obdobju, ko trga ni mogoče zapustiti.\n- **Učni poudarek:** štej tip odločitve (s trendom / proti trendu / lov), ne samo izida. Ekipa je s takim štetjem odkrila svojo napako 1/5.\n- **Kaj bi spremenilo pogled:** cena se v miru (ne ob objavi) vrne v cono 1,0900–1,0926 in tam pokaže zavrnitev. Po FOMC (9. 12.) se oceni znova.",
+    "datoteka": "/forexai/_agenti/2026-12-04/RC-jutro.md"
+   },
+   {
     "po_domace": "Danes se je dokončno odločila ena stara napoved. Pričakovali smo, da se bo evro pred nadaljnjim padcem še enkrat odbil navzgor do 1,0935. Odboja ni bilo: evro je danes zjutraj padel pod 1,0800, zato napoved ni uspela. Smer zgodbe pa drži, ker je evro na najnižji ravni po približno 20 mesecih in dolar je močan. Pri zlatu se je včerajšnji skok obrnil: zlato je z 3.776 padlo nazaj na približno 3.640. Danes popoldne ob 14:30 je ameriško poročilo o zaposlovanju, ki lahko še premakne vse napovedi z rokom danes.",
     "kratica": "IA",
     "agent": "independent-analyst",
@@ -820,6 +857,16 @@
     "razdelek": "Povzetek za stran",
     "povzetek": "- Uradno ocenjena 1 napoved: **P-01 = 0** (EURUSD ni prišel do 1,0935, ampak je 4. 12. ob 08:30 padel pod 1,0800; Twelve Data, Yahoo ni v zajemu).\n- Nobena napoved z rokom 4. 12. še ni zapadla (zaprtja in fiksing ECB bodo popoldne/zvečer, po NFP). Vse štiri so trenutno daleč na pravi strani praga.\n- Skupaj 9 uradnih ocen: **sistem 0,250 / naivna 0,239**. Sistem je še vedno malo slabši od naivne osnove, razlika je šum (≈4 neodvisne stave).\n- Neuradno (predlog 2. 12.): TA-1 = 1 in FA-J04 = 1, torej je skupina »EURUSD in AUD dol« letela v pravo smer.\n- Kaj bi spremenilo pogled: zelo šibek NFP danes ob 14:30, ki bi naenkrat obrnil celo skupino USD (G1). Današnje roke (SA-02/SA-09) bi lahko ogrozil le skrajen premik (>1,7 %).\n\n| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| P-01 EURUSD 1,0935 pred 1,0800 | 0 – ni uspela | Brownov p0 ≈0,67 – odboj je bil po naključnem sprehodu celo verjetnejši; vir je zamenjan (Yahoo ni v zajemu) |\n| TA-1 (neuradno) EURUSD ≤1,0806 pred ≥1,0926 | 1 – uspela | ista stava kot P-01/FA-01/P-02 (USD/Fed), ne štej ločeno |\n| FA-J04 (neuradno) AUDUSD 1H <0,6600 | 1 – uspela | p 0,40 < p0 0,45: sistem je dal manj kot naivna osnova in vseeno »zadel« – Brier slabši od naivnega |\n| Zlato (FA-04, AU-02..04, P-03/04) | na poti / razdeljeno | včerajšnji »odklop zlata« se je v enem dnevu obrnil (−3,6 %). Moj alarm 3. 12. je bil delno recency |\n…",
     "datoteka": "/forexai/_agenti/2026-12-04/IA-ocene-napovedi.md"
+   },
+   {
+    "po_domace": "Prodaja evra ostaja najboljša zgodba tedna, novo prodajno območje 1,0835–1,0851 pa je smiselno, ker je to staro dno, ki ga je cena že enkrat zavrnila od spodaj. Pazi na eno past: cena se bo tja najverjetneje vrnila prav takrat, ko bodo ameriški podatki ali Fed razočarali, in takrat je zgodba šibkejša. Zato pred vstopom preveri, ali trg še vedno pričakuje več ameriških dvigov. Današnje prodaje avstralskega dolarja po poročilu o zaposlovanju ne podpiram: dolar je danes že padel več kot v povprečnem dnevu, prvi cilj je skoraj tam, kjer je cena zdaj, in zaščita 11 pipov ob poročilu o zaposlovanju je premajhna. Danes je dober dan za opazovanje.",
+    "kratica": "IA",
+    "agent": "independent-analyst",
+    "opis": "Neodvisni analitik",
+    "naslov": "IA – pregled predlogov pred objavo, petek 4. 12. 2026",
+    "razdelek": "Povzetek za stran",
+    "povzetek": "| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| K1 EURUSD ↓ swing, cona 1,0835–1,0851 | PODPIRAM S POGOJI | Cono bo cena verjetno dosegla ravno ob šibkem NFP ali mehkem Fedu, torej ko je zgodba šibkejša. Pogoj SR3 jun. 27 ≥ 4,65 % preveri ob dotiku. Uskladi čas: TA dovoljuje NY okno danes, predlog pravi »šele po Fedu«, FA v »Za Dejana« še navaja 1,0900–1,0926. |\n| AUDUSD ↓ intraday NY (pogojno) | NE PODPIRAM (ni blokirajoče) | AUD je danes padel za 1,3 povprečnega dnevnega razpona, TP1 0,6556 je praktično na trenutni ceni, SL ≈11 pipov je premajhen za šum ob NFP. SA za NFP 50–150 tis. pričakuje popravek USD, TA pa v istem pasu prodaja. To je protislovje. |\n| AUDUSD ↓ swing 💡 0,6600–0,6612 | PODPIRAM S POGOJI | samo po RBA 8. 12. in po COT (danes 21:30) |\n| Ena dolarska stava (prednost EURUSD) | PODPIRAM | Danes pravilo ne veže, ker EUR čaka na Fed. Prednost vnaprej zapiši za prekrivanje AUD swing (po 8. 12.) s K1 (po 10. 12.). |\n| Napovedi | zakleni 6 | FA-01, FA-02, FA-04, FA-05, SA-03, TA-01 |\n\nBlokirajočega ugovora ni.\n\n---",
+    "datoteka": "/forexai/_agenti/2026-12-04/IA-pregled.md"
    }
   ],
   "ocene_neodvisnega": [
@@ -847,10 +894,46 @@
     "ideja": "Napovedi 4. 12. (SA-01/02/07/09)",
     "ocena": "na poti, varne pred NFP",
     "ugovor": "ocenijo se ob naslednjem zagonu (7. 12.)"
+   },
+   {
+    "ideja": "K1 EURUSD ↓ swing, cona 1,0835–1,0851",
+    "ocena": "PODPIRAM S POGOJI",
+    "ugovor": "Cono bo cena verjetno dosegla ravno ob šibkem NFP ali mehkem Fedu, torej ko je zgodba šibkejša. Pogoj SR3 jun. 27 ≥ 4,65 % preveri ob dotiku. Uskladi čas: TA dovoljuje NY okno danes, predlog pravi »šele po Fedu«, FA v »Za Dejana« še navaja 1,0900–1,0926."
+   },
+   {
+    "ideja": "AUDUSD ↓ intraday NY (pogojno)",
+    "ocena": "NE PODPIRAM (ni blokirajoče)",
+    "ugovor": "AUD je danes padel za 1,3 povprečnega dnevnega razpona, TP1 0,6556 je praktično na trenutni ceni, SL ≈11 pipov je premajhen za šum ob NFP. SA za NFP 50–150 tis. pričakuje popravek USD, TA pa v istem pasu prodaja. To je protislovje."
+   },
+   {
+    "ideja": "AUDUSD ↓ swing 💡 0,6600–0,6612",
+    "ocena": "PODPIRAM S POGOJI",
+    "ugovor": "samo po RBA 8. 12. in po COT (danes 21:30)"
+   },
+   {
+    "ideja": "Ena dolarska stava (prednost EURUSD)",
+    "ocena": "PODPIRAM",
+    "ugovor": "Danes pravilo ne veže, ker EUR čaka na Fed. Prednost vnaprej zapiši za prekrivanje AUD swing (po 8. 12.) s K1 (po 10. 12.)."
+   },
+   {
+    "ideja": "Napovedi",
+    "ocena": "zakleni 6",
+    "ugovor": "FA-01, FA-02, FA-04, FA-05, SA-03, TA-01"
    }
   ]
  },
  "zgodovina_biasa": [
+  {
+   "cas": "2026-12-04",
+   "kaj": "jutranje poročilo (zamujen zagon, ≈11:05 CET)",
+   "tocke": [
+    "Prejšnji → trenutni: AUD dnevni NEJASNO → BEARISH (srednjeročni/tedenski BEARISH ostaneta). Sentiment: USD → MOČNO BULLISH, GBP → BEARISH (⚠️ NEUJEMANJE z NEVTRALNIM biasom), XAUUSD → BEARISH–NEVTR. Ravni ostalih valut brez spremembe.",
+    "Nove informacije: ZDA prve prijave 181 tis. (pričakovano 192–195 tis.), ISM storitve 55,8 (54,5), nova naročila 61,9, zaposlovanje 48,9 (< 50) – 3. 12.; SOFR jun. 27 4,72 → 4,79 → 4,775 %; ECB Rehn/Stournaras: dvig 17. 12. zelo verjeten (vračunan), EUR kljub temu 20-mes. dno 1,0799; Katayama–Bessent »tesno usklajevanje«; risk-off 4. 12. (OpenAI/WSJ, Nikkei −2,7 %, VIX 21); bitcoin −10 % (šifriranje); zlato +2,7 % in −3,2 %; AUDUSD 1H zaprtje 0,6559.",
+    "Razlog: pogoj za vrnitev AUD zgodbe (1H < 0,6600) izpolnjen; sprožilec risk-off in baker, ne domač podatek. USD/EUR potrjena – razlika US−EA 2Y +15,8 bp v 5 dneh kljub jastrebji ECB.",
+    "Vpliv na ideje: K1 EURUSD 👀 ostaja (cena daleč pod cono, 7.–10. 12. brez novih); K2 AUDUSD – glej ACTIVE.md 4. 12.",
+    "Posnetek prejšnjega: watchlist/bias-history/2026-12-04-pred-jutro.md. Poročilo: reports/fx/2026-12-04/."
+   ]
+  },
   {
    "cas": "2026-12-02 12:45 CET",
    "kaj": "AUD (dnevni), opombe USD/EUR/JPY/CAD/NZD",
@@ -873,17 +956,17 @@
   }
  ],
  "danes_zate": {
-  "mapa": "2026-12-02",
+  "mapa": "2026-12-04",
   "vrstice": [
    "Ura Dogodek Na kaj gledaš Kaj to pomeni za idejo",
-   "14:15 ADP zaposlovanje (ZDA) pričakovano 80 tis. · nad ≈130 tis. = dolar še močnejši · pod ≈40 tis. = popravek dolarja šibek ADP je edina realna pot za odboj evra proti naši prodajni coni (FX Analyses)",
-   "14:00–16:00 okno New York od 14:00 do 14:30 brez vstopov (objava) intraday samo EURUSD, samo ob potrditvi zavrnitve",
-   "16:30 EIA zaloge nafte nafta nad ≈95 USD (Brent) drži jen pod pritiskom USDJPY ⏸️ – nad 161 je tveganje posredovanja japonskega ministrstva za finance"
+   "14:30 NFP, brezposelnost, plače (ZDA) + kanadski trg dela pričakovano 90 tis. / 4,1 % / 0,3 % · pod 50 tis. ali 4,2 % = dolar pade · nad 150 tis. = dolar še gor edina realna pot za odboj evra proti prodajni coni; 14:15–14:45 brez vstopov",
+   "14:45–16:00 okno New York najprej SOFR in 2-letni donos, šele nato pari danes ni dobre intraday postavitve – opazovanje (FX Analyses)",
+   "21:30 COT (stanje 1. 12.) ali so se rekordni kratki v AUD zmanjšali presoja, ali je padec AUD še »gorivo« za odboj"
   ]
  },
  "pregled_trga": {
-  "mapa": "2026-12-02",
-  "md": "# Pregled trga – sreda, 2. 12. 2026\n\nPripravljeno 2. 12. 2026 ob 12:40 CET (zamujen samodejni zagon) · cene do 11:30 CET · senčni način\n\n## Za Dejana (po domače)\nAmeriško gospodarstvo še vedno zaposluje, zato trg pričakuje, da bodo ameriške obresti visoke še dolgo, in dolar je najmočnejši v skoraj dveh letih. Evro je zaradi tega najšibkejši v 20 mesecih. Še vedno ga želimo prodajati, vendar je cena padla, ne da bi se prej vrnila do območja, kjer smo jo čakali, zato je ne lovimo. Čakamo manjši odboj navzgor do 1,0900–1,0926. Pogled bi se spremenil, če bi petkovi ameriški podatki o zaposlovanju razočarali.\n\n## Kaj se je zgodilo včeraj\nDan sta odločila dva podatka. Ob 11:00 je evropska inflacija prišla nižje od pričakovanj (3,7 % namesto 3,9 %). Evro je ob objavi rahlo zrasel do 1,0926 (pol ure po objavi), nato pa ni imel več moči, saj nižja inflacija evropski centralni banki ne daje razloga za dvige. Ob 16:00 sta prišla ameriški ISM proizvodnja (55,4, pričakovano 55,0) in podatek o prostih delovnih mestih JOLTS (7,74 milijona, pričakovano 7,45 – največ v dveh letih in pol). Trg ni gledal naslova ISM, ampak zaposlovanje v njem (54,2 namesto 52,5), ker je trg dela Fedova glavna skrb.\n\nReakcija je šla po pričakovanem vrstnem redu: najprej obresti (2-letni donos +10 bp na 4,835 %, 10-letni +13 bp na 5,05 % – največji dnevni dvig od septembra), nato dolarski indeks (104,44 → 104,72), nato pari. Evro je v 15 minutah padel z 1,0886 na 1,0853, zlato je izgubilo okoli 55 dolarjev, jen pa je prebil 160 za dolar.\n\nNenavadno je bilo, da so delnice kljub višjim obrestim rasle: S&P 500 +0,81 %, Nasdaq 100 +1,69 %, VIX je padel na 19,26. Trg je podatke bral kot »rast je dobra«, ne kot »Fed bo zadušil rast«. Reuters omenja tudi prerazporejanje prvega dne v mesecu iz obveznic v pocenjene AI delnice. Tudi avstralski dolar je pridobil (+0,27 %), čeprav je dolar rasel. Dolge ameriške obveznice so izgubile 2 %, regionalne banke −0,76 %, HY obveznice −0,5 % (večinoma zaradi višjih donosov, kreditnega stresa ni videti). Bias je zdržal: USD in EUR sta se gibala točno po zgodbi.\n\nPonoči: napadi na tankerje v Hormuški ožini in Trumpova izjava, da dogovora z Iranom ne potrebujejo. WTI je pri 87,6 (+4,9 % v torek), Brent po Reutersu okoli 95,9. Avstralski BDP je razočaral (0,3 % namesto 0,5 %), a se AUD skoraj ni premaknil. USDJPY je dosegel 161,44, japonska finančna ministrica grozi z »odločnim ukrepanjem«. Terminske pogodbe na Nasdaq so zjutraj okoli −1 % (AI delnice), bitcoin pa stoji pri 59.600.\n\n## Kaj nas čaka danes\n- **14:15 ADP** (pričakovano 80 tisoč, prej 86 tisoč). Nad okoli 130 tisoč: dolar še močnejši, evro proti 1,0830, USDJPY proti 162 – tam raste nevarnost japonskega posredovanja. Pod okoli 40 tisoč: popravek dolarja, evro proti 1,0900–1,0935. Vmes se verjetno ne zgodi veliko.\n- **16:30 zaloge nafte EIA** – pomembne zaradi Hormuza (nafta vpliva na jen in kanadski dolar).\n- Fed je v obdobju molka. Jutri ISM storitve (16:00), v petek NFP (14:30).\n\n## Glavna zgodba\nTrg ne dodaja decembrskega dviga (ta je s 90 % že v ceni), ampak briše znižanja v letu 2028: pogodba SOFR za junij 2028 je zrasla za 12 bp, za december 2026 le za 0,75 bp. To pomeni, da trg pričakuje visoke ameriške obresti še dolgo, kar kapital privlači trajneje kot en dvig. Past ostaja ista: trg je daleč pred Fedom, ki v projekcijah teh dvigov ni pokazal. Seja 9. 12. bo test.\n\n## Dolar in USD pari\nDolar ima prednost, dokler pričakovanja za sredino 2027 ostanejo nad 4,55 % (zdaj 4,755 %). Evro je najčistejša prodaja, ker ga dodatno slabi golobja evropska inflacija. Funt je blizu enoletnega dna brez lastne zgodbe. Avstralski in novozelandski dolar sta šibka, a ju prodajalci ne potiskajo več: kratke pozicije so rekordne. Kanadski dolar drži, ker ga podpira nafta. Jen je najšibkejši, a nad 161 je prodaja jena stava proti japonskemu ministrstvu za finance.\n\n## Zlato\nZlato je razpeto: višje realne obresti (okoli 2,87 %, izračun) in dolar na vrhu ga vlečejo navzdol, geopolitika in nafta navzgor. Ponoči je padlo na 3.571, nato se je odbilo na 3.632. Ideja za prodajo ostaja na čakanju. Če bi zlato spet začelo padati skupaj z rastjo obresti, bi se vrnila. Nad 3.701 bi geopolitika očitno prevladala.\n\n## Delnice, banke, surovine in kripto\nDelnice ZDA, Evrope (DAX +0,73 %, STOXX 600 peti dan rasti) in Japonske (Nikkei 60.633) so blizu vrhov, a AI sektor je danes pod pritiskom (Marvell, MongoDB po rezultatih, Nvidia v četrtek pred senatom). Ponovna razprodaja AI delnic bi znižala ameriške donose in okrepila jen in frank. Baker +2 % in plin +3 % podpirata AUD in CAD. Kripto miruje.\n\n## Obresti\nAmeriški 2-letni donos 4,835 %, 10-letni 5,05 % (1. 12.), realni 10-letni okoli 2,87 % (izračun). Evropski 2-letni (AAA) 3,03 %, razlika ZDA–evroobmočje okoli 181 bp in se širi z ameriške strani.\n\n## Kaj to pomeni danes\n- **Swing:** prednost ima dolar. EURUSD prodaja ostaja na opazovanju z nizkim zaupanjem (pogoj: pričakovanja za junij 2027 ostanejo nad 4,65 %; najmočnejši argument proti je, da so ameriška pričakovanja še vedno pod ravnmi s 13. 11., evro pa je od takrat padel za 160 pipov). Plitva cona 1,0900–1,0926, rezerva 1,0935–1,0990, cilji 1,0851 / 1,0806 / 1,0744. Ideja tehnično pade ob 4H zaprtju nad 1,0935 (plitva cona) oziroma D1 nad 1,1010.\n- **Intraday – London:** danes zamujen.\n- **Intraday – New York 14:00–16:00:** med 14:00 in 14:30 ne vstopamo. Ob šibkem ADP je prodaja v 1,0882–1,0900 možna šele, ko vidiš zavrnitev: dolg rep iz cone, 15M zaprtje nazaj pod 1,0891 ali dva neuspešna preizkusa 1,0900. Potem mora 5M narediti nižji vrh in prebiti zadnje manjše dno. Ideja pade ob 15M zaprtju nad 1,0905, cilj je 1,0874 in nato 1,0851. Zakaj naj bi cona zdržala: tam so prodajali tisti, ki so ob ISM imeli jasen razlog (Fed). Ob močnem ADP ali ADP okoli pričakovanj postavitve ni – na 20-mesečnem dnu pred petkovim NFP ne prodajamo. To je splošen okvir, ne potrjena strategija.\n- **Kaj bi pogled obrnilo:** ADP in NFP pod pričakovanji, pričakovanja za junij 2027 pod 4,50 %, japonsko posredovanje (dolar bi oslabel širše) ali nafta nad 100 dolarjev z jastrebjo evropsko centralno banko.\n\nViri: cene `data/ohlc/2026-12-02/` (Twelve Data, Yahoo, zajem 11:35 CET); obresti ECB (`obresti.json`, podatek 30. 11.); Reuters prek TradingView (1. 12. ≈22:45, 2. 12. ≈05:00, 11:01, ≈11:40 CET); TradingView koledar; CFTC COT (24. 11.); Benzinga in Stocktwits (2. 12.). US donosi iz FRED danes niso bili dostopni (❓) – uporabljena sta Reuters in Yahoo.\n"
+  "mapa": "2026-12-04",
+  "md": "# Pregled trga – petek, 4. 12. 2026\n\nPripravljeno 4. 12. 2026 ob 11:17 CET (zamujen zagon) · cene do 10:00–10:48 CET · senčni način\n\n## Za Dejana (po domače)\nGlavna zgodba ostaja ista: ameriški podatki so močni, zato trg pričakuje, da bo ameriška centralna banka obresti dvigovala dlje kot druge. Zato je dolar najmočnejši v skoraj dveh letih. Danes mu pomaga še strah na borzah, ker padajo tehnološke delnice. Evro in avstralski dolar sta šibka. Evra ne lovimo na dnu: prodajo čakamo šele, ko se vrne v 1,0835–1,0851, in to po odločitvi ameriške banke 9. 12. Avstralski dolar je danes padel že preveč, da bi ga prodajali po poročilu o zaposlovanju, zato ga čakamo višje, šele po avstralski centralni banki 8. 12. Danes je dan za opazovanje. Zelo slabo poročilo ob 14:30 bi celotno sliko zamajalo.\n\n## Kaj se je zgodilo včeraj\nDan sta zaznamovali dve zgodbi. Dopoldne je bitcoin v nekaj urah izgubil več kot 10 % (z ≈58.600 na ≈50.800 dolarjev). Ameriška agencija NSA in velika tehnološka podjetja so namreč opozorili, da bi lahko kvantni računalniki zlomili današnje šifriranje. Strah se je prelil drugam: indeks strahu VIX je skočil na 21,9, ameriški 10-letni donos je padel za ≈7 bazičnih točk, dolar je popustil, zlato pa je poskočilo do 3.776 (+3 %), srebro nad 47. SOFR za junij 2027 je padel s 4,785 na 4,72 %.\n\nPopoldne se je slika obrnila. Prve prijave za brezposelnost so bile 181 tisoč (pričakovano ≈192 tisoč), najmanj od leta 1969, a v tednu zahvalnega dne, ko so podatki manj zanesljivi. ISM storitve je bil 55,8 (pričakovano 54,5), nova naročila 61,9. Pričakovanja za Fed so se vrnila na 4,79 %, DXY je presegel 105. Ameriške delnice so zaprle ravno (S&P 500 +0,06 %, Nasdaq +0,9 %), regionalne banke so padle za 2,1 %, visokodonosne obveznice so mirovale – kreditnega stresa ni. Nafta je padla za 3 % (WTI 84,4), ker trg vidi presežek ponudbe, iranske grožnje pa ga ne premaknejo. V Evropi so trije člani ECB nakazali decembrski dvig, evro pa je kljub temu naredil novo dno (1,0812). Japonska finančna ministrica je po pogovoru z ameriškim kolegom Bessentom obljubila »odločno ukrepanje«: USDJPY je padel na 160,19 in se zvečer vrnil na 160,9.\n\nBias je zdržal. Nenavadno je bilo zlato: zraslo je za 3 %, čeprav se obresti niso premaknile, in ponoči je vse vrnilo.\n\n## Kaj nas čaka danes\nPonoči se je strah preselil v AI delnice (poročilo WSJ o slabših prihodkih OpenAI): Nikkei −2,7 %, Hang Seng −1,3 %, VIX 21, Nasdaq terminske ≈ −2 %. Ob 14:30 pride ameriški NFP (pričakovano 90 tisoč, brezposelnost 4,1 %, plače +0,3 %) in hkrati kanadski trg dela (+20 tisoč, 6,6 %). Ob 16:00 sledi Michigan, govorita Lane (14:00) in Nagel (16:30), ob 21:30 je nov COT. Scenariji: nad 150 tisoč – dolar še gor, a omejeno, ker so pozicije že polne. Med 50 in 150 tisoč – malo sprememb, dan vodijo borze, pred vikendom je mogoče delno zapiranje dolarskih pozicij. Pod 50 tisoč ali brezposelnost 4,2 % – največja reakcija: evro proti 1,0850–1,0900, AUD oster odboj, zlato gor, USDJPY proti 159–160. Gledaj najprej SOFR in 2-letni donos, šele nato pare.\n\n## Glavna zgodba\nTrg ima dvig Feda 9. 12. v celoti v ceni, januarskega z ≈90 %. Do sredine 2027 pričakuje skupno ≈75–80 bazičnih točk. Ameriški 2-letni donos je v petih dneh zrasel za 25 bazičnih točk na 4,86 %, evropski za 12. Razlika se širi v korist dolarja, čeprav ECB dviguje. Fed dviguje v močno povpraševanje, ECB zaradi dražje energije ob šibki rasti. Trg je ≈80–90 bazičnih točk nad Fedovimi lastnimi septembrskimi projekcijami, zato mora Fed 9. 12. to potrditi.\n\n## Dolar in USD pari\nDolar je hkrati obrestna stava in zatočišče, kar je najmočnejša, a tudi najbolj natrpana kombinacija. EURUSD 1,0803 (dno 1,0799) ima od 1. 12. vsak dan nižji vrh. Vsak odboj v 1,0835–1,0851 je kandidat za prodajo, dokler SOFR za junij 2027 ostane nad 4,65 %. GBPUSD 1,2926 je na 20-mesečnem dnu kljub jastrebji BoE. AUDUSD 0,6559 je prebil 0,6600, NZDUSD je na 17-letnem dnu. USDCHF 0,8539: frank ne deluje kot zatočišče. USDJPY 161,0 je v coni posredovanja, ki ima zdaj ameriški blagoslov, zato ga ne kupujemo.\n\n## Zlato\nSpot 3.640. Včeraj +2,7 %, danes −3,2 %, obresti pa skoraj mirujejo (realni 10-letni donos 2,95 %). Preprost test pove, da to ni bil trajen beg v zlato. Zlato ni obdržalo niti polovice dviga, giblje se s tveganimi naložbami in obrestna pričakovanja se niso premaknila. Gre za zapiranje pozicij in likvidacijo (hipoteza, podatkov o ETF ni). Nad 3.685–3.705 je odpor, pod 3.571–3.589 se medvedja zgodba okrepi. Ob šibkem NFP bi zlato verjetno zraslo, zato ga ne prodajamo pred objavo.\n\n## Delnice, banke, surovine in kripto\nAmeriški indeksi so blizu vrhov (S&P 500 7.406), vendar AI strah raste. Evropa se drži (DAX 25.862), nemške obveznice rastejo proti tretjemu tedenskemu dobičku. Ameriške regionalne banke so tri dni zapored padale (−4,7 % v tednu), kreditni trg je miren. Nafta pada (Brent 90,9, −4,7 % v tednu), kar slabi kanadski dolar in olajša inflacijske skrbi ECB. Baker −1,7 % vleče AUD. Bitcoin je v tednu izgubil 15 % (50.600). Razpoloženje se nagiba v umik pred tveganjem, ta pa trenutno krepi dolar.\n\n## Obresti\nUS 2-letni 4,86 %, 10-letni 5,08 %, realni 10-letni 2,95 % (3. 12.). EA 2-letni 3,09 %, razlika ZDA–evroobmočje 177 bazičnih točk (2. 12.), v tednu +15,8.\n\n## Kaj to pomeni danes\n- **Swing:** prednost ima dolar. EURUSD prodaja v 1,0835–1,0851 (rezervi 1,0900–1,0926 in 1,0935–1,0990), praviloma šele po Fedu. Pade ob 4-urnem zaprtju nad 1,0866. Cilji 1,0768 in 1,0734.\n- **London (09–11):** mimo, ideje ni bilo.\n- **New York (14:00–16:00): danes ni dobre intraday priložnosti.** Pogojna prodaja AUDUSD v 0,6580–0,6591 je bila pripravljena, a jo neodvisni analitik zavrača in se strinjam. AUD je danes padel že več kot v povprečnem dnevu, prvi cilj 0,6555 je skoraj na trenutni ceni, razveljavitev nad 0,6595 pa je preblizu za nihanja ob NFP. Evro je pod cono, ki jo čakamo. *Za učenje:* opazuj, ali se AUD po NFP vrne v 0,6580–0,6591 in tam zastane (prodajalci vodijo) ali preleti 0,6612 (kratki zapirajo). Zapiši si, kaj si videl na 5- in 15-minutnem grafu. Splošni okvir za prepoznavo odboja velja naprej: rep ali zaprtje nazaj pod sredino cone, nato nižji vrh in preboj manjšega dna. Hkrati največ ena dolarska ideja; če se AUD swing po 8. 12. in evro po 10. 12. prekrivata, ima prednost evro.\n- **Kaj bi pogled obrnilo:** NFP pod 0, SOFR jun. 2027 pod 4,50 %, Fed 9. 12. brez dvigov v 2027, posredovanje Japonske.\n\nViri: cene `data/ohlc/2026-12-04/` (Twelve Data, Yahoo), obresti US Treasury (3. 12.) in ECB (2. 12.), Reuters/LSEG (vračunanost Feda, 4. 12.), FXStreet (prijave, ISM, Katayama 3. 12.), CNBC (bitcoin 3. 12., OpenAI 4. 12.), Investing.com/Reuters (Bundi, dolar 4. 12.), CFTC COT 24. 11.\n"
  },
  "senca": {
   "stanje": "Začeto: 2026-12-01 · Izbral: Dejan · Stanje: 🧪 SENČNI PREIZKUS (PENDING-CHANGES #32). To ni potrjena strategija in ni finančni nasvet. Realnih tradov ne odpiramo.",
@@ -937,17 +1020,17 @@
     "Limit": "1,0863",
     "SL": "1,0879",
     "TP": "1,0806 (dna mar. 2025)",
-    "Izpolnjeno?": "ne (do 3. 12. 14:46 CET; najvišje 1,0844 v 1H sveči 3. 12. 00:00 UTC, 19 pipov pod limitom)",
+    "Izpolnjeno?": "ne – v vsem času veljavnosti (čet 3. 12. 00:00–24:00 CET = 2. 12. 23:00 – 3. 12. 23:00 UTC) je bila najvišja cena 1,08441 (1H sveča 2. 12. 23:00 UTC), 19 pipov pod limitom",
     "MAE (pipi)": "–",
-    "Izid": "čaka (limit velja do konca čet 3. 12.; brez dotika = »ni prišlo«)",
-    "R": "– (načrt: +3,6)",
-    "Opomba": "Posodobljeno 3. 12. ≈15:10 CET: AKTIVIRANA – 1H sveča 2. 12. 16:00 UTC (17:00 CET) je zaprla pri 1,08367 < 1,0851. Vir: Twelve Data EUR/USD 1H, data/ohlc/2026-12-03/eurusd_1h.json (zajem 13:46 UTC, zadnja sveča 13:00 UTC). Prvotno: Aktivira se samo, če 1H sveča zapre pod 1,0851 do 22:00 CET 2. 12. (preboj → ta postane »zadnja konsolidacija«; #1 se tedaj ne šteje). Če pogoj ni izpolnjen: izid »ni aktivirana«. Aktiven čez ISM storitve 16:00 CET."
+    "Izid": "NI PRIŠLO (cena cone ni dosegla; zaključeno 4. 12.)",
+    "R": "0 (načrt: +3,6)",
+    "Opomba": "Zaključeno 4. 12. ≈11:30 CET (technical-analyst): limit je bil aktiven čez prijave za brezposelnost 14:30 CET in ISM storitve 16:00 CET, a se ni izpolnil. Za učenje: TP 1,0806 je bil dosežen šele 4. 12. (dno 1,07988, 1H 09:00 UTC) – cena je drsela navzdol brez odboja. Ob aktivaciji (1H zaprtje 1,08367) je bil limit 26 pipov nad ceno, največji odboj pa le ≈7 pipov (1,08441) – v enakomernem drsenju (vsak dan nižji vrh) se cena v staro konsolidacijo ne vrne. Vir: Twelve Data EUR/USD 1H, data/ohlc/2026-12-04/eurusd_1h.json (zajem 09:48 UTC). Posodobljeno 3. 12. ≈15:10 CET: AKTIVIRANA – 1H sveča 2. 12. 16:00 UTC (17:00 CET) je zaprla pri 1,08367 < 1,0851. Vir: Twelve Data EUR/USD 1H, data/ohlc/2026-12-03/eurusd_1h.json (zajem 13:46 UTC, zadnja sveča 13:00 UTC). Prvotno: Aktivira se samo, če 1H sveča zapre pod 1,0851 do 22:00 CET 2. 12. (preboj → ta postane »zadnja konsolidacija«; #1 se tedaj ne šteje). Če pogoj ni izpolnjen: izid »ni aktivirana«. Aktiven čez ISM storitve 16:00 CET."
    }
   ],
   "steti": 2
  },
  "straza_spremlja": {
-  "posodobljeno": "2026-12-02 12:45 CET (K1 plitva cona 1,0900–1,0926 + intraday NY; K2 → ⏸️; nove ravni = reports/fx/2026-12-02/grafi-konfig.json)",
+  "posodobljeno": "2026-12-04 11:17 CET (K1 nova cona 1,0835–1,0851; AUDUSD NY pogojno 0,6580–0,6591 + swing 💡 0,6600–0,6612; zlato ravni posodobljene; nove ravni = reports/fx/2026-12-04/grafi-konfig.json)",
   "ideje": [
    {
     "id": "EURUSD-K1",
@@ -955,29 +1038,45 @@
     "smer": "sell",
     "status": "👀",
     "cone": [
-     "1.09–1.0926 (plitva prodajna cona)",
-     "1.0935–1.099 (rezervna prodajna cona)"
+     "1.0835–1.0851 (realna prodajna cona (prebito dno + konsolidacija 2. 12.))",
+     "1.09–1.0926 (plitva cona – rezerva)",
+     "1.0935–1.099 (glavna cona – rezerva)"
     ],
     "cilji": [
-     "1.0851 (cilj 1)",
-     "1.0806 (cilj 2)",
-     "1.0744 (cilj 3)"
+     "1.07988 (dno 4. 12.)",
+     "1.0768 (cilj 1 (dna mar. 2025))",
+     "1.0734 (cilj 2 (dno 27. 3. 2025))"
     ],
-    "razveljavitev": "nad 1.101"
+    "razveljavitev": "nad 1.0866"
+   },
+   {
+    "id": "AUDUSD-NY",
+    "instrument": "AUDUSD",
+    "smer": "sell",
+    "status": "⏸️",
+    "cone": [
+     "0.658–0.6591 (NY cona – samo opazovanje (IA ne podpira))"
+    ],
+    "cilji": [
+     "0.65553 (cilj 1 (dno dneva))",
+     "0.654 (cilj 2)"
+    ],
+    "razveljavitev": "nad 0.6595"
    },
    {
     "id": "AUDUSD-K2",
     "instrument": "AUDUSD",
     "smer": "sell",
-    "status": "⏸️",
+    "status": "💡",
     "cone": [
-     "0.667–0.672 (prodajna cona)"
+     "0.66–0.6612 (swing cona – po RBA 8. 12.)"
     ],
     "cilji": [
-     "0.656 (cilj 1)",
-     "0.643 (cilj 2)"
+     "0.6556 (cilj 1)",
+     "0.654 (cilj 2)",
+     "0.65 (cilj 3)"
     ],
-    "razveljavitev": "nad 0.675"
+    "razveljavitev": "nad 0.663"
    },
    {
     "id": "XAUUSD-AU",
@@ -985,12 +1084,12 @@
     "smer": "sell",
     "status": "⏸️",
     "cone": [
-     "3685–3701 (plitva prodajna cona)",
-     "3834–3892 (glavna prodajna cona)"
+     "3685–3705 (odpor (prebita cona))",
+     "3834–3892 (višji odpor)"
     ],
     "cilji": [
-     "3556 (cilj 1 (višje dno))",
-     "3500.3 (cilj 2 (zgornji rob podpore))"
+     "3589 (podpora 3.571–3.589)",
+     "3516 (podpora 3.504–3.516)"
     ],
     "razveljavitev": "nad 3892"
    },
@@ -1000,43 +1099,41 @@
     "smer": "buy",
     "status": "💡",
     "cone": [
-     "103.48–103.85 (nakupna cona pullbacka)"
+     "103.48–103.85 (višje dno – filter)"
     ],
     "cilji": [
-     "104.59 (cilj (52-t vrh))"
+     "105.26 (21-mesečni vrh)"
     ],
     "razveljavitev": "pod 103.48"
-   },
-   {
-    "id": "EURUSD-K1-NY",
-    "instrument": "EURUSD",
-    "smer": "sell",
-    "status": "👀",
-    "cone": [
-     "1.0882–1.09 (NY cona (samo ob šibkem ADP))"
-    ],
-    "cilji": [
-     "1.0874 (cilj 1)",
-     "1.0851 (cilj 2)"
-    ],
-    "razveljavitev": "nad 1.0905"
    }
   ],
   "obresti": [
+   "SR3 4.65: pod tem ni prodaje EUR v coni (K1 pogoj)",
    "SR3 4.55: nad tem dolarska zgodba velja",
    "SR3 4.5: pod tem USD proti nevtralno"
   ],
   "posebej": [
-   "ADP",
    "Nonfarm",
-   "ISM Services",
-   "EIA",
+   "Unemployment",
+   "Average Hourly",
+   "Employment Change",
+   "Michigan",
+   "Lagarde",
+   "Lane",
    "Katayama",
-   "Kato"
+   "Kato",
+   "RBA",
+   "Bailey"
   ]
  },
  "tedensko": null,
  "razlozeno": [
+  {
+   "datum": "2026-12-04",
+   "tema": "Zakaj valuta pade, čeprav njena CB dviguje: vračunanost (dvig ECB v ceni) + relativnost (razlika US−EA 2Y +15,8 bp v korist USD) + kakovost dviga (povpraševanje vs. stroškovni/ponudbeni šok, realna mera); test: premik razlike 2Y, obstojnost reakcije 60 min, vrsta dviga; zrcalno RBI +50 bp; izčrpanost ≠ obrat (AUD, drug kanal)",
+   "raven": "2",
+   "povezava": "/forex/analize?mapa=2026-12-04&p=fx-analyses.html"
+  },
   {
    "datum": "2026-12-02",
    "tema": "Isti naftni šok, nasproten učinek na valute: pogoji menjave (CAD izvoznik ↑, JPY uvoznik ↓, EUR razpet) pred kanalom CB; merilo USDCAD proti DXY, CADJPY; geopolitična premija krhka (presežek 2027)",
@@ -1496,7 +1593,7 @@
    "modul": "E – Valute in forex fundamenti",
    "datoteka": "/forexai/_lekcije/41-kaj-doloca-tecaj-valute.md",
    "kviz": true,
-   "danes_na_trgu": false
+   "danes_na_trgu": true
   },
   {
    "n": 42,
@@ -3679,6 +3776,19 @@
  ],
  "porocila": [
   {
+   "mapa": "2026-12-04",
+   "porocila": [
+    {
+     "datoteka": "fx-news-fundamentals.html",
+     "naslov": "FX News & Fundamentals – 4. 12. 2026 (jutro)"
+    },
+    {
+     "datoteka": "fx-analyses.html",
+     "naslov": "FX Analyses – 4. 12. 2026 (jutro)"
+    }
+   ]
+  },
+  {
    "mapa": "2026-12-02",
    "porocila": [
     {
@@ -3769,25 +3879,298 @@
  ],
  "sestavljanke": [
   {
+   "instrument": "AUDUSD",
+   "posodobljeno": "2026-12-04 11:17 (SLO)",
+   "bias": "BEARISH (dnevni NEJASNO → BEARISH 4. 12.)",
+   "faza": "ZGODBA DRŽI (vrnila se je; pozicioniranje proti)",
+   "ideja": "💡 IDEJA (cona 0,6600–0,6612, po RBA 8. 12.) · danes intraday ⏸️ (IA ne podpira)",
+   "zaupanje": "NIZKA – sprožilec je bil risk-off, ne domač podatek; rekordni kratki",
+   "po_domace": "Avstralski dolar je dva dni kljuboval slabim novicam, danes pa je padel za približno 1 % na 0,6559, pod mejo 0,6600, ki smo jo vnaprej določili kot znak, da se prodajna zgodba vrača. Ni ga potisnil avstralski podatek, ampak padec azijskih borz in bakra. Zato pravimo, da se je zgodba vrnila, a z opozorilom: proti AUD stavi rekordno veliko vlagateljev, in če bi ameriško poročilo o zaposlovanju danes razočaralo ali bi avstralska centralna banka 8. 12. presenetila z ostrim tonom, bi AUD lahko hitro poskočil. Danes ga ne prodajamo (padel je že preveč, do cilja ni prostora), za daljši rok pa ga čakamo v 0,6600–0,6612 šele po 8. 12.",
+   "znaki_obrata": [
+    {
+     "#": "O1",
+     "Znak": "Fundament: jastrebja RBA 8. 12. ali šibek NFP 4. 12.",
+     "Stanje": "⏳ čaka",
+     "Kdaj/zakaj se je spremenil": "8. 12. 04:30 SLO; 4. 12. 14:30"
+    },
+    {
+     "#": "O2",
+     "Znak": "Trg: baker in delnice nazaj gor",
+     "Stanje": "❌ ni",
+     "Kdaj/zakaj se je spremenil": "baker 5,52 (−1,7 %), Nikkei −2,7 %"
+    },
+    {
+     "#": "O3",
+     "Znak": "Tokovi: COT pokaže zapiranje rekordnih kratkih",
+     "Stanje": "❓",
+     "Kdaj/zakaj se je spremenil": "COT 4. 12. 21:30 (stanje 1. 12.)"
+    },
+    {
+     "#": "O4",
+     "Znak": "Tehnika: 4H zaprtje nad 0,6630, D1 nad 0,6668",
+     "Stanje": "❌ ni",
+     "Kdaj/zakaj se je spremenil": "zadnja 0,6559"
+    }
+   ],
+   "cone": [
+    {
+     "Cona": "Swing prodajna",
+     "Od–do": "0,6600–0,6612",
+     "Časovni okvir": "1H/4H",
+     "Vrsta": "odpor (prebita podpora)",
+     "Zakaj tam": "dvakrat zadržana podpora 2.–3. 12., prebita 4. 12.",
+     "Pomen za zgodbo": "swing cona po RBA"
+    },
+    {
+     "Cona": "NY prodajna",
+     "Od–do": "0,6580–0,6591",
+     "Časovni okvir": "15M",
+     "Vrsta": "supply",
+     "Zakaj tam": "londonska konsolidacija 07:00–09:45 SLO pred zadnjim sunkom",
+     "Pomen za zgodbo": "samo opazovanje 4. 12. (15M nad 0,6595 = pade)"
+    },
+    {
+     "Cona": "Nižji vrh",
+     "Od–do": "0,6628",
+     "Časovni okvir": "1H",
+     "Vrsta": "odpor",
+     "Zakaj tam": "vrh 4. 12. 02:00 SLO",
+     "Pomen za zgodbo": "4H nad 0,6630 = swing pade"
+    },
+    {
+     "Cona": "Cilj 1",
+     "Od–do": "0,6555",
+     "Časovni okvir": "15M",
+     "Vrsta": "likvidnost",
+     "Zakaj tam": "dno 4. 12.",
+     "Pomen za zgodbo": ""
+    },
+    {
+     "Cona": "Cilj 2",
+     "Od–do": "0,6540",
+     "Časovni okvir": "D1",
+     "Vrsta": "podpora",
+     "Zakaj tam": "dna 1.–2. 12. 2025",
+     "Pomen za zgodbo": ""
+    },
+    {
+     "Cona": "Cilj 3",
+     "Od–do": "0,6500",
+     "Časovni okvir": "D1",
+     "Vrsta": "psihološka",
+     "Zakaj tam": "",
+     "Pomen za zgodbo": ""
+    }
+   ],
+   "md": "\nPosodobljeno: 2026-12-04 11:17 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, IA) · Zadnji podatki: Twelve Data 15M 10:45 SLO\n\n## Za Dejana (po domače)\nAvstralski dolar je dva dni kljuboval slabim novicam, danes pa je padel za približno 1 % na 0,6559, pod mejo 0,6600, ki smo jo vnaprej določili kot znak, da se prodajna zgodba vrača. Ni ga potisnil avstralski podatek, ampak padec azijskih borz in bakra. Zato pravimo, da se je zgodba vrnila, a z opozorilom: proti AUD stavi rekordno veliko vlagateljev, in če bi ameriško poročilo o zaposlovanju danes razočaralo ali bi avstralska centralna banka 8. 12. presenetila z ostrim tonom, bi AUD lahko hitro poskočil. Danes ga ne prodajamo (padel je že preveč, do cilja ni prostora), za daljši rok pa ga čakamo v 0,6600–0,6612 šele po 8. 12.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (dnevni NEJASNO → BEARISH 4. 12.) |\n| Faza | ZGODBA DRŽI (vrnila se je; pozicioniranje proti) |\n| Swing ideja | 💡 IDEJA (cona 0,6600–0,6612, po RBA 8. 12.) · danes intraday ⏸️ (IA ne podpira) |\n| Zaupanje | NIZKA – sprožilec je bil risk-off, ne domač podatek; rekordni kratki |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO:** BDP Q3 0,3 % proti 0,5 % (2. 12.); mediji pričakujejo dolgo pavzo RBA pri 4,85 % (StanChart prek FXStreet 3. 12.).\n- **DEJSTVO:** 4. 12. AUDUSD 0,6628 → 0,6555 (Twelve Data 02:00–10:00 SLO), 1H zaprtja 0,6585 (06:00) in 0,6559 (10:00). Hkrati Nikkei −2,7 %, Hang Seng −1,3 %, baker −1,7 %, AUDJPY −0,9 %.\n- **DEJSTVO:** COT: špekulanti neto kratko AUD −184,8 tis., najnižje od začetka serije jan. 2025 (CFTC 24. 11.).\n- **INTERPRETACIJA (SA):** padec = (2) sprememba sentimenta (risk-off v Aziji) + delno (4) pričakovanja RBA (❓ ni OIS). Izčrpanost je popustila, a ni dokazano končana.\n- **Lekcija:** izčrpanost pomeni »ta kanal ne potisne več«, ne pa »cena ne bo padla« – drug kanal (risk-off) je AUD potisnil brez domačega podatka.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz |\n|---|---|---|---|\n| P1 | Šibkejša domača rast → mehkejša RBA | ✅ | BDP 0,3 % (2. 12.) |\n| P2 | Močan USD (Fed) | ✅ | DXY 105,22 (4. 12.) |\n| P3 | Cena sledi slabim novicam | ✅ (od 4. 12.) | 1H zaprtje 0,6559 pod 0,6600 |\n| P4 | Risk-off / baker | ✅ | Nikkei −2,7 %, baker −1,7 % (4. 12.) |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača navzgor)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil |\n|---|---|---|---|\n| O1 | Fundament: jastrebja RBA 8. 12. ali šibek NFP 4. 12. | ⏳ čaka | 8. 12. 04:30 SLO; 4. 12. 14:30 |\n| O2 | Trg: baker in delnice nazaj gor | ❌ ni | baker 5,52 (−1,7 %), Nikkei −2,7 % |\n| O3 | Tokovi: COT pokaže zapiranje rekordnih kratkih | ❓ | COT 4. 12. 21:30 (stanje 1. 12.) |\n| O4 | Tehnika: 4H zaprtje nad 0,6630, D1 nad 0,6668 | ❌ ni | zadnja 0,6559 |\n\nPravilo: obrat = vsaj en fundamentalni + en tržni + tehnični znak ✅.\n\n## Tehnične cone (technical-analyst 4. 12., Twelve Data spot)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Swing prodajna | 0,6600–0,6612 | 1H/4H | odpor (prebita podpora) | dvakrat zadržana podpora 2.–3. 12., prebita 4. 12. | swing cona po RBA |\n| NY prodajna | 0,6580–0,6591 | 15M | supply | londonska konsolidacija 07:00–09:45 SLO pred zadnjim sunkom | samo opazovanje 4. 12. (15M nad 0,6595 = pade) |\n| Nižji vrh | 0,6628 | 1H | odpor | vrh 4. 12. 02:00 SLO | 4H nad 0,6630 = swing pade |\n| Cilj 1 | 0,6555 | 15M | likvidnost | dno 4. 12. | |\n| Cilj 2 | 0,6540 | D1 | podpora | dna 1.–2. 12. 2025 | |\n| Cilj 3 | 0,6500 | D1 | psihološka | | |\n- Kje bi čakali na swing vstop: 0,6600–0,6612, ne pred RBA 8. 12. in ne v dneh 7.–10. 12. (ena dolarska stava – prednost EURUSD).\n- Tehnična razveljavitev: 4H nad 0,6630; D1 nad 0,6668.\n- Graf: `watchlist/teze/grafi/AUDUSD.svg`.\n\n## Kaj čakamo\n- 4. 12. 14:30 NFP · 21:30 COT · 8. 12. 04:30 RBA · 9. 12. FOMC.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-04 11:17 | Faza ZGODBA SLABI → ZGODBA DRŽI; P3 ❌ → ✅; dnevni bias NEJASNO → BEARISH; nove cone 0,6580–0,6591 (NY) in 0,6600–0,6612 (swing) | 1H zaprtje 0,6559 (Twelve Data 10:00 SLO) ob risk-offu (Nikkei −2,7 %, baker −1,7 %) | K2 ⏸️ → 💡 (swing po RBA); NY intraday zavrnjen (IA: cilj na ceni, premalo prostora ob NFP); poročilo `reports/fx/2026-12-04/` |\n| 2026-12-02 17:30 | Prva sestavljanka; faza ZGODBA SLABI | AUD ne pade ob slabem BDP in močnem USD; COT rekordno kratko (FA/SA 2. 12.) | K2 ⏸️ do RBA 8. 12. |\n",
+   "graf": "/forexai/_teze/AUDUSD.svg"
+  },
+  {
+   "instrument": "EURUSD",
+   "posodobljeno": "2026-12-04 11:17 (SLO)",
+   "bias": "BEARISH",
+   "faza": "ZGODBA DRŽI",
+   "ideja": "👀 WATCHLIST (K1 v watchlist/ACTIVE.md) – nova cona 1,0835–1,0851",
+   "zaupanje": "NIZKA–SREDNJA – fundament jasen, trend raztegnjen (7 dni brez odboja), vrh vračunanosti Feda",
+   "po_domace": "Evro je danes padel na 1,0799, najnižje po 20 mesecih, čeprav evropska centralna banka napoveduje dvig obresti. Ta dvig je že v ceni, ameriška stran pa se dviguje hitreje, zato razlika v obrestih še raste v korist dolarja. Zgodba torej drži, a evra na dnu ne lovimo. Prodajo čakamo ob vrnitvi v 1,0835–1,0851, praviloma šele po ameriški centralni banki 9. 12. Zelo slab današnji podatek o zaposlovanju ali Fed brez dvigov v letu 2027 bi zgodbo zamajal.",
+   "znaki_obrata": [
+    {
+     "#": "O1",
+     "Znak": "Fundament: SR3 jun. 27 pod 4,50 %",
+     "Stanje": "❌ ni",
+     "Kdaj/zakaj se je spremenil (vir, čas)": "4,775 % (Yahoo 4. 12. 10:32 SLO)"
+    },
+    {
+     "#": "O1b",
+     "Znak": "Fundament: ECB nakaže dvige v 2027 (EA terminska ≥3,30 %)",
+     "Stanje": "⏳ delno",
+     "Kdaj/zakaj se je spremenil (vir, čas)": "trg že dodaja en dvig v H1 2027; terminska 3,21 % (2. 12.); projekcije 17. 12."
+    },
+    {
+     "#": "O2",
+     "Znak": "Fundament: NFP pod 0 ali dot plot 9. 12. brez dvigov 2027",
+     "Stanje": "⏳ čaka",
+     "Kdaj/zakaj se je spremenil (vir, čas)": "4. 12. 14:30 in 9. 12. 20:00"
+    },
+    {
+     "#": "O3",
+     "Znak": "Fundament: Brent trajno nad ≈100 USD + jastrebja ECB",
+     "Stanje": "❌ ni",
+     "Kdaj/zakaj se je spremenil (vir, čas)": "Brent 90,9 (Yahoo 4. 12. 10:38 SLO)"
+    },
+    {
+     "#": "O4",
+     "Znak": "Trg: DXY D1 pod 103,48",
+     "Stanje": "❌ ni",
+     "Kdaj/zakaj se je spremenil (vir, čas)": "DXY 105,22"
+    },
+    {
+     "#": "O5",
+     "Znak": "Tokovi: močno zapiranje kratkih EUR v COT",
+     "Stanje": "⏳",
+     "Kdaj/zakaj se je spremenil (vir, čas)": "COT 24. 11.: −122,9 tis. (+19,8 tis. v tednu); nov COT 4. 12. 21:30"
+    },
+    {
+     "#": "O6",
+     "Znak": "Tehnika: 4H nad 1,0866 (zgodnji), D1 nad 1,1010 (potrditev)",
+     "Stanje": "❌ ni",
+     "Kdaj/zakaj se je spremenil (vir, čas)": "zadnja 1,0803"
+    }
+   ],
+   "cone": [
+    {
+     "Cona": "Glavna prodajna",
+     "Od–do": "1,0935–1,0990",
+     "Časovni okvir": "1H/4H",
+     "Vrsta": "supply",
+     "Zakaj tam (kdo tam stoji)": "konsolidacija 17.–27. 11., največ ujetih pozicij",
+     "Pomen za zgodbo": "rezerva (≈130 pipov stran)"
+    },
+    {
+     "Cona": "Plitva prodajna",
+     "Od–do": "1,0900–1,0926",
+     "Časovni okvir": "1H",
+     "Vrsta": "supply",
+     "Zakaj tam (kdo tam stoji)": "izvor padca 1. 12.",
+     "Pomen za zgodbo": "rezerva ob šibkem NFP"
+    },
+    {
+     "Cona": "Realna prodajna",
+     "Od–do": "1,0835–1,0851",
+     "Časovni okvir": "1H/4H",
+     "Vrsta": "odpor (prej podpora)",
+     "Zakaj tam (kdo tam stoji)": "prebito 20-mesečno dno + konsolidacija 2. 12. 17–23 UTC; 3. 12. zavrnjena pri 1,08403",
+     "Pomen za zgodbo": "prva swing cona"
+    },
+    {
+     "Cona": "Dno",
+     "Od–do": "1,0799",
+     "Časovni okvir": "15M/1H",
+     "Vrsta": "likvidnost",
+     "Zakaj tam (kdo tam stoji)": "dno 4. 12. 09:00–09:30 SLO",
+     "Pomen za zgodbo": "prvi cilj"
+    },
+    {
+     "Cona": "Cilj 1",
+     "Od–do": "1,0768",
+     "Časovni okvir": "D1",
+     "Vrsta": "podpora",
+     "Zakaj tam (kdo tam stoji)": "dna 6.–7. 3. 2025",
+     "Pomen za zgodbo": ""
+    },
+    {
+     "Cona": "Cilj 2",
+     "Od–do": "1,0734",
+     "Časovni okvir": "D1",
+     "Vrsta": "podpora",
+     "Zakaj tam (kdo tam stoji)": "dno 27. 3. 2025 (popravek: prej navajano 1,0744)",
+     "Pomen za zgodbo": ""
+    }
+   ],
+   "md": "\nPosodobljeno: 2026-12-04 11:17 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, IA) · Zadnji podatki: Twelve Data 15M 10:45 SLO, Yahoo SR3 10:35 SLO, obresti US 3. 12. / EA 2. 12.\n\n## Za Dejana (po domače)\nEvro je danes padel na 1,0799, najnižje po 20 mesecih, čeprav evropska centralna banka napoveduje dvig obresti. Ta dvig je že v ceni, ameriška stran pa se dviguje hitreje, zato razlika v obrestih še raste v korist dolarja. Zgodba torej drži, a evra na dnu ne lovimo. Prodajo čakamo ob vrnitvi v 1,0835–1,0851, praviloma šele po ameriški centralni banki 9. 12. Zelo slab današnji podatek o zaposlovanju ali Fed brez dvigov v letu 2027 bi zgodbo zamajal.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH |\n| Faza | ZGODBA DRŽI |\n| Swing ideja | 👀 WATCHLIST (K1 v watchlist/ACTIVE.md) – nova cona 1,0835–1,0851 |\n| Zaupanje | NIZKA–SREDNJA – fundament jasen, trend raztegnjen (7 dni brez odboja), vrh vračunanosti Feda |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO:** SOFR jun. 2027 4,775 % (Yahoo 4. 12. 10:32 SLO); 3. 12. dopoldne 4,72 %, po prijavah 181 tis. in ISM storitve 55,8 nazaj na 4,785–4,79 %. Dvig 9. 12. v celoti, januar ≈90 %, 50 bp 11 % (LSEG/Reuters 4. 12.).\n- **DEJSTVO:** US 2Y 4,86 % (+25 bp v 5 dneh, Treasury 3. 12.); EA 2Y 3,09 %, EA terminska 1Y 3,21 % (+14,6 bp; ECB 2. 12., PRIBLIŽEK); razlika US−EA 2Y 177 bp (+15,8 bp v 5 dneh).\n- **DEJSTVO:** Lane, Rehn, Stournaras – dvig ECB 17. 12. zelo verjeten, pot 2027 negotova; trg vračunava 17. 12. in še en dvig v H1 2027 (Reuters 4. 12.). EUR kljub temu novo dno.\n- **INTERPRETACIJA:** ECB dviguje zaradi stroškov energije (PPI 13,1 %) ob šibki rasti (FR storitve 47,7), Fed v močno povpraševanje → razlika poti in realnih mer v korist USD.\n- **Kaj je vračunano:** veliko – trg je ≈80–90 bp nad septembrskimi doti Feda za konec 2027. Za nadaljnji padec potrebujemo potrditev na Fedu 9. 12.\n- **HIPOTEZA (neizmerjena):** gneča kratkih EUR – v 4 primerih napovedanega odboja 0 zadetkov; ne gradimo nanjo brez COT.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz (podatek, vir, čas) |\n|---|---|---|---|\n| P1 | Trg vračunava daljši cikel Feda | ✅ | SR3 jun. 27 4,775 % (Yahoo 4. 12. 10:32 SLO) |\n| P2 | ECB dvigne decembra, a razlika poti gre v korist USD | ✅ (popravljeno) | razlika US−EA 2Y +15,8 bp v 5 dneh kljub jastrebji ECB (obresti.json, 2. 12.) |\n| P3 | Dolar močan na široko | ✅ | DXY 105,22, vrh 105,26 (Yahoo 4. 12. 10:38 SLO) |\n| P4 | Cena potrjuje: nova dna | ✅ | dno 1,07988 (Twelve Data 15M 4. 12. 09:00–09:30 SLO); vsak dan nižji vrh od 1. 12. |\n| P5 | Ameriški trg dela ostaja trden | ⏳ | prijave 181 tis. ✅, ISM zaposlovanje 48,9 ❌; NFP 4. 12. 14:30 |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil (vir, čas) |\n|---|---|---|---|\n| O1 | Fundament: SR3 jun. 27 pod 4,50 % | ❌ ni | 4,775 % (Yahoo 4. 12. 10:32 SLO) |\n| O1b | Fundament: ECB nakaže dvige v 2027 (EA terminska ≥3,30 %) | ⏳ delno | trg že dodaja en dvig v H1 2027; terminska 3,21 % (2. 12.); projekcije 17. 12. |\n| O2 | Fundament: NFP pod 0 ali dot plot 9. 12. brez dvigov 2027 | ⏳ čaka | 4. 12. 14:30 in 9. 12. 20:00 |\n| O3 | Fundament: Brent trajno nad ≈100 USD + jastrebja ECB | ❌ ni | Brent 90,9 (Yahoo 4. 12. 10:38 SLO) |\n| O4 | Trg: DXY D1 pod 103,48 | ❌ ni | DXY 105,22 |\n| O5 | Tokovi: močno zapiranje kratkih EUR v COT | ⏳ | COT 24. 11.: −122,9 tis. (+19,8 tis. v tednu); nov COT 4. 12. 21:30 |\n| O6 | Tehnika: 4H nad 1,0866 (zgodnji), D1 nad 1,1010 (potrditev) | ❌ ni | zadnja 1,0803 |\n\nPravilo: obrat = vsaj en fundamentalni + en tržni (obresti/tokovi) + tehnični znak ✅. Samo tehnični znak = tehnični pullback, ne obrat.\n\n## Tehnične cone (technical-analyst 4. 12., Twelve Data spot)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam (kdo tam stoji) | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Glavna prodajna | 1,0935–1,0990 | 1H/4H | supply | konsolidacija 17.–27. 11., največ ujetih pozicij | rezerva (≈130 pipov stran) |\n| Plitva prodajna | 1,0900–1,0926 | 1H | supply | izvor padca 1. 12. | rezerva ob šibkem NFP |\n| Realna prodajna | 1,0835–1,0851 | 1H/4H | odpor (prej podpora) | prebito 20-mesečno dno + konsolidacija 2. 12. 17–23 UTC; 3. 12. zavrnjena pri 1,08403 | prva swing cona |\n| Dno | 1,0799 | 15M/1H | likvidnost | dno 4. 12. 09:00–09:30 SLO | prvi cilj |\n| Cilj 1 | 1,0768 | D1 | podpora | dna 6.–7. 3. 2025 | |\n| Cilj 2 | 1,0734 | D1 | podpora | dno 27. 3. 2025 (popravek: prej navajano 1,0744) | |\n- Kje bi čakali na swing vstop v smeri biasa: 1,0835–1,0851 (rezervi višje), s potrditvijo na 15M/1H; časovno realno po Fedu (od ≈10.–11. 12.).\n- Tehnična razveljavitev (ni sprememba biasa): 4H zaprtje nad 1,0866 za realno cono; D1 zaprtje nad 1,1010 za projekcijo.\n- Kaj bi na grafu potrdilo obrat: D1 višje dno in zaprtje nad 1,1010.\n- Graf: `watchlist/teze/grafi/EURUSD.svg`.\n\n## Kaj čakamo (naslednji katalizatorji z urami SLO)\n- 4. 12. 14:30 NFP · 21:30 COT · 9. 12. 20:00 FOMC (dot plot) · 10. 12. 14:30 CPI · 17. 12. 14:15 ECB (projekcije).\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-04 11:17 | Cilj 1,0806 dosežen (dno 1,0799); nova realna cona 1,0835–1,0851; P2 ⚠️ → ✅ (razlika poti v korist USD kljub ECB); cilj 3 popravljen na 1,0734 | Twelve Data 15M 4. 12. 01:45/09:00; obresti.json (US−EA 2Y +15,8 bp v 5 dneh); TA 4. 12. | faza ZGODBA DRŽI; K1 👀 z novo cono, vstop praviloma po Fedu; poročilo `reports/fx/2026-12-04/` |\n| 2026-12-03 14:50 | P2 ✅ → ⚠️ (ECB ni mirna); nov O1b; P4 novo dno 1,0812 | Lane/Rehn/Stournaras za dvig 17. 12. (Reuters/Bloomberg 2.–3. 12.); EUR kljub temu pade (Twelve Data 13:00 UTC) | faza ZGODBA DRŽI; K1 👀 nespremenjen; poročilo `reports/fx/2026-12-03/sprememba-1450-EURUSD.md` |\n| 2026-12-02 17:30 | Prva sestavljanka; EURUSD prebil 20-mesečno dno 1,0851 → 1,0841 | ADP 76 tis. ≈ pričakovanja, DXY 104,78, SR3 jun. 27 4,775 % (Yahoo/Twelve Data 16:00 UTC) | zgodba drži; prodaja samo v coni višje, ne na dnu |\n",
+   "graf": "/forexai/_teze/EURUSD.svg"
+  },
+  {
+   "instrument": "USDJPY",
+   "posodobljeno": "2026-12-04 11:17 (SLO)",
+   "bias": "NEJASNO (fundament za USD gor, tveganje posredovanja z ameriškim soglasjem)",
+   "faza": "NI ZGODBE",
+   "ideja": "NI (⏸️ WAIT)",
+   "zaupanje": "NIZKA – asimetrija v obe smeri",
+   "po_domace": "Dolar proti jenu je pri 161, nad mejo 160, kjer je Japonska že posredovala. Novost tega tedna: japonska finančna ministrica se je pogovorila z ameriškim finančnim ministrom in oba sta obljubila »tesno usklajevanje«. To pomeni, da bi Japonska lahko posredovala z ameriškim blagoslovom, kar je posredovanje bolj verjetno in močnejše. Obresti še vedno vlečejo dolar navzgor, zato je tveganje v obe smeri veliko. Tu ne iščemo idej, dokler ne vemo, ali bo Japonska ukrepala ali bo njena centralna banka 18. 12. dvignila obresti.",
+   "znaki_obrata": [
+    {
+     "#": "O1",
+     "Znak": "Fundament: intervencija MoF ali dvig BoJ 18. 12.",
+     "Stanje": "⏳ verjetnost raste",
+     "Kdaj/zakaj": "Katayama–Bessent 3. 12.; BoJ 18. 12."
+    },
+    {
+     "#": "O2",
+     "Znak": "Trg: padec AI delnic in ameriških donosov",
+     "Stanje": "⏳ delno",
+     "Kdaj/zakaj": "Nikkei −2,7 %, VIX 21 (4. 12.); SOFR ≈ nespremenjen"
+    },
+    {
+     "#": "O3",
+     "Znak": "Tehnika: hiter padec pod 160,00",
+     "Stanje": "❌ ni",
+     "Kdaj/zakaj": "dno 160,19 (3. 12.)"
+    }
+   ],
+   "cone": [
+    {
+     "Cona": "Vrh tedna",
+     "Od–do": "161,48",
+     "Časovni okvir": "1H",
+     "Vrsta": "odpor",
+     "Zakaj tam": "vrh 2. 12.",
+     "Pomen za zgodbo": "preboj = bliže posredovanju"
+    },
+    {
+     "Cona": "Višji odpor",
+     "Od–do": "162,0–162,85",
+     "Časovni okvir": "D1",
+     "Vrsta": "odpor",
+     "Zakaj tam": "",
+     "Pomen za zgodbo": "ob močnem NFP akutno tveganje MoF"
+    },
+    {
+     "Cona": "Skrajni odpor",
+     "Od–do": "163,98",
+     "Časovni okvir": "D1",
+     "Vrsta": "odpor",
+     "Zakaj tam": "",
+     "Pomen za zgodbo": ""
+    },
+    {
+     "Cona": "Podpora",
+     "Od–do": "160,19–160,50",
+     "Časovni okvir": "1H",
+     "Vrsta": "demand",
+     "Zakaj tam": "dno 3. 12. po pogovoru MoF",
+     "Pomen za zgodbo": ""
+    },
+    {
+     "Cona": "Meja MoF",
+     "Od–do": "160,00",
+     "Časovni okvir": "D1",
+     "Vrsta": "psihološka/politična",
+     "Zakaj tam": "",
+     "Pomen za zgodbo": "pod njo se pritisk zmanjša"
+    },
+    {
+     "Cona": "Nižje podpore",
+     "Od–do": "158,42 · 157,42 · 155,66",
+     "Časovni okvir": "D1",
+     "Vrsta": "podpora",
+     "Zakaj tam": "dna po velikih padcih (31. 7., 30. 4.)",
+     "Pomen za zgodbo": "kam lahko seže posredovanje"
+    }
+   ],
+   "md": "\nPosodobljeno: 2026-12-04 11:17 (SLO) · Posodobil: jutranja analiza (FA, SA, TA) · Zadnji podatki: Twelve Data 1H 10:00 SLO\n\n## Za Dejana (po domače)\nDolar proti jenu je pri 161, nad mejo 160, kjer je Japonska že posredovala. Novost tega tedna: japonska finančna ministrica se je pogovorila z ameriškim finančnim ministrom in oba sta obljubila »tesno usklajevanje«. To pomeni, da bi Japonska lahko posredovala z ameriškim blagoslovom, kar je posredovanje bolj verjetno in močnejše. Obresti še vedno vlečejo dolar navzgor, zato je tveganje v obe smeri veliko. Tu ne iščemo idej, dokler ne vemo, ali bo Japonska ukrepala ali bo njena centralna banka 18. 12. dvignila obresti.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | NEJASNO (fundament za USD gor, tveganje posredovanja z ameriškim soglasjem) |\n| Faza | NI ZGODBE |\n| Swing ideja | NI (⏸️ WAIT) |\n| Zaupanje | NIZKA – asimetrija v obe smeri |\n\n## Zgodba\n- **DEJSTVO:** USDJPY 161,04 (Twelve Data 4. 12. 10:00 SLO); 3. 12. dno 160,19 (13:00 SLO) po pogovoru Katayama–Bessent, vrh 4. 12. 161,14.\n- **DEJSTVO:** Katayama: »odločno ukrepanje proti pretiranim gibanjem«; Bessent potrdil pogovor o jenu in deviznem trgu (FXStreet 3. 12. 15:57 in 16:32; Reuters 4. 12.).\n- **DEJSTVO:** viri BoJ vidijo naraščajoča inflacijska tveganja (Reuters 4. 12. 06:48); Ueda: dvigi se nadaljujejo z 1,25 % (3. 12.).\n- **DEJSTVO:** špekulanti neto dolgo JPY +139,7 tis. (CFTC 24. 11.) – v izgubi pri 161.\n- **INTERPRETACIJA:** ameriški blagoslov odpravi pogoj, ki je pri preteklih posredovanjih manjkal; ob risk-offu jen v križnih parih pridobiva (AUDJPY −0,9 % 4. 12.), proti dolarju pa ne.\n\n## Kosi, ki zgodbo (USDJPY gor) podpirajo\n| # | Kos | Stanje | Dokaz |\n|---|---|---|---|\n| P1 | Obrestna razlika US–JP | ✅ | SR3 jun. 27 4,775 % |\n| P2 | Draga nafta slabša japonsko bilanco | ⚠️ slabi | Brent 90,9 (z 95 v tednu) |\n| P3 | MoF ne ukrepa | ⏳ | samo besede, zdaj z ameriškim soglasjem |\n\n## Znaki obrata (navzdol)\n| # | Znak | Stanje | Kdaj/zakaj |\n|---|---|---|---|\n| O1 | Fundament: intervencija MoF ali dvig BoJ 18. 12. | ⏳ verjetnost raste | Katayama–Bessent 3. 12.; BoJ 18. 12. |\n| O2 | Trg: padec AI delnic in ameriških donosov | ⏳ delno | Nikkei −2,7 %, VIX 21 (4. 12.); SOFR ≈ nespremenjen |\n| O3 | Tehnika: hiter padec pod 160,00 | ❌ ni | dno 160,19 (3. 12.) |\n\n## Tehnične cone (technical-analyst 4. 12., Twelve Data spot)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Vrh tedna | 161,48 | 1H | odpor | vrh 2. 12. | preboj = bliže posredovanju |\n| Višji odpor | 162,0–162,85 | D1 | odpor | | ob močnem NFP akutno tveganje MoF |\n| Skrajni odpor | 163,98 | D1 | odpor | | |\n| Podpora | 160,19–160,50 | 1H | demand | dno 3. 12. po pogovoru MoF | |\n| Meja MoF | 160,00 | D1 | psihološka/politična | | pod njo se pritisk zmanjša |\n| Nižje podpore | 158,42 · 157,42 · 155,66 | D1 | podpora | dna po velikih padcih (31. 7., 30. 4.) | kam lahko seže posredovanje |\n- Vstopov ne iščemo (⏸️).\n- Graf: `watchlist/teze/grafi/USDJPY.svg`.\n\n## Kaj čakamo\n- 4. 12. 14:30 NFP · izjave MoF · 9. 12. FOMC · 18. 12. BoJ.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-04 11:17 | O1 verjetnost raste (ameriško soglasje); P2 slabi (nafta dol); nove ravni 162,0–162,85, 160,19–160,50, 158,42 | Katayama–Bessent 3. 12. (FXStreet/Reuters); Brent 90,9 | ⏸️ ostaja; poročilo `reports/fx/2026-12-04/` |\n| 2026-12-02 17:30 | Prva sestavljanka; NI ZGODBE (⏸️) | nad 160, grožnja MoF 2. 12. (Reuters) | brez idej do MoF/BoJ |\n",
+   "graf": "/forexai/_teze/USDJPY.svg"
+  },
+  {
    "instrument": "XAUUSD",
-   "posodobljeno": "2026-12-03 14:50 (SLO)",
-   "bias": "BEARISH (fundament) – tehnično razveljavljen 3. 12.",
-   "faza": "ZGODBA SLABI (tehnični znak obrata ✅, fundamentalni in tržni ne)",
-   "ideja": "NI (K4 ⏸️ WAIT; prodajna cona 3.685–3.701 ne velja več)",
-   "zaupanje": "NIZKA – cena in obresti se razhajata, vzrok ❓",
-   "po_domace": "Zlato je danes naredilo nekaj, česar po obrestih ne bi smelo: zraslo je za okoli 100 dolarjev na 3.768, čeprav je dolar še vedno na skoraj dveletnem vrhu in trg še vedno pričakuje ameriške dvige obresti. Prebilo je mejo 3.701, nad katero prodajne zgodbe ne zagovarjamo več – prodaje v coni 3.685–3.701 torej ni. Ni pa to še potrjen obrat navzgor: nafta danes pada (torej ni geopolitika), obresti so se le malo znižale, zakaj kupci kupujejo, pa iz podatkov ne vemo. Zato ne kupujemo in ne prodajamo; ključni sta petkova ameriška zaposlenost (NFP) in decembrski Fed. Če bi slab NFP znižal pričakovanja dvigov, bi imeli prvič vse tri znake obrata navzgor.",
+   "posodobljeno": "2026-12-04 11:17 (SLO)",
+   "bias": "BEARISH (srednjeročno) · dnevni NEJASNO",
+   "faza": "ZGODBA SLABI (tehnični »preboj« 3. 12. je bil lažen, kanal obresti še ni viden)",
+   "ideja": "NI (⏸️ WAIT)",
+   "zaupanje": "NIZKA – gibanje vodijo pozicije, ne obresti",
+   "po_domace": "Včeraj je zlato zraslo za skoraj 3 % do 3.776, danes je vse vrnilo in je na 3.640. Obresti se v teh dveh dneh skoraj niso premaknile, zato zlata ni premikala ameriška centralna banka. Premikali so ga ljudje, ki so ga v strahu kupili (ko je padal bitcoin) in nato prodali, ko so potrebovali denar (ko so padle tehnološke delnice). Zgodba o padcu zlata zaradi visokih obresti zato ni ne potrjena ne ovržena. Ne kupujemo in ne prodajamo. Šele reakcija na NFP in Fed bo pokazala, ali obresti spet vodijo zlato.",
    "znaki_obrata": [
     {
      "#": "O1",
      "Znak": "Fundament: Fed manj jastrebji (NFP slab, dot plot; SR3 jun. 27 < 4,50 %)",
      "Stanje": "⏳ čaka",
-     "Kdaj/zakaj": "SR3 jun. 27 4,74 % (−3,5 bt, Yahoo 3. 12. 13:34 UTC) – premalo; 4. 12., 9. 12."
+     "Kdaj/zakaj": "4,775 %; 4. 12. 14:30, 9. 12. 20:00"
     },
     {
      "#": "O2",
-     "Znak": "Trg: stopnjevanje Hormuz/nafta ali padec DXY pod 103,48",
+     "Znak": "Trg: DXY pod 103,48 ali stopnjevanje na Bližnjem vzhodu z dražjo nafto",
      "Stanje": "❌ ni",
-     "Kdaj/zakaj": "Brent 90,6 pada; DXY 105,00 (Yahoo 3. 12. 13:00 UTC)"
+     "Kdaj/zakaj": "DXY 105,22; Brent 90,9 pada"
     },
     {
      "#": "O3",
@@ -3797,250 +4180,103 @@
     },
     {
      "#": "O4",
-     "Znak": "Tehnika: 4H/D1 zaprtje nad 3.701",
-     "Stanje": "✅ 4H (D1 še ne)",
-     "Kdaj/zakaj": "4H zaprtje 3.737,1 (Twelve Data 3. 12. 08–12 UTC); D1 zaprtje šele zvečer"
+     "Znak": "Tehnika: D1 zaprtje nad 3.705 in obstanek",
+     "Stanje": "❌ (bilo 3. 12. na 4H, nato povratek pod 3.685)",
+     "Kdaj/zakaj": "4. 12. 3.640"
     }
    ],
    "cone": [
     {
-     "Cona": "Višja prodajna",
+     "Cona": "Visok odpor",
      "Od–do": "3.834–3.892",
      "Časovni okvir": "4H/D1",
      "Vrsta": "supply",
-     "Zakaj tam": "konsolidacija pred padcem sredi novembra (TA 1. 12.)",
-     "Pomen za zgodbo": "naslednji odpor; prodajna zgodba bi tu dobila drugo priložnost le, če obresti ostanejo visoko"
+     "Zakaj tam": "konsolidacija sredi novembra",
+     "Pomen za zgodbo": "D1 nad 3.892 = medvedja zgodba razveljavljena"
     },
     {
-     "Cona": "Prebita prodajna (zdaj podpora)",
-     "Od–do": "3.685–3.701",
+     "Cona": "Vrh 3. 12.",
+     "Od–do": "3.776,1",
+     "Časovni okvir": "1H",
+     "Vrsta": "odpor",
+     "Zakaj tam": "neuspel preboj",
+     "Pomen za zgodbo": ""
+    },
+    {
+     "Cona": "Zgornja cona",
+     "Od–do": "3.726–3.753",
+     "Časovni okvir": "1H",
+     "Vrsta": "supply",
+     "Zakaj tam": "izvor nočnega padca 4. 12.",
+     "Pomen za zgodbo": ""
+    },
+    {
+     "Cona": "Prebita cona",
+     "Od–do": "3.685–3.705",
      "Časovni okvir": "4H",
-     "Vrsta": "prej supply",
-     "Zakaj tam": "prebita 3. 12. 08–12 UTC",
-     "Pomen za zgodbo": "povratek pod 3.685 = rast je bila lažna (pokrivanje kratkih)"
+     "Vrsta": "odpor",
+     "Zakaj tam": "prebita 3. 12., spet pod njo 4. 12.",
+     "Pomen za zgodbo": "nad njo = kupci znova vodijo"
     },
     {
-     "Cona": "Nočno dno",
-     "Od–do": "3.571,3",
-     "Časovni okvir": "1H",
+     "Cona": "Podpora",
+     "Od–do": "3.571–3.589",
+     "Časovni okvir": "1H/4H",
+     "Vrsta": "demand",
+     "Zakaj tam": "nočno dno 2. 12.",
+     "Pomen za zgodbo": "pod njo zgodba BEARISH spet vodi"
+    },
+    {
+     "Cona": "Nižja podpora",
+     "Od–do": "3.504–3.516",
+     "Časovni okvir": "D1",
+     "Vrsta": "demand",
+     "Zakaj tam": "",
+     "Pomen za zgodbo": ""
+    },
+    {
+     "Cona": "Dno",
+     "Od–do": "3.426,5",
+     "Časovni okvir": "D1",
      "Vrsta": "podpora",
-     "Zakaj tam": "dno 2. 12., takoj odkupljeno",
-     "Pomen za zgodbo": "pod njim zgodba BEARISH spet vodi"
+     "Zakaj tam": "",
+     "Pomen za zgodbo": ""
     }
    ],
-   "md": "\nPosodobljeno: 2026-12-03 14:50 (SLO) · Posodobil: glavni Claude (sprotna ocena) · Zadnji podatki: 14:34 SLO (Twelve Data spot 1H/4H 13:00 UTC, Yahoo SR3/DXY/Brent 13:34 UTC)\n\n## Za Dejana (po domače)\nZlato je danes naredilo nekaj, česar po obrestih ne bi smelo: zraslo je za okoli 100 dolarjev na 3.768, čeprav je dolar še vedno na skoraj dveletnem vrhu in trg še vedno pričakuje ameriške dvige obresti. Prebilo je mejo 3.701, nad katero prodajne zgodbe ne zagovarjamo več – prodaje v coni 3.685–3.701 torej ni. Ni pa to še potrjen obrat navzgor: nafta danes pada (torej ni geopolitika), obresti so se le malo znižale, zakaj kupci kupujejo, pa iz podatkov ne vemo. Zato ne kupujemo in ne prodajamo; ključni sta petkova ameriška zaposlenost (NFP) in decembrski Fed. Če bi slab NFP znižal pričakovanja dvigov, bi imeli prvič vse tri znake obrata navzgor.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (fundament) – tehnično razveljavljen 3. 12. |\n| Faza | ZGODBA SLABI (tehnični znak obrata ✅, fundamentalni in tržni ne) |\n| Swing ideja | NI (K4 ⏸️ WAIT; prodajna cona 3.685–3.701 ne velja več) |\n| Zaupanje | NIZKA – cena in obresti se razhajata, vzrok ❓ |\n\n## Zgodba\n- **DEJSTVO:** realni donos ≈2,87 %, DXY 104,78 na vrhu (SA 2. 12.). Ti dve sili zlato vlečeta navzdol.\n- **DEJSTVO:** zlato spot 3.646,8 (Twelve Data 16:00 UTC 2. 12.), nočno dno 3.571,3. Drugi dan zapored ne pade kljub rasti donosov.\n- **DEJSTVO:** korelacija zlato–S&P 500 +0,54, zlato–DXY −0,15 (SA 2. 12.): zlato se trenutno giblje kot tvegana naložba.\n- **DEJSTVO:** COT: upravljani denar je do 24. 11. zmanjševal pozicije (likvidacija).\n- **DEJSTVO (3. 12.):** zlato spot 3.768,6 (Twelve Data 1H 13:00 UTC), vrh 3.776,1; 4H zaprtje 08:00–12:00 UTC 3.737,1 nad 3.701. Hkrati DXY 105,00 (Yahoo 13:00 UTC, blizu vrha), SR3 jun. 27 implicira 4,74 % (95,26; Yahoo 13:34 UTC; 2. 12. 4,775 %), Brent 90,6 (z 92,9; Yahoo 13:34 UTC) – nafta pada, geopolitika ni gonilo. Srebro nad 45 USD (FXStreet 3. 12.). ❓ US 10Y realni donos danes ni dostopen (FRED/Treasury zajem ni uspel).\n- **GOVORICA/HIPOTEZE (ni potrjenih tokov):** sezonsko močan december (StoneX 3. 12.), šibek ADP (FXStreet), beg iz kripta (BTC pod 53.000, Nacionale 3. 12.) v kovine. Nobena ni podprta s podatkom o tokovih (ETF ❓).\n- **HIPOTEZA:** na padcu pod 3.600 kupujejo azijski fizični kupci ali centralne banke; geopolitika (Hormuz) dodaja povpraševanje. ❓ ETF tokovi in premija SGE niso dostopni.\n\n## Kosi, ki zgodbo (BEARISH) podpirajo\n| # | Kos | Stanje | Dokaz |\n|---|---|---|---|\n| P1 | Visoke realne obresti | ✅ | ≈2,87 % (SA 2. 12.) |\n| P2 | Močan dolar | ✅ | DXY 104,78 |\n| P3 | Cena sledi obrestim | ❌ | 3. 12.: +100 USD ob DXY 105 in SR3 jun. 27 4,74 % |\n\n## Znaki obrata (navzgor)\n| # | Znak | Stanje | Kdaj/zakaj |\n|---|---|---|---|\n| O1 | Fundament: Fed manj jastrebji (NFP slab, dot plot; SR3 jun. 27 < 4,50 %) | ⏳ čaka | SR3 jun. 27 4,74 % (−3,5 bt, Yahoo 3. 12. 13:34 UTC) – premalo; 4. 12., 9. 12. |\n| O2 | Trg: stopnjevanje Hormuz/nafta ali padec DXY pod 103,48 | ❌ ni | Brent 90,6 pada; DXY 105,00 (Yahoo 3. 12. 13:00 UTC) |\n| O3 | Tokovi: priliv v zlate ETF | ❓ | podatek ni dostopen |\n| O4 | Tehnika: 4H/D1 zaprtje nad 3.701 | ✅ 4H (D1 še ne) | 4H zaprtje 3.737,1 (Twelve Data 3. 12. 08–12 UTC); D1 zaprtje šele zvečer |\n\n## Tehnične cone (iz TA 1. 12. in preverjenih cen)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Višja prodajna | 3.834–3.892 | 4H/D1 | supply | konsolidacija pred padcem sredi novembra (TA 1. 12.) | naslednji odpor; prodajna zgodba bi tu dobila drugo priložnost le, če obresti ostanejo visoko |\n| Prebita prodajna (zdaj podpora) | 3.685–3.701 | 4H | prej supply | prebita 3. 12. 08–12 UTC | povratek pod 3.685 = rast je bila lažna (pokrivanje kratkih) |\n| Nočno dno | 3.571,3 | 1H | podpora | dno 2. 12., takoj odkupljeno | pod njim zgodba BEARISH spet vodi |\n- Tehnična razveljavitev se je zgodila 3. 12. (4H nad 3.701). To NI sprememba fundamentalnega biasa (CLAUDE.md §13.3) – ⏸️ ostaja.\n- Podrobnih con nad 3.776 technical-analyst še ni pripravil (varčen zagon).\n- Graf: `watchlist/teze/grafi/XAUUSD.svg`.\n\n## Kaj čakamo\n- 4. 12. 14:30 NFP · 9. 12. 20:00 FOMC · novice o Iranu/Hormuzu.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-03 14:50 | O4 tehnika ✅ (4H nad 3.701); prodajna cona 3.685–3.701 ne velja; P3 ❌ še močneje | zlato 3.768,6 ob DXY 105,0, SR3 jun. 27 4,74 %, Brent 90,6 (Twelve Data/Yahoo 13:00–13:34 UTC); vzrok ❓ | faza ostaja ZGODBA SLABI (1 od 3 znakov); K4 ⏸️; poročilo `reports/fx/2026-12-03/sprememba-1450-XAUUSD.md` |\n| 2026-12-02 17:30 | Prva sestavljanka; faza ZGODBA SLABI | zlato ne pada kljub rasti obresti; geopolitika (FA/SA 2. 12.) | ⏸️ ostaja |\n",
+   "md": "\nPosodobljeno: 2026-12-04 11:17 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, IA) · Zadnji podatki: Twelve Data spot 15M 10:45 SLO, obresti US 3. 12.\n\n## Za Dejana (po domače)\nVčeraj je zlato zraslo za skoraj 3 % do 3.776, danes je vse vrnilo in je na 3.640. Obresti se v teh dveh dneh skoraj niso premaknile, zato zlata ni premikala ameriška centralna banka. Premikali so ga ljudje, ki so ga v strahu kupili (ko je padal bitcoin) in nato prodali, ko so potrebovali denar (ko so padle tehnološke delnice). Zgodba o padcu zlata zaradi visokih obresti zato ni ne potrjena ne ovržena. Ne kupujemo in ne prodajamo. Šele reakcija na NFP in Fed bo pokazala, ali obresti spet vodijo zlato.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (srednjeročno) · dnevni NEJASNO |\n| Faza | ZGODBA SLABI (tehnični »preboj« 3. 12. je bil lažen, kanal obresti še ni viden) |\n| Swing ideja | NI (⏸️ WAIT) |\n| Zaupanje | NIZKA – gibanje vodijo pozicije, ne obresti |\n\n## Zgodba\n- **DEJSTVO:** realni 10Y 2,95 % (+22 bp v 5 dneh), DXY 105,22 (21-mesečni vrh) – obe sili vlečeta zlato navzdol (Treasury 3. 12.; Yahoo 4. 12.).\n- **DEJSTVO:** 3. 12. +2,7 % (vrh 3.776,1 ob ≈14:00 SLO), 4. 12. −3,2 % (dno 3.631,1 ob 09:00 SLO; zadnja 3.640). SOFR jun. 27 v obeh dneh ≈ nespremenjen (4,785 → 4,775 %).\n- **DEJSTVO:** 4. 12. padajo skupaj srebro (−5,4 %), baker (−1,7 %), bitcoin, Nikkei; DXY raste. Korelacija zlato–S&P 500 +0,49 (20 dni, SA).\n- **DEJSTVO:** CB so oktobra kupile ≈40 t (WGC 3. 12.); COT upravljani denar +101,4 tis., OI −34,3 tis. (24. 11.).\n- **INTERPRETACIJA (SA, §14 B):** (3) likvidacija/zapiranje pozicij – nakup 3. 12. (beg iz kripta + kratki nad 3.701) ni bil trajen; ETF ❓.\n- **Test naslednjega jutra:** zlato ni obdržalo polovice dviga, giblje se s tveganimi sredstvi, obresti se niso premaknile → trikrat »ne« = pozicioniranje, ne tok kapitala.\n\n## Kosi, ki zgodbo (BEARISH) podpirajo\n| # | Kos | Stanje | Dokaz |\n|---|---|---|---|\n| P1 | Visoke realne obresti | ✅ | 2,95 % (Treasury 3. 12.) |\n| P2 | Močan dolar | ✅ | DXY 105,22 |\n| P3 | Cena sledi obrestim | ⏳ ni vidno | ±3 % brez premika obresti (3.–4. 12.) |\n\n## Znaki obrata (navzgor)\n| # | Znak | Stanje | Kdaj/zakaj |\n|---|---|---|---|\n| O1 | Fundament: Fed manj jastrebji (NFP slab, dot plot; SR3 jun. 27 < 4,50 %) | ⏳ čaka | 4,775 %; 4. 12. 14:30, 9. 12. 20:00 |\n| O2 | Trg: DXY pod 103,48 ali stopnjevanje na Bližnjem vzhodu z dražjo nafto | ❌ ni | DXY 105,22; Brent 90,9 pada |\n| O3 | Tokovi: priliv v zlate ETF | ❓ | podatek ni dostopen |\n| O4 | Tehnika: D1 zaprtje nad 3.705 in obstanek | ❌ (bilo 3. 12. na 4H, nato povratek pod 3.685) | 4. 12. 3.640 |\n\n## Tehnične cone (technical-analyst 4. 12., Twelve Data spot)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Visok odpor | 3.834–3.892 | 4H/D1 | supply | konsolidacija sredi novembra | D1 nad 3.892 = medvedja zgodba razveljavljena |\n| Vrh 3. 12. | 3.776,1 | 1H | odpor | neuspel preboj | |\n| Zgornja cona | 3.726–3.753 | 1H | supply | izvor nočnega padca 4. 12. | |\n| Prebita cona | 3.685–3.705 | 4H | odpor | prebita 3. 12., spet pod njo 4. 12. | nad njo = kupci znova vodijo |\n| Podpora | 3.571–3.589 | 1H/4H | demand | nočno dno 2. 12. | pod njo zgodba BEARISH spet vodi |\n| Nižja podpora | 3.504–3.516 | D1 | demand | | |\n| Dno | 3.426,5 | D1 | podpora | | |\n- Vstopov ne iščemo (⏸️). Tehnična razveljavitev ni sprememba biasa.\n- Graf: `watchlist/teze/grafi/XAUUSD.svg`.\n\n## Kaj čakamo\n- 4. 12. 14:30 NFP (ali zlato pade ob jastrebjem in zraste ob golobjem = kanal spet deluje) · 21:30 COT · 9. 12. 20:00 FOMC.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-04 11:17 | Povratek pod 3.685 (−3,2 %, 3.640); O4 ✅ → ❌; P3 ❌ → ⏳; diagnoza (3) likvidacija; nove cone 3.726–3.753, 3.571–3.589, 3.504–3.516 | Twelve Data 4. 12.; padec skupaj s srebrom, bakrom, bitcoinom, Nikkeijem ob DXY↑; SOFR ≈ nespremenjen (SA/FA 4. 12.) | faza ZGODBA SLABI; ⏸️ ostaja; poročilo `reports/fx/2026-12-04/` |\n| 2026-12-03 14:50 | O4 tehnika ✅ (4H nad 3.701); prodajna cona 3.685–3.701 ne velja; P3 ❌ še močneje | zlato 3.768,6 ob DXY 105,0, SR3 jun. 27 4,74 %, Brent 90,6 (Twelve Data/Yahoo 13:00–13:34 UTC); vzrok ❓ | faza ostaja ZGODBA SLABI (1 od 3 znakov); K4 ⏸️; poročilo `reports/fx/2026-12-03/sprememba-1450-XAUUSD.md` |\n| 2026-12-02 17:30 | Prva sestavljanka; faza ZGODBA SLABI | zlato ne pada kljub rasti obresti; geopolitika (FA/SA 2. 12.) | ⏸️ ostaja |\n",
    "graf": "/forexai/_teze/XAUUSD.svg"
-  },
-  {
-   "instrument": "EURUSD",
-   "posodobljeno": "2026-12-03 14:50 (SLO)",
-   "bias": "BEARISH",
-   "faza": "ZGODBA DRŽI",
-   "ideja": "👀 WATCHLIST (K1 v watchlist/ACTIVE.md)",
-   "zaupanje": "NIZKA–SREDNJA – fundament jasen, cena pa raztegnjena (šest dni padca brez odboja)",
-   "po_domace": "Popravek naše slike: evropska centralna banka ni »mirna«. Trije njeni člani (Lane, Rehn, Stournaras) so v dveh dneh rekli, da je decembrski dvig obresti verjeten, in po poročanju trga je ta dvig že vračunan. Evro je kljub temu danes padel na novo dno 1,0812. To je pomemben znak: ko valuta pade kljub jastrebjim besedam lastne centralne banke, odloča druga stran – trg verjame, da bo ameriška banka dvigovala dlje (Stournaras se za leto 2027 ni hotel zavezati). Zgodba torej drži, a je ena opora šibkejša, kot smo mislili. Prodajo še vedno čakamo samo ob vrnitvi v 1,0900–1,0926, ne na dnu.",
-   "znaki_obrata": [
-    {
-     "#": "O1",
-     "Znak": "Fundament: SR3 jun. 27 pod 4,50 % (trg neha verjeti v dvige 2027)",
-     "Stanje": "❌ ni",
-     "Kdaj/zakaj se je spremenil (vir, čas)": "4,74 % (Yahoo 3. 12. 13:34 UTC; 2. 12. 4,775 %)"
-    },
-    {
-     "#": "O1b",
-     "Znak": "Fundament: ECB nakaže dvige tudi v 2027 (EA obresti za 2027 rastejo)",
-     "Stanje": "⏳ spremljamo",
-     "Kdaj/zakaj se je spremenil (vir, čas)": "Stournaras 3. 12.: pot 2027 negotova – zaenkrat ne"
-    },
-    {
-     "#": "O2",
-     "Znak": "Fundament: NFP 4. 12. pod 0 ali dot plot 9. 12. brez dvigov 2027",
-     "Stanje": "⏳ čaka",
-     "Kdaj/zakaj se je spremenil (vir, čas)": "objavi 4. 12. 14:30 in 9. 12. 20:00"
-    },
-    {
-     "#": "O3",
-     "Znak": "Fundament: ECB jastrebja zaradi nafte (Brent trajno nad ≈100 USD)",
-     "Stanje": "❌ ni",
-     "Kdaj/zakaj se je spremenil (vir, čas)": "Brent 96,4 (Yahoo 2. 12. 12:05 UTC)"
-    },
-    {
-     "#": "O4",
-     "Znak": "Trg: DXY D1 pod 103,48 (prvo višje dno)",
-     "Stanje": "❌ ni",
-     "Kdaj/zakaj se je spremenil (vir, čas)": "DXY 104,78"
-    },
-    {
-     "#": "O5",
-     "Znak": "Tokovi: močno zapiranje kratkih EUR v COT",
-     "Stanje": "⏳ delno",
-     "Kdaj/zakaj se je spremenil (vir, čas)": "začetek pokrivanja (COT 24. 11., SA 2. 12.)"
-    },
-    {
-     "#": "O6",
-     "Znak": "Tehnika: 4H zaprtje nad 1,0935 (zgodnji), D1 zaprtje nad 1,1010 (potrditev)",
-     "Stanje": "❌ ni",
-     "Kdaj/zakaj se je spremenil (vir, čas)": "zadnja cena 1,0841"
-    }
-   ],
-   "cone": [
-    {
-     "Cona": "Glavna prodajna",
-     "Od–do": "1,0935–1,0990",
-     "Časovni okvir": "1H/4H",
-     "Vrsta": "supply",
-     "Zakaj tam (kdo tam stoji)": "9-dnevna konsolidacija 17.–27. 11., največ ujetih pozicij",
-     "Pomen za zgodbo": "rezerva, dosegljiva le ob golobjem šoku"
-    },
-    {
-     "Cona": "Plitva prodajna",
-     "Od–do": "1,0900–1,0926",
-     "Časovni okvir": "1H",
-     "Vrsta": "supply",
-     "Zakaj tam (kdo tam stoji)": "izvor padca 1. 12.; ujeti kupci zapirajo na nič",
-     "Pomen za zgodbo": "prva swing cona"
-    },
-    {
-     "Cona": "Prebito dno",
-     "Od–do": "1,0851",
-     "Časovni okvir": "D1/1H",
-     "Vrsta": "odpor (prej podpora)",
-     "Zakaj tam (kdo tam stoji)": "20-mesečno dno, prebito 2. 12. popoldne",
-     "Pomen za zgodbo": "retest od spodaj = možna prodaja v trendu"
-    },
-    {
-     "Cona": "Cilj 1",
-     "Od–do": "1,0806",
-     "Časovni okvir": "D1",
-     "Vrsta": "podpora",
-     "Zakaj tam (kdo tam stoji)": "dna marec 2025",
-     "Pomen za zgodbo": "prvi cilj"
-    },
-    {
-     "Cona": "Cilj 2",
-     "Od–do": "1,0744",
-     "Časovni okvir": "D1",
-     "Vrsta": "podpora",
-     "Zakaj tam (kdo tam stoji)": "dno 26. 3. 2025",
-     "Pomen za zgodbo": "drugi cilj"
-    }
-   ],
-   "md": "\nPosodobljeno: 2026-12-03 14:50 (SLO) · Posodobil: glavni Claude (sprotna ocena) · Zadnji podatki: 14:34 SLO (Twelve Data 1H 13:00 UTC, Yahoo SR3/DXY 13:34 UTC)\n\n## Za Dejana (po domače)\nPopravek naše slike: evropska centralna banka ni »mirna«. Trije njeni člani (Lane, Rehn, Stournaras) so v dveh dneh rekli, da je decembrski dvig obresti verjeten, in po poročanju trga je ta dvig že vračunan. Evro je kljub temu danes padel na novo dno 1,0812. To je pomemben znak: ko valuta pade kljub jastrebjim besedam lastne centralne banke, odloča druga stran – trg verjame, da bo ameriška banka dvigovala dlje (Stournaras se za leto 2027 ni hotel zavezati). Zgodba torej drži, a je ena opora šibkejša, kot smo mislili. Prodajo še vedno čakamo samo ob vrnitvi v 1,0900–1,0926, ne na dnu.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH |\n| Faza | ZGODBA DRŽI |\n| Swing ideja | 👀 WATCHLIST (K1 v watchlist/ACTIVE.md) |\n| Zaupanje | NIZKA–SREDNJA – fundament jasen, cena pa raztegnjena (šest dni padca brez odboja) |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO:** trg pričakuje daljši cikel dvigov Feda: SOFR jun. 2027 implicira 4,775 % (Yahoo SR3, 2. 12. 16:08 UTC), kar je nad vrhom 13. 11. (4,77 %). JOLTS in ISM 1. 12. sta bila močna; ADP 2. 12. 76 tis. (pričakovano ≈80 tis., Investing/CNBC 2. 12. 14:16–16:25 SLO) ni spremenil slike.\n- **DEJSTVO:** inflacija v evrskem območju pod pričakovanji (HICP 1. 12.).\n- **DEJSTVO (popravek 3. 12.):** ECB ni mirna – Lane podpira dvig, »vrh inflacije še pride« (Reuters prek Yahoo, 2. 12. 17:09 UTC); Rehn: ECB lahko sklene, da je decembrski dvig upravičen (Bloomberg, 3. 12. 07:45 UTC); Stournaras: decembrski dvig zelo verjeten, pot 2027 negotova (Bloomberg/FXStreet, 3. 12. 09:57 UTC). **INTERPRETACIJA (en vir, TMGM/FXStreet 2. 12. 23:07 UTC):** dvig ECB 17. 12. je že vračunan. ❓ EA obresti (€STR, EA 2Y) danes niso dostopne – vračunanosti ne moremo preveriti sami.\n- **INTERPRETACIJA:** obrestna razlika se širi v korist USD, kapital gre v dolarske donose. DXY 104,78 je na 21-mesečnem vrhu (Yahoo, 2. 12.).\n- **Kaj je vračunano:** veliko. SR3 jun. 27 je že na vrhu, zato za nadaljnji padec EUR potrebujemo še močnejše ameriške podatke ali jastrebji dot plot 9. 12.\n- **HIPOTEZA:** COT kaže začetek zapiranja kratkih EUR (SA 2. 12., COT 24. 11.), kar bi lahko sprožilo oster odboj.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz (podatek, vir, čas) |\n|---|---|---|---|\n| P1 | Trg vračunava daljši cikel Feda | ✅ | SR3 jun. 27 4,775 % (Yahoo 2. 12. 16:08 UTC) |\n| P2 | ECB dvigne decembra, a ne obljublja nadaljevanja (Fed dlje kot ECB) | ⚠️ šibkejši | 3 člani ECB za dvig 17. 12. (2.–3. 12.); Stournaras brez zaveze za 2027; EA obresti ❓ |\n| P3 | Dolar močan na široko | ✅ | DXY 105,00, blizu 21-mesečnega vrha 105,09 (Yahoo 3. 12. 13:00 UTC) |\n| P4 | Cena potrjuje: nova dna | ✅ | EURUSD dno 1,0812, zadnja 1,0819 (Twelve Data 1H 3. 12. 09:00/13:00 UTC) – pade kljub jastrebji ECB |\n| P5 | Ameriški trg dela ostaja trden | ⏳ | ADP 76 tis. ≈ pričakovanja; NFP 4. 12. |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil (vir, čas) |\n|---|---|---|---|\n| O1 | Fundament: SR3 jun. 27 pod 4,50 % (trg neha verjeti v dvige 2027) | ❌ ni | 4,74 % (Yahoo 3. 12. 13:34 UTC; 2. 12. 4,775 %) |\n| O1b | Fundament: ECB nakaže dvige tudi v 2027 (EA obresti za 2027 rastejo) | ⏳ spremljamo | Stournaras 3. 12.: pot 2027 negotova – zaenkrat ne |\n| O2 | Fundament: NFP 4. 12. pod 0 ali dot plot 9. 12. brez dvigov 2027 | ⏳ čaka | objavi 4. 12. 14:30 in 9. 12. 20:00 |\n| O3 | Fundament: ECB jastrebja zaradi nafte (Brent trajno nad ≈100 USD) | ❌ ni | Brent 96,4 (Yahoo 2. 12. 12:05 UTC) |\n| O4 | Trg: DXY D1 pod 103,48 (prvo višje dno) | ❌ ni | DXY 104,78 |\n| O5 | Tokovi: močno zapiranje kratkih EUR v COT | ⏳ delno | začetek pokrivanja (COT 24. 11., SA 2. 12.) |\n| O6 | Tehnika: 4H zaprtje nad 1,0935 (zgodnji), D1 zaprtje nad 1,1010 (potrditev) | ❌ ni | zadnja cena 1,0841 |\n\nPravilo: obrat = vsaj en fundamentalni + en tržni (obresti/tokovi) + tehnični znak ✅. Samo tehnični znak = tehnični pullback, ne obrat.\n\n## Tehnične cone (technical-analyst, samo iz preverjenih cen v data/ohlc/)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam (kdo tam stoji) | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Glavna prodajna | 1,0935–1,0990 | 1H/4H | supply | 9-dnevna konsolidacija 17.–27. 11., največ ujetih pozicij | rezerva, dosegljiva le ob golobjem šoku |\n| Plitva prodajna | 1,0900–1,0926 | 1H | supply | izvor padca 1. 12.; ujeti kupci zapirajo na nič | prva swing cona |\n| Prebito dno | 1,0851 | D1/1H | odpor (prej podpora) | 20-mesečno dno, prebito 2. 12. popoldne | retest od spodaj = možna prodaja v trendu |\n| Cilj 1 | 1,0806 | D1 | podpora | dna marec 2025 | prvi cilj |\n| Cilj 2 | 1,0744 | D1 | podpora | dno 26. 3. 2025 | drugi cilj |\n- Kje bi čakali na swing vstop v smeri biasa: 1,0900–1,0926 (ali 1,0935–1,0990), s potrditvijo na 15M/1H (zavrnitev + nižji vrh + preboj manjšega dna).\n- Tehnična razveljavitev (ni sprememba biasa): 4H zaprtje nad 1,0935 za plitvo cono; D1 zaprtje nad 1,1010 za celotno projekcijo.\n- Kaj bi na grafu potrdilo obrat: D1 višje dno nad 1,0841 in zaprtje nad 1,1010.\n- Graf: `watchlist/teze/grafi/EURUSD.svg`.\n\n## Kaj čakamo (naslednji katalizatorji z urami SLO)\n- 3. 12. 16:00 ISM storitve · 4. 12. 14:30 NFP · 9. 12. 20:00 FOMC (dot plot) · 10. 12. 14:30 CPI · 17. 12. ECB.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-03 14:50 | P2 ✅ → ⚠️ (ECB ni mirna); nov O1b; P4 novo dno 1,0812 | Lane/Rehn/Stournaras za dvig 17. 12. (Reuters/Bloomberg 2.–3. 12.); EUR kljub temu pade (Twelve Data 13:00 UTC) | faza ZGODBA DRŽI; K1 👀 nespremenjen; poročilo `reports/fx/2026-12-03/sprememba-1450-EURUSD.md` |\n| 2026-12-02 17:30 | Prva sestavljanka; EURUSD prebil 20-mesečno dno 1,0851 → 1,0841 | ADP 76 tis. ≈ pričakovanja, DXY 104,78, SR3 jun. 27 4,775 % (Yahoo/Twelve Data 16:00 UTC) | zgodba drži; prodaja samo v coni višje, ne na dnu |\n",
-   "graf": "/forexai/_teze/EURUSD.svg"
-  },
-  {
-   "instrument": "AUDUSD",
-   "posodobljeno": "2026-12-02 17:30 (SLO)",
-   "bias": "BEARISH (izčrpan)",
-   "faza": "ZGODBA SLABI",
-   "ideja": "NI (K2 ⏸️ WAIT do RBA 8. 12.)",
-   "zaupanje": "NIZKA – fundament in cena se ne ujemata",
-   "po_domace": "Avstralski dolar bi po podatkih moral padati: gospodarstvo je raslo počasneje od pričakovanj, dolar je močan. A ne pade. Ko valuta ne reagira na slabe novice, to pogosto pomeni, da so prodajalci že vse prodali (na trgu je rekordno veliko stav proti AUD). Zato prodajne ideje zdaj ne predlagamo. Gledamo dvoje: ali AUD ob naslednjem slabem podatku spet pade pod 0,6600 (zgodba se vrne) ali pa ga RBA 8. 12. preseneti z ostrim tonom (možen obrat navzgor).",
-   "znaki_obrata": [
-    {
-     "#": "O1",
-     "Znak": "Fundament: jastrebja RBA 8. 12.",
-     "Stanje": "⏳ čaka",
-     "Kdaj/zakaj se je spremenil": "8. 12. ob 04:30 SLO (❓ točna ura v koledarju)"
-    },
-    {
-     "#": "O2",
-     "Znak": "Trg: baker in juan nadaljujeta rast",
-     "Stanje": "⏳ delno",
-     "Kdaj/zakaj se je spremenil": "baker 5,61 (2. 12.)"
-    },
-    {
-     "#": "O3",
-     "Znak": "Tokovi: COT pokažeta zapiranje rekordnih kratkih",
-     "Stanje": "❓",
-     "Kdaj/zakaj se je spremenil": "naslednji COT 5. 12. (stanje 1. 12.)"
-    },
-    {
-     "#": "O4",
-     "Znak": "Tehnika: D1 višji vrh nad 0,6650 in zaprtje nad njim",
-     "Stanje": "❌ ni",
-     "Kdaj/zakaj se je spremenil": "vrh 2. 12. 0,6650"
-    },
-    {
-     "#": "Vrnitev zgodbe",
-     "Znak": "1H zaprtje pod 0,6600 ob slabem podatku",
-     "Stanje": "❌ ni",
-     "Kdaj/zakaj se je spremenil": "dno 0,6605"
-    }
-   ],
-   "cone": [
-    {
-     "Cona": "Spodnja meja",
-     "Od–do": "0,6600–0,6605",
-     "Časovni okvir": "1H",
-     "Vrsta": "podpora",
-     "Zakaj tam": "dno po BDP, takoj odkupljeno",
-     "Pomen za zgodbo": "pod njo se zgodba BEARISH vrne"
-    },
-    {
-     "Cona": "Zgornja meja",
-     "Od–do": "0,6650",
-     "Časovni okvir": "1H/4H",
-     "Vrsta": "odpor",
-     "Zakaj tam": "vrh 2. 12.",
-     "Pomen za zgodbo": "nad njo se odpre možen obrat"
-    }
-   ],
-   "md": "\nPosodobljeno: 2026-12-02 17:30 (SLO) · Posodobil: glavni Claude (prva sestavljanka, iz jutranje analize 2. 12. + svež zajem) · Zadnji podatki: 17:00 SLO (Twelve Data 1H 16:00 UTC)\n\n## Za Dejana (po domače)\nAvstralski dolar bi po podatkih moral padati: gospodarstvo je raslo počasneje od pričakovanj, dolar je močan. A ne pade. Ko valuta ne reagira na slabe novice, to pogosto pomeni, da so prodajalci že vse prodali (na trgu je rekordno veliko stav proti AUD). Zato prodajne ideje zdaj ne predlagamo. Gledamo dvoje: ali AUD ob naslednjem slabem podatku spet pade pod 0,6600 (zgodba se vrne) ali pa ga RBA 8. 12. preseneti z ostrim tonom (možen obrat navzgor).\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (izčrpan) |\n| Faza | ZGODBA SLABI |\n| Swing ideja | NI (K2 ⏸️ WAIT do RBA 8. 12.) |\n| Zaupanje | NIZKA – fundament in cena se ne ujemata |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO:** BDP Q3 0,3 % proti 0,5 % konsenza (2. 12.); AUDUSD je po objavi padel na 0,6605 in v dveh urah vse vrnil (FA 2. 12.). Zaprtje dneva v teku: 0,6638 (Twelve Data 16:00 UTC).\n- **DEJSTVO:** COT: špekulanti neto kratko AUD −184,8 tis., najnižje od začetka serije jan. 2025 (CFTC 24. 11.).\n- **DEJSTVO:** baker 5,61 USD (Yahoo 2. 12.), +2 % 1. 12.\n- **HIPOTEZA:** prodajalci so izčrpani; baker in juan dajeta AUD oporo. Tveganje pokrivanja kratkih.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz |\n|---|---|---|---|\n| P1 | Šibkejša domača rast → mehkejša RBA | ✅ | BDP 0,3 % (2. 12.) |\n| P2 | Močan USD (Fed) | ✅ | DXY 104,78 |\n| P3 | Cena sledi slabim podatkom | ❌ | AUD dva dni zapored ne pade ob slabih novicah |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača navzgor)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil |\n|---|---|---|---|\n| O1 | Fundament: jastrebja RBA 8. 12. | ⏳ čaka | 8. 12. ob 04:30 SLO (❓ točna ura v koledarju) |\n| O2 | Trg: baker in juan nadaljujeta rast | ⏳ delno | baker 5,61 (2. 12.) |\n| O3 | Tokovi: COT pokažeta zapiranje rekordnih kratkih | ❓ | naslednji COT 5. 12. (stanje 1. 12.) |\n| O4 | Tehnika: D1 višji vrh nad 0,6650 in zaprtje nad njim | ❌ ni | vrh 2. 12. 0,6650 |\n| Vrnitev zgodbe | 1H zaprtje pod 0,6600 ob slabem podatku | ❌ ni | dno 0,6605 |\n\nPravilo: obrat = vsaj en fundamentalni + en tržni + tehnični znak ✅.\n\n## Tehnične cone (iz preverjenih cen v data/ohlc/; podrobna TA še ni narejena)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Spodnja meja | 0,6600–0,6605 | 1H | podpora | dno po BDP, takoj odkupljeno | pod njo se zgodba BEARISH vrne |\n| Zgornja meja | 0,6650 | 1H/4H | odpor | vrh 2. 12. | nad njo se odpre možen obrat |\n- Kje bi čakali na swing vstop: zaenkrat ne – ⏸️. Cone za vstop pripravi technical-analyst, ko se faza razjasni.\n- Graf: `watchlist/teze/grafi/AUDUSD.svg`.\n\n## Kaj čakamo\n- 3. 12. 01:30 trgovinska bilanca AU · 4. 12. 14:30 NFP · 8. 12. RBA.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-02 17:30 | Prva sestavljanka; faza ZGODBA SLABI | AUD ne pade ob slabem BDP in močnem USD; COT rekordno kratko (FA/SA 2. 12.) | K2 ⏸️ do RBA 8. 12. |\n",
-   "graf": "/forexai/_teze/AUDUSD.svg"
-  },
-  {
-   "instrument": "USDJPY",
-   "posodobljeno": "2026-12-02 17:30 (SLO)",
-   "bias": "NEJASNO (fundament za USD gor, tveganje posredovanja)",
-   "faza": "NI ZGODBE",
-   "ideja": "NI (⏸️ WAIT)",
-   "zaupanje": "NIZKA – asimetrija v obe smeri",
-   "po_domace": "Jen je najšibkejša valuta: ameriške obresti so precej višje od japonskih, Japonska pa uvaža drago nafto. Dolar proti jenu je zato nad 160, kjer je japonsko ministrstvo za finance že večkrat posredovalo (aprila 2026). Danes je ministrica spet zagrozila z »odločnim ukrepanjem«. Smer je torej navzgor, a lahko jen kadarkoli nenadoma poskoči za več jenov. Zato tu ne iščemo idej, dokler ne vemo, ali bo ministrstvo ukrepalo ali bo Japonska centralna banka 18. 12. dvignila obresti.",
-   "znaki_obrata": [
-    {
-     "#": "O1",
-     "Znak": "Fundament: intervencija MoF ali dvig BoJ 18. 12.",
-     "Stanje": "⏳ čaka",
-     "Kdaj/zakaj": "BoJ 18. 12."
-    },
-    {
-     "#": "O2",
-     "Znak": "Trg: padec AI delnic in ameriških donosov",
-     "Stanje": "⏳ možno",
-     "Kdaj/zakaj": "Nvidia pred Senatom 3. 12. (SA 2. 12.)"
-    },
-    {
-     "#": "O3",
-     "Znak": "Tehnika: hiter padec pod 160",
-     "Stanje": "❌ ni",
-     "Kdaj/zakaj": "160,90"
-    }
-   ],
-   "cone": [
-    {
-     "Cona": "Meja MoF",
-     "Od–do": "160,00",
-     "Časovni okvir": "D1",
-     "Vrsta": "psihološka/politična",
-     "Zakaj tam": "nad njo MoF stopnjuje opozorila",
-     "Pomen za zgodbo": "pod njo se pritisk zmanjša"
-    },
-    {
-     "Cona": "Vrh 2. 12.",
-     "Od–do": "161,48",
-     "Časovni okvir": "1H",
-     "Vrsta": "odpor",
-     "Zakaj tam": "najvišja cena dneva",
-     "Pomen za zgodbo": "preboj = nadaljevanje, a bliže posredovanju"
-    }
-   ],
-   "md": "\nPosodobljeno: 2026-12-02 17:30 (SLO) · Posodobil: glavni Claude (prva sestavljanka, iz jutranje analize 2. 12. + svež zajem) · Zadnji podatki: 17:00 SLO (Twelve Data 1H 16:00 UTC)\n\n## Za Dejana (po domače)\nJen je najšibkejša valuta: ameriške obresti so precej višje od japonskih, Japonska pa uvaža drago nafto. Dolar proti jenu je zato nad 160, kjer je japonsko ministrstvo za finance že večkrat posredovalo (aprila 2026). Danes je ministrica spet zagrozila z »odločnim ukrepanjem«. Smer je torej navzgor, a lahko jen kadarkoli nenadoma poskoči za več jenov. Zato tu ne iščemo idej, dokler ne vemo, ali bo ministrstvo ukrepalo ali bo Japonska centralna banka 18. 12. dvignila obresti.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | NEJASNO (fundament za USD gor, tveganje posredovanja) |\n| Faza | NI ZGODBE |\n| Swing ideja | NI (⏸️ WAIT) |\n| Zaupanje | NIZKA – asimetrija v obe smeri |\n\n## Zgodba\n- **DEJSTVO:** USDJPY 160,90 (Twelve Data 16:00 UTC 2. 12.), vrh dneva 161,48.\n- **DEJSTVO:** finančna ministrica Katayama 2. 12.: Japonska pripravljena na »odločno ukrepanje« (Reuters, SA 2. 12.).\n- **DEJSTVO:** 10Y JGB 2,715 % (+6 bt); večina ekonomistov v anketi Reuters pričakuje dvig BoJ na 1,5 % decembra.\n- **DEJSTVO:** špekulanti neto dolgo JPY +139,7 tis. (CFTC 24. 11.) – stavijo na posredovanje in so v izgubi.\n- **INTERPRETACIJA:** če MoF ne ukrepa, zapiranje dolgih JPY potisne USDJPY višje; če ukrepa, jen poskoči ostreje.\n\n## Kosi, ki zgodbo (USDJPY gor) podpirajo\n| # | Kos | Stanje | Dokaz |\n|---|---|---|---|\n| P1 | Obrestna razlika US–JP | ✅ | Fed dviguje, SR3 jun. 27 4,775 % |\n| P2 | Draga nafta slabša japonsko bilanco | ✅ | Brent 96,4 |\n| P3 | MoF ne ukrepa | ⏳ | samo besede (2. 12.) |\n\n## Znaki obrata (navzdol)\n| # | Znak | Stanje | Kdaj/zakaj |\n|---|---|---|---|\n| O1 | Fundament: intervencija MoF ali dvig BoJ 18. 12. | ⏳ čaka | BoJ 18. 12. |\n| O2 | Trg: padec AI delnic in ameriških donosov | ⏳ možno | Nvidia pred Senatom 3. 12. (SA 2. 12.) |\n| O3 | Tehnika: hiter padec pod 160 | ❌ ni | 160,90 |\n\n## Tehnične cone (iz preverjenih cen)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Meja MoF | 160,00 | D1 | psihološka/politična | nad njo MoF stopnjuje opozorila | pod njo se pritisk zmanjša |\n| Vrh 2. 12. | 161,48 | 1H | odpor | najvišja cena dneva | preboj = nadaljevanje, a bliže posredovanju |\n- Vstopov ne iščemo (⏸️).\n- Graf: `watchlist/teze/grafi/USDJPY.svg`.\n\n## Kaj čakamo\n- 4. 12. NFP · 9. 12. FOMC · 18. 12. BoJ · izjave MoF.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-02 17:30 | Prva sestavljanka; NI ZGODBE (⏸️) | nad 160, grožnja MoF 2. 12. (Reuters) | brez idej do MoF/BoJ |\n",
-   "graf": "/forexai/_teze/USDJPY.svg"
   }
  ],
  "spremembe": {
   "sestavljanke": [
+   {
+    "cas": "2026-12-04 11:17",
+    "instrument": "EURUSD",
+    "kaj": "Cilj 1,0806 dosežen (dno 1,0799); nova realna cona 1,0835–1,0851; P2 ⚠️ → ✅ (razlika poti v korist USD kljub ECB); cilj 3 popravljen na 1,0734",
+    "zakaj": "Twelve Data 15M 4. 12. 01:45/09:00; obresti.json (US−EA 2Y +15,8 bp v 5 dneh); TA 4. 12.",
+    "vpliv": "faza ZGODBA DRŽI; K1 👀 z novo cono, vstop praviloma po Fedu; poročilo `reports/fx/2026-12-04/`"
+   },
+   {
+    "cas": "2026-12-04 11:17",
+    "instrument": "AUDUSD",
+    "kaj": "Faza ZGODBA SLABI → ZGODBA DRŽI; P3 ❌ → ✅; dnevni bias NEJASNO → BEARISH; nove cone 0,6580–0,6591 (NY) in 0,6600–0,6612 (swing)",
+    "zakaj": "1H zaprtje 0,6559 (Twelve Data 10:00 SLO) ob risk-offu (Nikkei −2,7 %, baker −1,7 %)",
+    "vpliv": "K2 ⏸️ → 💡 (swing po RBA); NY intraday zavrnjen (IA: cilj na ceni, premalo prostora ob NFP); poročilo `reports/fx/2026-12-04/`"
+   },
+   {
+    "cas": "2026-12-04 11:17",
+    "instrument": "USDJPY",
+    "kaj": "O1 verjetnost raste (ameriško soglasje); P2 slabi (nafta dol); nove ravni 162,0–162,85, 160,19–160,50, 158,42",
+    "zakaj": "Katayama–Bessent 3. 12. (FXStreet/Reuters); Brent 90,9",
+    "vpliv": "⏸️ ostaja; poročilo `reports/fx/2026-12-04/`"
+   },
+   {
+    "cas": "2026-12-04 11:17",
+    "instrument": "XAUUSD",
+    "kaj": "Povratek pod 3.685 (−3,2 %, 3.640); O4 ✅ → ❌; P3 ❌ → ⏳; diagnoza (3) likvidacija; nove cone 3.726–3.753, 3.571–3.589, 3.504–3.516",
+    "zakaj": "Twelve Data 4. 12.; padec skupaj s srebrom, bakrom, bitcoinom, Nikkeijem ob DXY↑; SOFR ≈ nespremenjen (SA/FA 4. 12.)",
+    "vpliv": "faza ZGODBA SLABI; ⏸️ ostaja; poročilo `reports/fx/2026-12-04/`"
+   },
    {
     "cas": "2026-12-03 14:50",
     "instrument": "EURUSD",
@@ -4246,6 +4482,20 @@
    ]
   },
   {
+   "cas_slo": "2026-12-04 10:51",
+   "vir": "cnbc",
+   "naslov": "Treasury yields move lower as investors await jobs data",
+   "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "trg_dela",
+    "banke_kredit"
+   ]
+  },
+  {
    "cas_slo": "2026-12-04 10:27",
    "vir": "fxstreet",
    "naslov": "Canadian Dollar: Upside risks against US Dollar on rate decisions - TD Securities",
@@ -4345,6 +4595,19 @@
     "EUR"
    ],
    "teme": []
+  },
+  {
+   "cas_slo": "2026-12-04 09:34",
+   "vir": "google_cb",
+   "naslov": "Gold Is 35% Off Its Peak: Why the Fed’s December Hike Could Mark the Bottom - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXAyMDZFLTFEWXVndWRWZklhSDE0bUdkanEtUHo2R3ZFdmlncFNSWTR5X1VSdUlOdUk1UGw2cUE1SkVLZ3VOc0FDQjZremt4Zno4RnB2b01CMGo3dXc2QUg2azNfZVNLaXFZWG0wRWRsQUp1d19pQTZwR1k4M2FOV0t2bTlLNHdqNEoxem5YOURQeVdwZnNaX1U5bE1Kc1ZyZmpYdWE0eTNuellwSklKdnh6Skk0V3lv?oc=5",
+   "valute": [
+    "USD",
+    "XAU"
+   ],
+   "teme": [
+    "obresti"
+   ]
   },
   {
    "cas_slo": "2026-12-04 09:30",
@@ -4696,30 +4959,6 @@
     "obresti",
     "trg_dela",
     "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-04 03:27",
-   "vir": "google_cb",
-   "naslov": "Dollar heads for sixth weekly gain as bets on Fed tightening grow - The Olympian",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qRkp1cld0a1hKcjFHb2J5TWh5NTNqTDhWWWRwazdLOVViN2pTR09TQThZamY0MEp3YWxnUHRIRzFUTE9pQ0x3Z3lzNExXOGxma000cm5PNExuOC1DbmtzWVhwa3I4eVluc002aXBsM2I?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-04 03:27",
-   "vir": "google_cb",
-   "naslov": "Dollar heads for sixth weekly gain as bets on Fed tightening grow - Miami Herald",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iQ0IxRW81WG5GaVdWRHF2dHJwLWhuT3FuemJvaVlvYTFTVGItcVd0QUkyU1k3Z3ltMlpXelBjUzIxRXpZRXUtZ2IxRGhLNEFnOWJwcXN5dE41eFhEOHNlSGRLMjljSUVWQ3V0bFFGVU4?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
    ]
   }
  ]

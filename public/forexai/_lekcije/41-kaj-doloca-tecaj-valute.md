@@ -53,6 +53,10 @@ Tečaj ne odraža današnjih obresti, ampak **pričakovane**. Če vsi vedo, da b
 - Spremljaj razliko v dvoletnih donosih (npr. ZDA minus Nemčija) – naša ekipa jo meri vsak dan (obresti.json).
 - Zlato je »valuta brez centralne banke«: njegovo ceno v USD določajo predvsem realne obresti in dolar (lekcija 52).
 
+### Danes na trgu
+
+Ta teden lepo pokaže, da tečaj premikajo pričakovanja in tokovi kapitala, ne posamezne novice. Evropska centralna banka je v treh dneh trikrat nakazala decembrski dvig obresti, evro pa je 4. 12. kljub temu padel na 1,0799, najnižje po približno 20 mesecih. Razlog je razlika: ameriški 2-letni donos je v petih dneh zrasel za 25 bazičnih točk na 4,86 %, razlika med ameriškim in evrskim 2-letnim donosom pa se je razširila za 15,8 bazične točke, na 1,77 odstotne točke (2. 12.). Kapital gre tja, kjer se donos dviguje hitreje, zato se je dolar okrepil. Ameriške prve prijave za brezposelnost 181 tisoč (3. 12.) so potrdile, da trg pričakuje dvig ameriških obresti 9. 12. in še enega v začetku leta 2027. Tečaj se je premaknil, ker so se ta pričakovanja potrdila in razlika še povečala, ne zaradi same objave. Hkrati vidiš tudi kratkoročni del razlage: bitcoin je 3. 12. padel za približno 10 %, zlato pa je istega dne zraslo za 2,7 % in naslednje jutro izgubilo 3,2 %. Tak premik je posledica pozicioniranja in prisilnih prodaj, ne spremembe obresti. Dolar je danes ob indeksu strahu VIX 21 hkrati obrestna stava in zatočišče, zato DXY 105,2 stoji na 21-mesečnem vrhu. Domača naloga zgoraj ima danes jasen odgovor: razlika v 2-letnih donosih se je širila, EURUSD pa je padal.
+
 ### Najpogostejše napake začetnikov
 
 - Mislil, da je tečaj odvisen od trgovinske bilance kratkoročno – kapitalski tokovi so veliko večji.
