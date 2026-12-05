@@ -57,6 +57,11 @@ Zlato nima obresti. Ko realne obresti v ZDA rastejo, se »izgubljeni donos« pri
 - Če tečaj in razlika ne gresta skupaj, bodi previden – zgodba je drugje.
 - Pri intraday idejah v smeri biasa: če se razlika med dnevom premika v smeri tvoje ideje, je to dodatna potrditev.
 
+### Danes na trgu
+*(sobota 5. 12. 2026 – pretekli teden 30. 11.–4. 12.)*
+
+Ta teden je bil skoraj šolski primer te lekcije. Razlika med ameriškim in evrskim 2-letnim donosom se je v petih dneh razširila za ≈17,5 bazične točke na ≈1,82 odstotne točke (US Treasury in krivulja ECB, podatek 3. 12., evrski del je približek), evro pa je v tednu izgubil 0,96 % in v petek dosegel 1,0790, najnižje po 20 mesecih (Twelve Data). Pomembno: ECB je ta teden zvenela jastrebje (Lane, Nagel), a ameriška pričakovanja so rasla hitreje – za tečaj šteje sprememba razlike, ne to, ali ena banka dviguje. V petek je ameriški trg dela presenetil z −6 tisoč delovnimi mesti (pričakovano +90 tisoč): pričakovana ameriška obrestna mera za junij 2027 je padla z ≈4,80 % na ≈4,73 % (terminske SOFR, Yahoo), razlika se je zožila in evro je skočil do 1,0857. Odboj je bil majhen, ker dvig Feda 9. 12. ostaja skoraj v celoti vračunan – razlika se je premaknila le malo, zato tudi tečaj le malo. Drugi primer je zlato: realni 10-letni donos je v tednu zrasel za ≈22 bazičnih točk (na 2,95 %, 3. 12.), zlato pa je teden končalo +3,55 % pri 3.784 USD. Ko cena in obresti ne gredo skupaj, velja pravilo iz zgornjega razdelka: zgodba je drugje (pozicije, tokovi, strah na trgih) – in tedaj obrestna razlika sama ni dovolj za napoved.
+
 ### Najpogostejše napake začetnikov
 
 - Gledanje samo ravni obrestne mere centralne banke namesto pričakovanj.
