@@ -49,6 +49,15 @@ Ko jen preveč oslabi (uvoz energije postane predrag), japonsko finančno minist
 - JPY je v risk-off pogosto **najmočnejša** valuta – tudi zaradi carry razdiranja.
 - Zlato ob takih šokih lahko sprva pade (prodaja za pokritje izgub), nato si opomore.
 
+### Danes na trgu
+*(nedelja 6. 12. 2026, ob tedenskem obetu; cene s petkovega zaprtja, Twelve Data in Yahoo)*
+
+Japonska tiskovna agencija Kyodo je v soboto zjutraj poročala, da je japonska centralna banka vladi sporočila, da bo obresti z 1,25 % dvignila na 1,50 %. Seja bo 17. in 18. decembra. Po Kyodu je dvig »vse bolj namenjen obrambi jena«. To je govorica iz anonimnih virov, ne uradna odločitev, a zelo verodostojna. Pomembno je, da je trg dvig že prej pričakoval (približno 85 % verjetnost), zato novica sama ni velik šok. Pomembnejši je motiv: centralna banka, ki dviguje zato, da brani valuto, pošilja signal vsakomur, ki si v jenu izposoja za carry trade.
+
+Poglej, kako različno je jen stal ob petkovem zaprtju. Proti dolarju je šibek (USDJPY 160,68, blizu cone 162–163, kjer je posredovanje najbolj verjetno). Proti drugim valutam pa je že močan: CHFJPY je pri 188,61, na enoletnem dnu, NZDJPY pri 86,48 je tudi na enoletnem dnu, EURJPY pri 174,01 pa le 0,5 % nad njim. To ni naključje. Fed v sredo prav tako dvigne obresti, zato razlika med ameriškimi in japonskimi obrestmi ostane okoli 2,75 odstotne točke in carry proti dolarju še vedno »plača«. Proti franku (švicarska centralna banka je na 0 %) ali novozelandskemu dolarju (šibko gospodarstvo) pa ni tako.
+
+Danes imamo tri od štirih sestavin avgusta 2024: dvig BoJ, šibek ameriški NFP (−6 tisoč) in strah na delnicah (Nasdaq 100 v petek −2,6 %, VIX 21,7, bitcoin v tednu −24,6 %). Manjka četrta, najpomembnejša: ameriška centralna banka ne znižuje, ampak dviguje. Zato carry proti dolarju za zdaj drži. Kako bi spoznal, da se začne razdirati: VIX nad 25, ameriški 2-letni donos pada skupaj z jenom, ki se krepi, in AUDJPY zapre dan pod 103,92 (enoletno dno). Pozicije že nakazujejo smer: špekulanti so dolge stave na jen zmanjšali s 139,7 na 90,6 tisoč pogodb, vzvodni skladi pa so spet kratki na jen (−25,5 tisoč; CFTC, stanje 1. 12.). Če se carry začne zapirati, bodo morali prav ti jen kupiti nazaj.
+
 ### Najpogostejše napake začetnikov
 
 - Kupovanje USDJPY samo zaradi pozitivnega swapa, brez zavedanja tveganja hitrega obrata.

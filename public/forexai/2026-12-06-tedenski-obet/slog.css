@@ -26,3 +26,10 @@ th{color:var(--mut);font-weight:600;font-size:12px;text-transform:uppercase;lett
 .opomba{color:var(--mut);font-size:13px;border-top:1px solid var(--line);margin-top:40px;padding-top:12px}
 nav a{color:var(--info);text-decoration:none;margin-right:14px;font-size:14px}
 @media (max-width:640px){.scen{grid-template-columns:1fr}h1{font-size:23px}body{font-size:15px}}
+.dej,.pri,.moje{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;padding:1px 6px;border-radius:3px;margin-right:6px;vertical-align:1px}
+.dej{background:#1d3b36;color:#4dd0b5}.pri{background:#2b3350;color:#8fb0ff}.moje{background:#3d2f1a;color:#ffb74d}
+.legenda-oznak{font-size:13px;color:var(--mut);margin:6px 0 18px}
+td.p{color:var(--up)}td.n{color:var(--dn)}
+a{color:#8fb0ff}
+.novo{border-left:3px solid var(--info);background:var(--panel);padding:10px 16px;border-radius:6px}
+.novo li{margin:3px 0}
