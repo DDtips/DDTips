@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-07 11:05",
+ "izvozeno": "2026-12-07 11:30",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-07",
@@ -1277,6 +1277,12 @@
  "razlozeno": [
   {
    "datum": "2026-12-07",
+   "tema": "Ponovljena objava ni nova informacija: EA BDP ima tri ocene za isto četrtletje, trg reagira na prvo, kasnejše le ob reviziji; gib pred objavo brez premika obresti (EURUSD +30 pipov ob 9:00) ni »odziv na podatek«, ampak tok/pozicioniranje (hipoteza)",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-07&p=1125-flash-ea-zaposlenost-bdp.html"
+  },
+  {
+   "datum": "2026-12-07",
    "tema": "Ko naslov ne premakne obresti, je naslov šum: politični pritisk (Trump »giant cut«) vrednoti dolgi konec in zlato, ne SOFR (glasovi odbora); vračunan dvig (BoJ) ne spremeni razlike obresti; geopolitika brez izpada dobave ne spremeni inflacijskih pričakovanj. Vrstni red preverbe: kratke obresti → dolgi konec/zlato → struktura. Izjema: gibanje, večje od obrestnega impulza (zlato −1,8 % ob +3 bp) = tokovi (hipoteza)",
    "raven": "2",
    "povezava": "/forex/analize?mapa=2026-12-07&p=fx-analyses.html"
@@ -1945,7 +1951,7 @@
   }
  ],
  "obresti": {
-  "zajeto_utc": "2026-12-07T07:14:15Z",
+  "zajeto_utc": "2026-12-07T10:30:03Z",
   "vrstice": [
    {
     "id": "us2y",
@@ -1986,6 +1992,46 @@
     "datum": "2026-12-03",
     "sprem_5d_bp": 1.1,
     "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "ea2y",
+    "opis": "EA AAA 2Y spot donos",
+    "vrednost": 3.044,
+    "datum": "2026-12-03",
+    "sprem_5d_bp": 1.3,
+    "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "ea_fwd1y",
+    "opis": "EA AAA terminska mera čez 1 leto (pot ECB)",
+    "vrednost": 3.151,
+    "datum": "2026-12-03",
+    "sprem_5d_bp": 1.2,
+    "kakovost": "PRIBLIŽEK"
+   },
+   {
+    "id": "estr",
+    "opis": "€STR (dnevna)",
+    "vrednost": 2.445,
+    "datum": "2026-12-04",
+    "sprem_5d_bp": 0.2,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us_ea_2y",
+    "opis": "Razlika 2Y US − EA AAA (gonilnik EURUSD)",
+    "vrednost": 1.816,
+    "datum": "2026-12-03",
+    "sprem_5d_bp": 17.5,
+    "kakovost": null
+   },
+   {
+    "id": "us_ea_fwd",
+    "opis": "US 2Y − EA terminska čez 1Y (razlika poti CB, PRIBLIŽEK)",
+    "vrednost": 1.709,
+    "datum": "2026-12-03",
+    "sprem_5d_bp": 16.5,
+    "kakovost": null
    }
   ]
  },
@@ -4172,6 +4218,10 @@
     {
      "datoteka": "fx-analyses.html",
      "naslov": "FX Analyses – 7. 12. 2026 (jutro)"
+    },
+    {
+     "datoteka": "1125-flash-ea-zaposlenost-bdp.html",
+     "naslov": "News Flash – EA zaposlenost in BDP Q3 (7. 12. 2026)"
     }
    ]
   },
@@ -5083,6 +5133,30 @@
  },
  "novice_pomembne": [
   {
+   "cas_slo": "2026-12-07 11:03",
+   "vir": "google_cb",
+   "naslov": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXo5SnQxbURxZlFyU05zZU5OektqRkJ4M3BORmJ3NklneWxCdmxSVjgtNFQyRXdKSlNYVkhXRXN5dDA1b2E4SzYzZjdSSUNGY29xMUtXekRSSmJQRHUtdlpIT1lwZm5jNFZKaG83VEhYVU4zZV9XaHdaRTM3SjliZjVORVN2aDlnREllUmpiMzg?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-07 11:03",
+   "vir": "google_cb",
+   "naslov": "Fed expected to raise rates in December with more hikes possibly ahead - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRTVMYS1qNzliT25DTUpORmEweXAtLUdCOU5abGFLU3o4LWRsblJ1VVVHam1Jc3lIZjlPUjVYOG9HWlFJdXo2cVk3U0p1SlBVc1REbVBKRG9aS3BFeDJ0NUZCbTlpR2Vxb0ktWHVuX19NeU40bmV0dFdHVGdqU0xudW93NkpDbEpxM0dOSC1aWFNZVUw0MmxlOXl5NkZtN3REZHo5dEJoM0M0dUp3?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
    "cas_slo": "2026-12-07 11:00",
    "vir": "investing_ekonomija",
    "naslov": "UBS sees earlier BoE rate hike, expects move in December",
@@ -5104,6 +5178,55 @@
    ],
    "teme": [
     "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-07 10:59",
+   "vir": "google_cb",
+   "naslov": "UBS sees earlier BoE rate hike, expects move in December - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1JjNVFJNEtkX0YyQ1l1SW1yRF9pRE50ZHF5ckVJenpzSERhemE2M080Wkhac3lpclY1aVdxVjhkaXlWWUowWDgzYVNyRlowMXUwQkkzTWhQOHVHMVBmUk9zcWlST1JpZXhtWkx2RGJ6Q2RwbXEyZUpRXzU1Y0dMZ0xEMkxna0VFdUFmbHVCWUlVSGRhaEFwSExoWjdXdXZSUExRdmI1aEI?oc=5",
+   "valute": [
+    "GBP"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-07 10:59",
+   "vir": "google_cb",
+   "naslov": "UBS sees earlier BoE rate hike, expects move in December - Euronext Markets: Real-time Stock Market Data | live",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHVjT1ltTFByOHRkWUstMWMzNXNBMmVycWpUcGZxTmNmbzJnMVNlNklPZ1F3NzY3YlRkTjkxb0JsSGJYRmU4SWU4emRwR05ycFZCUExLNjJPZmVTUkQ3aXp1bzFuNEEzNmhVbThQcmtIdXltXzNrR0N1T0JGeGJpaFFQcnFxWDhkcjhpVVhfdUxVSHV3TERPTG5XcXM?oc=5",
+   "valute": [
+    "GBP"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-07 10:59",
+   "vir": "google_cb",
+   "naslov": "UBS sees earlier BoE rate hike, expects move in December - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY1YwVGJPNGl1VXF6eFdidDdpN21GbndXX3VnTzR0YXlPclJWQmw4dFBMYm1UWVllSU5OZlNKTnNZSGJLODltSUttajJ3NVhjWEE2ODRxTE9wLU5aSGJrT2RkQV9vV1lSOWRVaEN4c1JIZFl0TzVyUzBId0Y3QkphOW5JNEVGYlpOblJEWGRoRUh3Q0F1N2loUFpIRXNQQ1BKU3pfRjZ5NW9RZ1VYVzRlaWdmMnlEMDBhemhlaTNHdWxhei1fOVpXX3hGRW1zQU9rd3M0TzQ0Mk1HbWprYzZMbkl1YTBBYmMzSG4w?oc=5",
+   "valute": [
+    "GBP"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-07 10:58",
+   "vir": "google_cb",
+   "naslov": "Bank of France chief sees possibility of another ECB rate hike this month - سانا",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGVDlldjdsTUlNQS1iR3oteE9hcHpuanFsdmJDVW1taEd3dzg1UkJQZjlseG5kcm5FSm9TSlluTWprR09yM25nTDRaMWI?oc=5",
+   "valute": [
+    "EUR"
+   ],
+   "teme": [
+    "obresti",
+    "banke_kredit"
    ]
   },
   {
@@ -5131,6 +5254,32 @@
    "teme": [
     "obresti",
     "inflacija",
+    "banke_kredit"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-07 10:53",
+   "vir": "google_cb",
+   "naslov": "UBS sees earlier BoE rate hike, expects move in December - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHVyTFBzYTdPOVhzNExNdTZ5ZTBueDdiOHdJVjRVdGs5QlVXTXNYYmJaWGVGNUJPSEFnLXgyQXBmUE9xT184eFFSWXJZbTh1YU5CRGlyYjhwckQ5ZWtCTUV4azN1cE5KdFc1ZzI1U25HMzBYMWxFaHFwSlgydlFOWXZTOEN2bzNUQmo1dHhHZDdUcmFKU0NZSlZxQzc3dFExeTJhU2dxcEFXZlZfcmxyWmdMRnJaNnc2YWxmWVVCelJSWnM?oc=5",
+   "valute": [
+    "GBP"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-07 10:36",
+   "vir": "fxstreet",
+   "naslov": "New Zealand Dollar: RBNZ tightening seen as dovish cycle – BBH",
+   "link": "https://www.fxstreet.com/news/new-zealand-dollar-rbnz-tightening-seen-as-dovish-cycle-bbh-202612070936",
+   "valute": [
+    "NZD",
+    "USD"
+   ],
+   "teme": [
+    "obresti",
     "banke_kredit"
    ]
   },
@@ -5320,6 +5469,20 @@
    ]
   },
   {
+   "cas_slo": "2026-12-07 09:00",
+   "vir": "google_cb",
+   "naslov": "Gold price forecast ahead of Fed interest rate decision and US inflation data - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNjY1SFkzSFg3VnduZlkyT1c1Y09TRFM3MF9Hcm9fbXc2OUV3ZGFGX1JuWXlZQWN2TzN4SklxQVNZYXgwTnM0QzhrUXVNN2ZiOVQ4UUJ6Y3o1dVYyaEt6Y3Z4M3JidHYyWlVfMDBGWUt0MVVvampPeXBaeGJlUUN4ZWRnSFM5ZDhpdWkxeHJYUDdvQnJYT2F1UnhuZXJvNm9MYzduRmVLS1F6S0c5OUNuNWVHbkZPZVA5cjJGQXJaQ2NHR0xKVENyazJUMnN2Mk0?oc=5",
+   "valute": [
+    "USD",
+    "XAU"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija"
+   ]
+  },
+  {
    "cas_slo": "2026-12-07 08:56",
    "vir": "google_cb",
    "naslov": "Economic Week Ahead: Fed Decision, CPI and 7 Central Bank Meetings in Focus - Investing.com",
@@ -5464,118 +5627,6 @@
    ],
    "teme": [
     "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-07 08:05",
-   "vir": "google_cb",
-   "naslov": "Central Bank Week – Fed Hike Looms as Bitcoin Sinks Below US$50K - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGhYb2JLRDVacU9QdUhlNjRjaU5mcm9NQTM1MEpScVRDOERjaml3ckgxeEo4Vm1PTFl6bWtIS2xmYi1La2dha3lHalVFMXN6eWQzMFBCVklMQk53bnZHbzVuWXg5Z18xcnlfeTdqbVRWcjZNRzlrUDVPeWpOWUZtMzJOcFZpMW9PZU92WmM1YVctMlJGVldSRTJONnhrRXhveENSLWxlR1J6bjlPdFRXSEp3?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-07 08:02",
-   "vir": "google_cb",
-   "naslov": "Bitcoin Faces Fed Rate Decision and CPI Data After Brutal Week for Crypto - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjUzTjJCMEtCNVZNZXUzQjU4MkF5WXJ4eGE1NzNYOXFBVE43X09GRkpfMlhPVXptcTJHS3g2alZZMk9MdHpONTdJM2R3d0hoOF9PN0VEV0wyc25leE1oblVtTWRqRWdwTFBfUklFeThYMHRZMDVFLWtGM1RCMm1LZkZ1NVQ5YTYtajlrM1BhVklPeXl1X1plaHhXS2dxWG5vWVE?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-07 08:02",
-   "vir": "google_cb",
-   "naslov": "EUR/USD trades at 1.0820 near 20-month low as Fed hike bets lift the dollar - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnNfZlh6Mzd2VjJMMk8xbkdkb1JQNmlsajZVbUtpNDg5TFhJLVl4OFpVc3FGV2owSkVnVHFaM1plMDRKVTAzR3hWUDh1UFRNY3RGc1dwNmswMWZNdDQ5OHZRYW9GZWJMbVc3VmhrallNbjhpVHNSVkVtZVNvTFJvNHlsMVRBN2xhZ3RXX010dV8yVlpRb1hMQlEwWGxqQnVkelpreQ?oc=5",
-   "valute": [
-    "EUR",
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-07 08:01",
-   "vir": "fxstreet",
-   "naslov": "-3.1%: Germany’s Factory Orders unexpectedly fall in October, missed 1.0% estimates",
-   "link": "https://www.fxstreet.com/news/31-germanys-factory-orders-unexpectedly-fall-in-october-missed-10-estimates-202612070701",
-   "valute": [
-    "EUR"
-   ],
-   "teme": []
-  },
-  {
-   "cas_slo": "2026-12-07 07:55",
-   "vir": "google_cb",
-   "naslov": "Goldman Sachs Expects Fed to Hike 25 Basis Points This Week; 2027 Dot Plot May Show Only One More Increase - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aajJnd3VWM2NBUjNOVUdHRVBKaDVDZUxlLU94WjdqUkhCc2VsLTN6SnA2YVllUmI2ODhYRFJoUTBWZHNGOUo5QTMwYy1FdFVmLUhvU2lXVFBlRXpZa0tZY0hISE53ZnFJN29ueVR5clZBN01oV3c?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-07 07:50",
-   "vir": "google_cb",
-   "naslov": "Sandisk Stock $102.46: After a 20% Week, Fed and CPI Next - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXQ3RUFMdERzRFYxazVwaXRCV0k5TmJ0OEZiRkU3czYzb3oyS0JVLVFBUWlraHItaWVKNmpEQTI4SWpUZVlmRHNPNmlxbTBRSzZjM3JuU1pJMWpmdVZmMmtOSnZSSnNXcUFDRXlCa09ROVRVUXF3TWhsQUhuS0pVVEVXSkJYX0xVMkFFdXhScjFFd2lXSmFhT1RRTkplWjBTWkVWVU93Q19EaFE?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-07 07:50",
-   "vir": "google_cb",
-   "naslov": "Fed FX playbook: A rate hike is priced in, but is the dollar rally running out of steam? - Saxo",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbjVURDJud1d6X1U2R3VSSjZpNjJWak91RU5VcWRYRjZZZHVPSWtFM3NWeFA1cTRBd1RyeVluRHNmamt4OTVhRzlfQ3RaNXVyYUdmU04tU1RabFZVVVFyREJFRUVIWHZ0dFU3enZ3TG1LR0lLenktaUo2bVdpVk5ETw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-07 07:49",
-   "vir": "google_cb",
-   "naslov": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSmdtU3VNbTNKNkJ3c0JYRUQ1WmhIUXhPQTJzZ2Fra2FUR0otQU14TmRsN3l3ckoybXFDcnQ2aENhWF8tZkZaejAtZEExaWdCeUJWTlVSLWZITFg2NzhmeWVlSDZiOVBsdWRWU0lKMDJJZjZCY3BIbENEYXdrSzdGUk05eDJjYndkaC1IdTVmZmVkY24tWWRTVGVmdmlaLW9KRDlQbUdoMWpJVmZndzZnNGNFT2N5aVlHamNnRFg3QVdpekRjLTY0cFB6ZkR1UXhscDdtYVZzNTJVOTFrZ19pYVFxZnN3LUVUdENkcGZjemF5RWxvUk84bFZRb1hYcDllR0kwaw?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "obresti",
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-07 07:49",
-   "vir": "google_cb",
-   "naslov": "Oracle Stock $97.52: Record CDS Into a Fed Hike Week - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmZ0aGw4eFJsa0FUVVg5bk9FaUhXcjFoQ3poRjRKa1RTbTVoZ0ZyVmxBODUxOFZPM1ZYSzRrZS1aNnR5MDBRYm9vZExGUEx3ektGam0tRDRiN09BTHBHWlVZYjhOcGdZYmVFUElUaDM0Z1hwbkZpVlFMUHR3MVIyR3FJd29jQ3J4T2FNWWxsVi0zR3l2amNXU3lhaw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
    ]
   }
  ]
