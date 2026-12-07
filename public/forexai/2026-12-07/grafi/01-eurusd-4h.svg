@@ -1,0 +1,325 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 804" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><marker id="a_sell" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef5350"/></marker><marker id="a_buy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#26a69a"/></marker><marker id="a_neutral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9598a1"/></marker><marker id="a_target" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff9800"/></marker><marker id="a_info" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b8cff"/></marker><marker id="a_pullback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffb74d"/></marker><marker id="a_obrat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ba68c8"/></marker><marker id="a_alternativni" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9598a1"/></marker></defs>
+<rect width="1200" height="804" fill="#131722"/>
+<line x1="12" y1="628.0" x2="1095" y2="628.0" stroke="#1e222d"/>
+<text x="1103" y="632.0" fill="#787b86" font-size="12">1,0731</text>
+<line x1="12" y1="558.3" x2="1095" y2="558.3" stroke="#1e222d"/>
+<text x="1103" y="562.3" fill="#787b86" font-size="12">1,0803</text>
+<line x1="12" y1="488.5" x2="1095" y2="488.5" stroke="#1e222d"/>
+<text x="1103" y="492.5" fill="#787b86" font-size="12">1,0875</text>
+<line x1="12" y1="418.7" x2="1095" y2="418.7" stroke="#1e222d"/>
+<text x="1103" y="422.7" fill="#787b86" font-size="12">1,0947</text>
+<line x1="12" y1="349.0" x2="1095" y2="349.0" stroke="#1e222d"/>
+<text x="1103" y="353.0" fill="#787b86" font-size="12">1,1018</text>
+<line x1="12" y1="279.3" x2="1095" y2="279.3" stroke="#1e222d"/>
+<text x="1103" y="283.3" fill="#787b86" font-size="12">1,1090</text>
+<line x1="12" y1="209.5" x2="1095" y2="209.5" stroke="#1e222d"/>
+<text x="1103" y="213.5" fill="#787b86" font-size="12">1,1162</text>
+<line x1="12" y1="139.7" x2="1095" y2="139.7" stroke="#1e222d"/>
+<text x="1103" y="143.7" fill="#787b86" font-size="12">1,1234</text>
+<line x1="12" y1="70.0" x2="1095" y2="70.0" stroke="#1e222d"/>
+<text x="1103" y="74.0" fill="#787b86" font-size="12">1,1306</text>
+<text x="16" y="28" fill="#d1d4dc" font-size="19" font-weight="700">EURUSD – azijska seja v ozkem razponu pod cono 1,0835–1,0851; prodaja šele po FOMC (prednostno ob odboju v 1,0900–1,0926)</text>
+<text x="16" y="50" fill="#787b86" font-size="13">EUR/USD · SPOT_FX · 4H · projekcija do 16. 12. 2026 · čas na osi: slovenski</text>
+<line x1="15.0" y1="70" x2="15.0" y2="628" stroke="#1e222d"/>
+<text x="15.0" y="645" fill="#787b86" font-size="12" text-anchor="middle">10. 11.</text>
+<line x1="123.3" y1="70" x2="123.3" y2="628" stroke="#1e222d"/>
+<text x="123.3" y="645" fill="#787b86" font-size="12" text-anchor="middle">13. 11.</text>
+<line x1="231.6" y1="70" x2="231.6" y2="628" stroke="#1e222d"/>
+<text x="231.6" y="645" fill="#787b86" font-size="12" text-anchor="middle">17. 11.</text>
+<line x1="339.9" y1="70" x2="339.9" y2="628" stroke="#1e222d"/>
+<text x="339.9" y="645" fill="#787b86" font-size="12" text-anchor="middle">20. 11.</text>
+<line x1="448.2" y1="70" x2="448.2" y2="628" stroke="#1e222d"/>
+<text x="448.2" y="645" fill="#787b86" font-size="12" text-anchor="middle">25. 11.</text>
+<line x1="556.5" y1="70" x2="556.5" y2="628" stroke="#1e222d"/>
+<text x="556.5" y="645" fill="#787b86" font-size="12" text-anchor="middle">30. 11.</text>
+<line x1="664.8" y1="70" x2="664.8" y2="628" stroke="#1e222d"/>
+<text x="664.8" y="645" fill="#787b86" font-size="12" text-anchor="middle">3. 12.</text>
+<line x1="773.1" y1="70" x2="773.1" y2="628" stroke="#1e222d"/>
+<text x="773.1" y="645" fill="#787b86" font-size="12" text-anchor="middle">8. 12.</text>
+<line x1="881.4" y1="70" x2="881.4" y2="628" stroke="#1e222d"/>
+<text x="881.4" y="645" fill="#787b86" font-size="12" text-anchor="middle">11. 12.</text>
+<line x1="989.7" y1="70" x2="989.7" y2="628" stroke="#1e222d"/>
+<text x="989.7" y="645" fill="#787b86" font-size="12" text-anchor="middle">16. 12.</text>
+<text x="554" y="373" fill="#fff" fill-opacity="0.05" font-size="76" font-weight="700" text-anchor="middle">EURUSD · 4H</text>
+<line x1="827.3" y1="70" x2="827.3" y2="628" stroke="#5b8cff" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<text x="830.3" y="622" fill="#8fb0ff" font-size="11" transform="rotate(-90 830.3 622)">FOMC</text>
+<line x1="857.3" y1="70" x2="857.3" y2="628" stroke="#5b8cff" stroke-opacity="0.55" stroke-dasharray="3 4"/>
+<text x="860.3" y="622" fill="#8fb0ff" font-size="11" transform="rotate(-90 860.3 622)">CPI</text>
+<rect x="198.5" y="376.5" width="896.5" height="53.4" fill="#ef5350" fill-opacity="0.13" stroke="#ef5350" stroke-width="1.2"/>
+<text x="1089.0" y="370.5" fill="#ef5350" font-size="13" font-weight="600" text-anchor="end">Rezerva – konsolidacija 17.–27. 11. · 1,0935–1,0990</text>
+<rect x="571.5" y="438.7" width="523.5" height="25.2" fill="#ef5350" fill-opacity="0.13" stroke="#ef5350" stroke-width="1.2"/>
+<text x="1089.0" y="432.7" fill="#ef5350" font-size="13" font-weight="600" text-anchor="end">Cona za FOMC odboj – izvor padca 1. 12. · 1,0900–1,0926</text>
+<rect x="631.7" y="511.5" width="463.3" height="15.5" fill="#ef5350" fill-opacity="0.13" stroke="#ef5350" stroke-width="1.2"/>
+<text x="1089.0" y="505.5" fill="#ef5350" font-size="13" font-weight="600" text-anchor="end">Realna cona – 4. 12. zavrnila NFP sunek · 1,0835–1,0851</text>
+<line x1="12" y1="496.9" x2="1095" y2="496.9" stroke="#9598a1" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="20" y="490.9" fill="#9598a1" font-size="13" font-weight="600">4H zaprtje nad = realna cona pade · 1,0866</text>
+<line x1="12" y1="542.5" x2="1095" y2="542.5" stroke="#5b8cff" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="20" y="536.5" fill="#5b8cff" font-size="13" font-weight="600">Manjše dno po NFP (7. 12. le rep, brez zaprtja pod) · 1,0819</text>
+<line x1="12" y1="570.3" x2="1095" y2="570.3" stroke="#ff9800" stroke-width="1.4"/>
+<text x="20" y="564.3" fill="#ff9800" font-size="13" font-weight="600">Cilj 1 – 20-mesečno dno 4. 12. · 1,0790</text>
+<line x1="12" y1="592.0" x2="1095" y2="592.0" stroke="#ff9800" stroke-width="1.4"/>
+<text x="20" y="586.0" fill="#ff9800" font-size="13" font-weight="600">Cilj 2 – dna 6.–7. 3. 2025 · 1,0768</text>
+<line x1="12" y1="357.1" x2="1095" y2="357.1" stroke="#e0e0e0" stroke-width="1.2" stroke-dasharray="2 3"/>
+<text x="20" y="351.1" fill="#e0e0e0" font-size="12">TEHNIČNA razveljavitev (D1 zaprtje nad vrhom konsolidacije – tehnično) · 1,1010</text>
+<polyline points="731.0,533.5 779.1,539.6 827.3,488.2 857.3,452.3" fill="none" stroke="#ffb74d" stroke-width="2.2" stroke-dasharray="2 5" marker-end="url(#a_pullback)"/>
+<polyline points="731.0,533.5 857.3,452.3 923.5,527.0 995.7,588.2" fill="none" stroke="#ef5350" stroke-width="2.6" marker-end="url(#a_sell)"/>
+<text x="989.7" y="604.2" fill="#ef5350" font-size="12" font-weight="600" text-anchor="end">do 16. 12.</text>
+<polyline points="731.0,533.5 827.3,556.1 887.4,595.0" fill="none" stroke="#9598a1" stroke-width="2.2" stroke-dasharray="8 6" marker-end="url(#a_alternativni)"/>
+<polyline points="731.0,533.5 827.3,488.2 887.4,405.7 995.7,337.7" fill="none" stroke="#ba68c8" stroke-width="2.8" stroke-dasharray="12 5" marker-end="url(#a_obrat)"/>
+<text x="989.7" y="328.7" fill="#ba68c8" font-size="12" font-weight="600" text-anchor="end">obrat</text>
+<line x1="15.0" y1="146.5" x2="15.0" y2="156.9" stroke="#26a69a"/>
+<rect x="13.1" y="149.8" width="3.7" height="1.4" fill="#26a69a"/>
+<line x1="21.0" y1="132.3" x2="21.0" y2="152.3" stroke="#26a69a"/>
+<rect x="19.2" y="132.3" width="3.7" height="17.8" fill="#26a69a"/>
+<line x1="27.0" y1="122.9" x2="27.0" y2="158.4" stroke="#ef5350"/>
+<rect x="25.2" y="132.4" width="3.7" height="22.2" fill="#ef5350"/>
+<line x1="33.1" y1="153.1" x2="33.1" y2="215.5" stroke="#ef5350"/>
+<rect x="31.2" y="155.0" width="3.7" height="55.5" fill="#ef5350"/>
+<line x1="39.1" y1="204.1" x2="39.1" y2="225.1" stroke="#26a69a"/>
+<rect x="37.2" y="204.2" width="3.7" height="6.6" fill="#26a69a"/>
+<line x1="45.1" y1="201.6" x2="45.1" y2="209.6" stroke="#26a69a"/>
+<rect x="43.2" y="202.6" width="3.7" height="1.8" fill="#26a69a"/>
+<line x1="51.1" y1="201.5" x2="51.1" y2="212.4" stroke="#ef5350"/>
+<rect x="49.2" y="202.8" width="3.7" height="5.7" fill="#ef5350"/>
+<line x1="57.1" y1="204.2" x2="57.1" y2="220.7" stroke="#ef5350"/>
+<rect x="55.3" y="209.2" width="3.7" height="5.3" fill="#ef5350"/>
+<line x1="63.1" y1="213.4" x2="63.1" y2="239.2" stroke="#ef5350"/>
+<rect x="61.3" y="214.8" width="3.7" height="19.3" fill="#ef5350"/>
+<line x1="69.2" y1="231.5" x2="69.2" y2="286.1" stroke="#ef5350"/>
+<rect x="67.3" y="234.6" width="3.7" height="38.9" fill="#ef5350"/>
+<line x1="75.2" y1="270.7" x2="75.2" y2="283.3" stroke="#ef5350"/>
+<rect x="73.3" y="273.0" width="3.7" height="3.2" fill="#ef5350"/>
+<line x1="81.2" y1="269.5" x2="81.2" y2="282.9" stroke="#26a69a"/>
+<rect x="79.3" y="274.3" width="3.7" height="2.1" fill="#26a69a"/>
+<line x1="87.2" y1="271.0" x2="87.2" y2="302.1" stroke="#ef5350"/>
+<rect x="85.3" y="274.6" width="3.7" height="19.8" fill="#ef5350"/>
+<line x1="93.2" y1="282.3" x2="93.2" y2="297.4" stroke="#26a69a"/>
+<rect x="91.4" y="283.0" width="3.7" height="12.1" fill="#26a69a"/>
+<line x1="99.2" y1="266.6" x2="99.2" y2="284.1" stroke="#26a69a"/>
+<rect x="97.4" y="277.2" width="3.7" height="6.2" fill="#26a69a"/>
+<line x1="105.3" y1="271.8" x2="105.3" y2="314.3" stroke="#ef5350"/>
+<rect x="103.4" y="277.9" width="3.7" height="24.4" fill="#ef5350"/>
+<line x1="111.3" y1="301.2" x2="111.3" y2="322.3" stroke="#ef5350"/>
+<rect x="109.4" y="302.7" width="3.7" height="10.2" fill="#ef5350"/>
+<line x1="117.3" y1="310.5" x2="117.3" y2="320.2" stroke="#ef5350"/>
+<rect x="115.4" y="313.1" width="3.7" height="4.3" fill="#ef5350"/>
+<line x1="123.3" y1="304.8" x2="123.3" y2="320.2" stroke="#26a69a"/>
+<rect x="121.4" y="305.6" width="3.7" height="12.0" fill="#26a69a"/>
+<line x1="129.3" y1="295.8" x2="129.3" y2="314.2" stroke="#ef5350"/>
+<rect x="127.5" y="306.2" width="3.7" height="2.3" fill="#ef5350"/>
+<line x1="135.3" y1="300.1" x2="135.3" y2="321.4" stroke="#ef5350"/>
+<rect x="133.5" y="309.0" width="3.7" height="4.4" fill="#ef5350"/>
+<line x1="141.4" y1="299.0" x2="141.4" y2="342.0" stroke="#ef5350"/>
+<rect x="139.5" y="313.5" width="3.7" height="28.2" fill="#ef5350"/>
+<line x1="147.4" y1="331.3" x2="147.4" y2="345.3" stroke="#ef5350"/>
+<rect x="145.5" y="341.0" width="3.7" height="1.8" fill="#ef5350"/>
+<line x1="153.4" y1="339.9" x2="153.4" y2="347.9" stroke="#ef5350"/>
+<rect x="151.5" y="343.0" width="3.7" height="1.1" fill="#ef5350"/>
+<line x1="159.4" y1="340.1" x2="159.4" y2="348.6" stroke="#ef5350"/>
+<rect x="157.5" y="342.3" width="3.7" height="1.0" fill="#ef5350"/>
+<line x1="165.4" y1="339.4" x2="165.4" y2="350.7" stroke="#ef5350"/>
+<rect x="163.6" y="342.8" width="3.7" height="6.8" fill="#ef5350"/>
+<line x1="171.4" y1="342.2" x2="171.4" y2="356.1" stroke="#26a69a"/>
+<rect x="169.6" y="349.7" width="3.7" height="1.0" fill="#26a69a"/>
+<line x1="177.5" y1="337.5" x2="177.5" y2="363.5" stroke="#ef5350"/>
+<rect x="175.6" y="349.7" width="3.7" height="7.2" fill="#ef5350"/>
+<line x1="183.5" y1="349.0" x2="183.5" y2="367.3" stroke="#ef5350"/>
+<rect x="181.6" y="356.8" width="3.7" height="5.5" fill="#ef5350"/>
+<line x1="189.5" y1="354.0" x2="189.5" y2="375.4" stroke="#ef5350"/>
+<rect x="187.6" y="361.3" width="3.7" height="1.3" fill="#ef5350"/>
+<line x1="195.5" y1="347.5" x2="195.5" y2="372.6" stroke="#ef5350"/>
+<rect x="193.6" y="362.7" width="3.7" height="4.6" fill="#ef5350"/>
+<line x1="201.5" y1="358.7" x2="201.5" y2="381.0" stroke="#26a69a"/>
+<rect x="199.7" y="360.4" width="3.7" height="7.0" fill="#26a69a"/>
+<line x1="207.5" y1="353.9" x2="207.5" y2="372.0" stroke="#ef5350"/>
+<rect x="205.7" y="360.2" width="3.7" height="10.4" fill="#ef5350"/>
+<line x1="213.6" y1="357.5" x2="213.6" y2="380.4" stroke="#ef5350"/>
+<rect x="211.7" y="370.7" width="3.7" height="8.9" fill="#ef5350"/>
+<line x1="219.6" y1="357.3" x2="219.6" y2="398.8" stroke="#26a69a"/>
+<rect x="217.7" y="363.3" width="3.7" height="14.4" fill="#26a69a"/>
+<line x1="225.6" y1="343.7" x2="225.6" y2="364.4" stroke="#26a69a"/>
+<rect x="223.7" y="357.7" width="3.7" height="5.0" fill="#26a69a"/>
+<line x1="231.6" y1="357.9" x2="231.6" y2="374.0" stroke="#ef5350"/>
+<rect x="229.7" y="357.9" width="3.7" height="15.3" fill="#ef5350"/>
+<line x1="237.6" y1="371.1" x2="237.6" y2="386.0" stroke="#ef5350"/>
+<rect x="235.8" y="372.8" width="3.7" height="1.7" fill="#ef5350"/>
+<line x1="243.6" y1="374.1" x2="243.6" y2="395.3" stroke="#ef5350"/>
+<rect x="241.8" y="374.7" width="3.7" height="17.6" fill="#ef5350"/>
+<line x1="249.7" y1="388.0" x2="249.7" y2="405.7" stroke="#ef5350"/>
+<rect x="247.8" y="392.5" width="3.7" height="11.4" fill="#ef5350"/>
+<line x1="255.7" y1="384.7" x2="255.7" y2="411.8" stroke="#26a69a"/>
+<rect x="253.8" y="397.2" width="3.7" height="6.5" fill="#26a69a"/>
+<line x1="261.7" y1="385.3" x2="261.7" y2="405.2" stroke="#ef5350"/>
+<rect x="259.8" y="397.7" width="3.7" height="3.0" fill="#ef5350"/>
+<line x1="267.7" y1="388.6" x2="267.7" y2="401.3" stroke="#26a69a"/>
+<rect x="265.8" y="393.9" width="3.7" height="7.4" fill="#26a69a"/>
+<line x1="273.7" y1="387.3" x2="273.7" y2="409.8" stroke="#ef5350"/>
+<rect x="271.9" y="394.1" width="3.7" height="13.3" fill="#ef5350"/>
+<line x1="279.7" y1="379.6" x2="279.7" y2="408.9" stroke="#26a69a"/>
+<rect x="277.9" y="384.9" width="3.7" height="22.8" fill="#26a69a"/>
+<line x1="285.8" y1="357.1" x2="285.8" y2="386.8" stroke="#26a69a"/>
+<rect x="283.9" y="372.6" width="3.7" height="11.4" fill="#26a69a"/>
+<line x1="291.8" y1="361.0" x2="291.8" y2="391.3" stroke="#ef5350"/>
+<rect x="289.9" y="372.6" width="3.7" height="10.6" fill="#ef5350"/>
+<line x1="297.8" y1="382.1" x2="297.8" y2="395.7" stroke="#ef5350"/>
+<rect x="295.9" y="382.1" width="3.7" height="10.0" fill="#ef5350"/>
+<line x1="303.8" y1="388.0" x2="303.8" y2="399.9" stroke="#ef5350"/>
+<rect x="301.9" y="392.6" width="3.7" height="6.0" fill="#ef5350"/>
+<line x1="309.8" y1="388.2" x2="309.8" y2="404.8" stroke="#26a69a"/>
+<rect x="308.0" y="389.5" width="3.7" height="8.6" fill="#26a69a"/>
+<line x1="315.8" y1="376.3" x2="315.8" y2="392.2" stroke="#26a69a"/>
+<rect x="314.0" y="382.3" width="3.7" height="7.5" fill="#26a69a"/>
+<line x1="321.9" y1="380.1" x2="321.9" y2="407.8" stroke="#ef5350"/>
+<rect x="320.0" y="381.9" width="3.7" height="25.2" fill="#ef5350"/>
+<line x1="327.9" y1="366.9" x2="327.9" y2="407.5" stroke="#26a69a"/>
+<rect x="326.0" y="383.5" width="3.7" height="23.5" fill="#26a69a"/>
+<line x1="333.9" y1="380.3" x2="333.9" y2="401.8" stroke="#ef5350"/>
+<rect x="332.0" y="382.6" width="3.7" height="13.7" fill="#ef5350"/>
+<line x1="339.9" y1="392.2" x2="339.9" y2="404.4" stroke="#26a69a"/>
+<rect x="338.0" y="394.7" width="3.7" height="2.2" fill="#26a69a"/>
+<line x1="345.9" y1="385.1" x2="345.9" y2="400.4" stroke="#ef5350"/>
+<rect x="344.1" y="391.8" width="3.7" height="1.0" fill="#ef5350"/>
+<line x1="351.9" y1="377.8" x2="351.9" y2="394.2" stroke="#26a69a"/>
+<rect x="350.1" y="384.1" width="3.7" height="8.6" fill="#26a69a"/>
+<line x1="358.0" y1="361.5" x2="358.0" y2="388.3" stroke="#26a69a"/>
+<rect x="356.1" y="368.9" width="3.7" height="15.1" fill="#26a69a"/>
+<line x1="364.0" y1="365.8" x2="364.0" y2="407.5" stroke="#ef5350"/>
+<rect x="362.1" y="369.2" width="3.7" height="36.7" fill="#ef5350"/>
+<line x1="370.0" y1="401.5" x2="370.0" y2="470.0" stroke="#ef5350"/>
+<rect x="368.1" y="406.2" width="3.7" height="63.0" fill="#ef5350"/>
+<line x1="376.0" y1="458.9" x2="376.0" y2="481.8" stroke="#26a69a"/>
+<rect x="374.1" y="460.3" width="3.7" height="8.6" fill="#26a69a"/>
+<line x1="382.0" y1="455.0" x2="382.0" y2="469.0" stroke="#26a69a"/>
+<rect x="380.2" y="456.0" width="3.7" height="5.3" fill="#26a69a"/>
+<line x1="388.0" y1="444.0" x2="388.0" y2="459.7" stroke="#26a69a"/>
+<rect x="386.2" y="452.8" width="3.7" height="4.0" fill="#26a69a"/>
+<line x1="394.1" y1="451.1" x2="394.1" y2="467.3" stroke="#ef5350"/>
+<rect x="392.2" y="453.0" width="3.7" height="5.1" fill="#ef5350"/>
+<line x1="400.1" y1="407.8" x2="400.1" y2="458.9" stroke="#26a69a"/>
+<rect x="398.2" y="408.0" width="3.7" height="50.5" fill="#26a69a"/>
+<line x1="406.1" y1="385.6" x2="406.1" y2="415.0" stroke="#26a69a"/>
+<rect x="404.2" y="394.9" width="3.7" height="13.6" fill="#26a69a"/>
+<line x1="412.1" y1="391.1" x2="412.1" y2="403.1" stroke="#ef5350"/>
+<rect x="410.2" y="395.5" width="3.7" height="4.7" fill="#ef5350"/>
+<line x1="418.1" y1="397.3" x2="418.1" y2="405.5" stroke="#ef5350"/>
+<rect x="416.3" y="400.5" width="3.7" height="2.8" fill="#ef5350"/>
+<line x1="424.1" y1="398.9" x2="424.1" y2="420.1" stroke="#ef5350"/>
+<rect x="422.3" y="403.5" width="3.7" height="15.8" fill="#ef5350"/>
+<line x1="430.2" y1="417.2" x2="430.2" y2="433.0" stroke="#ef5350"/>
+<rect x="428.3" y="419.8" width="3.7" height="9.6" fill="#ef5350"/>
+<line x1="436.2" y1="415.3" x2="436.2" y2="433.2" stroke="#26a69a"/>
+<rect x="434.3" y="425.0" width="3.7" height="4.0" fill="#26a69a"/>
+<line x1="442.2" y1="410.7" x2="442.2" y2="430.3" stroke="#26a69a"/>
+<rect x="440.3" y="416.8" width="3.7" height="8.5" fill="#26a69a"/>
+<line x1="448.2" y1="374.1" x2="448.2" y2="422.5" stroke="#26a69a"/>
+<rect x="446.3" y="386.4" width="3.7" height="31.3" fill="#26a69a"/>
+<line x1="454.2" y1="385.3" x2="454.2" y2="396.2" stroke="#ef5350"/>
+<rect x="452.4" y="386.4" width="3.7" height="9.3" fill="#ef5350"/>
+<line x1="460.2" y1="391.2" x2="460.2" y2="407.9" stroke="#ef5350"/>
+<rect x="458.4" y="396.0" width="3.7" height="8.9" fill="#ef5350"/>
+<line x1="466.3" y1="387.5" x2="466.3" y2="408.1" stroke="#26a69a"/>
+<rect x="464.4" y="392.5" width="3.7" height="13.0" fill="#26a69a"/>
+<line x1="472.3" y1="384.4" x2="472.3" y2="398.6" stroke="#ef5350"/>
+<rect x="470.4" y="392.1" width="3.7" height="6.1" fill="#ef5350"/>
+<line x1="478.3" y1="377.5" x2="478.3" y2="397.4" stroke="#26a69a"/>
+<rect x="476.4" y="391.3" width="3.7" height="6.1" fill="#26a69a"/>
+<line x1="484.3" y1="390.9" x2="484.3" y2="397.4" stroke="#ef5350"/>
+<rect x="482.4" y="391.5" width="3.7" height="2.1" fill="#ef5350"/>
+<line x1="490.3" y1="391.7" x2="490.3" y2="400.1" stroke="#ef5350"/>
+<rect x="488.5" y="394.0" width="3.7" height="1.5" fill="#ef5350"/>
+<line x1="496.3" y1="381.7" x2="496.3" y2="404.6" stroke="#26a69a"/>
+<rect x="494.5" y="389.8" width="3.7" height="5.8" fill="#26a69a"/>
+<line x1="502.4" y1="381.9" x2="502.4" y2="396.5" stroke="#ef5350"/>
+<rect x="500.5" y="389.8" width="3.7" height="1.0" fill="#ef5350"/>
+<line x1="508.4" y1="389.3" x2="508.4" y2="409.7" stroke="#ef5350"/>
+<rect x="506.5" y="389.7" width="3.7" height="9.9" fill="#ef5350"/>
+<line x1="514.4" y1="395.7" x2="514.4" y2="430.0" stroke="#ef5350"/>
+<rect x="512.5" y="400.1" width="3.7" height="25.0" fill="#ef5350"/>
+<line x1="520.4" y1="424.1" x2="520.4" y2="432.7" stroke="#ef5350"/>
+<rect x="518.5" y="425.7" width="3.7" height="3.9" fill="#ef5350"/>
+<line x1="526.4" y1="410.7" x2="526.4" y2="433.6" stroke="#26a69a"/>
+<rect x="524.6" y="422.2" width="3.7" height="7.8" fill="#26a69a"/>
+<line x1="532.4" y1="419.9" x2="532.4" y2="434.5" stroke="#ef5350"/>
+<rect x="530.6" y="426.1" width="3.7" height="5.2" fill="#ef5350"/>
+<line x1="538.5" y1="430.9" x2="538.5" y2="459.5" stroke="#ef5350"/>
+<rect x="536.6" y="431.6" width="3.7" height="14.8" fill="#ef5350"/>
+<line x1="544.5" y1="439.4" x2="544.5" y2="452.4" stroke="#ef5350"/>
+<rect x="542.6" y="447.2" width="3.7" height="2.4" fill="#ef5350"/>
+<line x1="550.5" y1="439.1" x2="550.5" y2="465.8" stroke="#ef5350"/>
+<rect x="548.6" y="450.3" width="3.7" height="7.0" fill="#ef5350"/>
+<line x1="556.5" y1="454.3" x2="556.5" y2="489.4" stroke="#ef5350"/>
+<rect x="554.6" y="456.7" width="3.7" height="29.3" fill="#ef5350"/>
+<line x1="562.5" y1="473.8" x2="562.5" y2="498.6" stroke="#26a69a"/>
+<rect x="560.7" y="475.3" width="3.7" height="9.9" fill="#26a69a"/>
+<line x1="568.5" y1="460.9" x2="568.5" y2="485.2" stroke="#ef5350"/>
+<rect x="566.7" y="475.6" width="3.7" height="5.4" fill="#ef5350"/>
+<line x1="574.6" y1="466.3" x2="574.6" y2="482.0" stroke="#26a69a"/>
+<rect x="572.7" y="467.5" width="3.7" height="12.3" fill="#26a69a"/>
+<line x1="580.6" y1="451.3" x2="580.6" y2="477.4" stroke="#26a69a"/>
+<rect x="578.7" y="451.7" width="3.7" height="15.6" fill="#26a69a"/>
+<line x1="586.6" y1="438.8" x2="586.6" y2="454.4" stroke="#26a69a"/>
+<rect x="584.7" y="443.8" width="3.7" height="8.4" fill="#26a69a"/>
+<line x1="592.6" y1="441.7" x2="592.6" y2="509.8" stroke="#ef5350"/>
+<rect x="590.7" y="444.2" width="3.7" height="42.3" fill="#ef5350"/>
+<line x1="598.6" y1="486.9" x2="598.6" y2="505.5" stroke="#ef5350"/>
+<rect x="596.8" y="486.9" width="3.7" height="15.1" fill="#ef5350"/>
+<line x1="604.6" y1="497.0" x2="604.6" y2="507.7" stroke="#ef5350"/>
+<rect x="602.8" y="502.4" width="3.7" height="1.8" fill="#ef5350"/>
+<line x1="610.7" y1="501.0" x2="610.7" y2="511.6" stroke="#ef5350"/>
+<rect x="608.8" y="504.5" width="3.7" height="3.8" fill="#ef5350"/>
+<line x1="616.7" y1="489.6" x2="616.7" y2="508.6" stroke="#26a69a"/>
+<rect x="614.8" y="501.0" width="3.7" height="7.4" fill="#26a69a"/>
+<line x1="622.7" y1="492.4" x2="622.7" y2="509.7" stroke="#26a69a"/>
+<rect x="620.8" y="493.8" width="3.7" height="6.5" fill="#26a69a"/>
+<line x1="628.7" y1="491.9" x2="628.7" y2="517.8" stroke="#ef5350"/>
+<rect x="626.8" y="493.9" width="3.7" height="12.2" fill="#ef5350"/>
+<line x1="634.7" y1="506.4" x2="634.7" y2="530.7" stroke="#ef5350"/>
+<rect x="632.9" y="506.4" width="3.7" height="16.7" fill="#ef5350"/>
+<line x1="640.7" y1="518.2" x2="640.7" y2="526.5" stroke="#26a69a"/>
+<rect x="638.9" y="518.4" width="3.7" height="5.0" fill="#26a69a"/>
+<line x1="646.8" y1="518.2" x2="646.8" y2="543.1" stroke="#ef5350"/>
+<rect x="644.9" y="518.5" width="3.7" height="24.3" fill="#ef5350"/>
+<line x1="652.8" y1="534.7" x2="652.8" y2="549.0" stroke="#26a69a"/>
+<rect x="650.9" y="541.9" width="3.7" height="1.0" fill="#26a69a"/>
+<line x1="658.8" y1="521.9" x2="658.8" y2="549.6" stroke="#26a69a"/>
+<rect x="656.9" y="530.8" width="3.7" height="11.5" fill="#26a69a"/>
+<line x1="664.8" y1="526.1" x2="664.8" y2="554.0" stroke="#ef5350"/>
+<rect x="662.9" y="530.7" width="3.7" height="6.2" fill="#ef5350"/>
+<line x1="670.8" y1="529.8" x2="670.8" y2="551.2" stroke="#ef5350"/>
+<rect x="669.0" y="537.4" width="3.7" height="2.5" fill="#ef5350"/>
+<line x1="676.8" y1="540.9" x2="676.8" y2="550.3" stroke="#ef5350"/>
+<rect x="675.0" y="540.9" width="3.7" height="8.0" fill="#ef5350"/>
+<line x1="682.9" y1="543.3" x2="682.9" y2="557.0" stroke="#26a69a"/>
+<rect x="681.0" y="548.2" width="3.7" height="1.0" fill="#26a69a"/>
+<line x1="688.9" y1="545.8" x2="688.9" y2="561.4" stroke="#ef5350"/>
+<rect x="687.0" y="549.0" width="3.7" height="7.1" fill="#ef5350"/>
+<line x1="694.9" y1="545.3" x2="694.9" y2="570.3" stroke="#26a69a"/>
+<rect x="693.0" y="555.9" width="3.7" height="1.0" fill="#26a69a"/>
+<line x1="700.9" y1="505.8" x2="700.9" y2="561.3" stroke="#26a69a"/>
+<rect x="699.0" y="521.1" width="3.7" height="34.3" fill="#26a69a"/>
+<line x1="706.9" y1="517.4" x2="706.9" y2="536.0" stroke="#ef5350"/>
+<rect x="705.1" y="521.0" width="3.7" height="10.2" fill="#ef5350"/>
+<line x1="712.9" y1="528.1" x2="712.9" y2="535.3" stroke="#ef5350"/>
+<rect x="711.1" y="531.6" width="3.7" height="1.0" fill="#ef5350"/>
+<line x1="719.0" y1="535.7" x2="719.0" y2="542.3" stroke="#ef5350"/>
+<rect x="717.1" y="537.1" width="3.7" height="3.6" fill="#ef5350"/>
+<line x1="725.0" y1="526.3" x2="725.0" y2="545.3" stroke="#26a69a"/>
+<rect x="723.1" y="539.7" width="3.7" height="1.0" fill="#26a69a"/>
+<line x1="731.0" y1="530.7" x2="731.0" y2="543.3" stroke="#26a69a"/>
+<rect x="729.1" y="533.5" width="3.7" height="6.4" fill="#26a69a"/>
+<line x1="734.6" y1="70" x2="734.6" y2="628" stroke="#787b86" stroke-dasharray="2 4"/>
+<text x="738.6" y="622" fill="#787b86" font-size="11">zdaj</text>
+<rect x="1097" y="524.5" width="90" height="18" fill="#26a69a"/><text x="1103" y="537.5" fill="#fff" font-size="12" font-weight="700">1,0828</text>
+<rect x="14" y="658" width="1079" height="100" rx="5" fill="#0f1115" fill-opacity="0.88" stroke="#2a2e39"/>
+<line x1="22" y1="672" x2="48" y2="672" stroke="#ffb74d" stroke-width="2.4" stroke-dasharray="2 5"/>
+<text x="56" y="676" fill="#d1d4dc" font-size="12">Tehnični pullback (v trendu): pred FOMC: FOMC brez jastrebjega presenečenja → prvi odziv dolar dol, EURUSD v 1,0880–1,0926</text>
+<line x1="22" y1="690" x2="48" y2="690" stroke="#ef5350" stroke-width="2.4"/>
+<text x="56" y="694" fill="#d1d4dc" font-size="12">Bazni scenarij: po FOMC: zavrnitev v coni + obrestna pričakovanja za 2027 ostanejo visoka → 1,0790, nato 1,0768</text>
+<line x1="22" y1="708" x2="48" y2="708" stroke="#9598a1" stroke-width="2.4" stroke-dasharray="8 6"/>
+<text x="56" y="712" fill="#d1d4dc" font-size="12">Alternativni scenarij: jastrebji FOMC → dolar takoj gor brez odboja: postavitve ni (ne lovimo)</text>
+<line x1="22" y1="726" x2="48" y2="726" stroke="#ba68c8" stroke-width="2.4" stroke-dasharray="12 5"/>
+<text x="56" y="730" fill="#d1d4dc" font-size="12">Fundamentalni obrat: Fed nakaže manj dvigov v 2027 + trg to vračuna → nad 1,1010</text>
+<text x="22" y="748" fill="#ffb74d" font-size="12">Fundamentalni bias se spremeni šele: dot plot 2027 ≤ 4,125 % ali SOFR jun. 27 pod 4,50 % ali ECB 17. 12. z dvigi 2027 (preboj 1,0866/1,1010 sam je le tehničen)</text>
+<text x="16" y="774" fill="#787b86" font-size="11">Vir: twelvedata (EUR/USD); zadnji podatek 2026-12-07 07:00 UTC. Senčni način – raziskovalna projekcija, ne signal.</text>
+</svg>

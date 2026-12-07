@@ -67,6 +67,11 @@ Carina je davek na uvoz. Teoretično: carine zmanjšajo uvoz → manjši primanj
 - V krizah valute s primanjkljaji in kratkoročnim financiranjem trpijo najbolj.
 - Zlato ni povezano s trgovinsko bilanco neposredno, a centralne banke držav s presežki (Kitajska) kupujejo zlato za rezerve (lekcija 51).
 
+### Danes na trgu
+*(ponedeljek 7. 12. 2026, ob jutranjem pregledu trga; cene ob 08:00 CET, Twelve Data in Yahoo)*
+
+Ta teden lepo pokaže, zakaj je plačilna bilanca dolgoročna in obresti kratkoročna sila. Švica ima enega največjih presežkov tekočega računa na svetu, frank pa je ta hip najšibkejša valuta: USDCHF je v enem tednu zrasel za 2 % (0,8364 → 0,8532), CHFJPY je na enoletnem dnu 188,38. Presežek frank dolgoročno podpira, a dokler ima švicarska centralna banka obresti na 0 % in drugi dvigujejo, kapital teče tja, kjer je donos (odloči seja v četrtek, 10. 12.). Japonska ima prav tako presežek tekočega računa (dohodki od naložb v tujini), USDJPY pa je pri 160,72 – ker te dohodke japonski vlagatelji puščajo v tujini, kjer so obresti višje. Nafta je danes dražja za 1,5 % (Brent 93,0) zaradi napadov na tankerje pri Fudžejri: za Japonsko in evroobmočje, ki energijo uvažata, to pomeni slabšo trgovinsko bilanco, za Kanado (izvoznica) boljšo. Kanadski dolar se danes kljub temu ni premaknil – kratkoročno ga vodi sreda, ko odloča kanadska centralna banka. V torek ob 04:00 pridejo kitajski podatki o trgovini (pričakovan presežek ≈122 milijard dolarjev): močan kitajski uvoz bi pomagal avstralskemu dolarju, ker Avstralija Kitajski prodaja surovine. Nauk: trgovinske številke povedo, kam se valuta nagiba v letih, dnevno smer pa danes določajo centralne banke.
+
 ### Najpogostejše napake začetnikov
 
 - Pričakovanje velike reakcije na mesečno trgovinsko bilanco.
