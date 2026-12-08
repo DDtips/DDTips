@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-08 17:21",
+ "izvozeno": "2026-12-08 22:13",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-08",
@@ -2380,7 +2380,7 @@
    "impact": "Medium",
    "estimate": "-1.6%",
    "previous": "-0.7%",
-   "actual": null
+   "actual": "-2.0%"
   },
   {
    "title": "Gross Domestic Product Growth (QoQ) ",
@@ -2788,7 +2788,7 @@
    "date": "2026-12-10",
    "time": "14:30",
    "impact": "Medium",
-   "estimate": "190.0",
+   "estimate": "191.0",
    "previous": "181.0",
    "actual": null
   },
@@ -2808,7 +2808,7 @@
    "date": "2026-12-10",
    "time": "20:00",
    "impact": "Medium",
-   "estimate": null,
+   "estimate": "-257.5$",
    "previous": "-404.1$",
    "actual": null
   },
@@ -3179,7 +3179,7 @@
    "time": "14:15",
    "impact": "Medium",
    "estimate": null,
-   "previous": null,
+   "previous": "9.0",
    "actual": null
   },
   {
