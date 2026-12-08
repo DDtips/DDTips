@@ -63,6 +63,11 @@ Občasno se govori o koncu prevlade dolarja (Kitajska, Rusija in drugi plačujej
 - Zlato in dolar pogosto nasprotno – a preveri realne obresti (lekcija 52).
 - Vprašaj se, na kateri strani »nasmeha« smo.
 
+### Danes na trgu
+*(torek 8. 12. 2026, ob jutranjem pregledu trga; cene ob 08:00 CET, Twelve Data in Yahoo)*
+
+Včerajšnji dan je lep primer, zakaj DXY ni »dolar proti svetu«. Indeks je padel za 0,25 % na 104,64, skoraj ves padec pa je prišel od evra: EURUSD je zrasel za 0,38 % na 1,0872, evro je bil včeraj močnejši tudi proti funtu (+0,38 %) in franku (+0,49 %). Ker ima evro v DXY več kot polovično utež, je bil včerajšnji »šibek dolar« v resnici predvsem »močan evro«. To preveriš tako, da pogledaš več dolarskih parov hkrati: GBPUSD se skoraj ni premaknil (1,2993), USDCAD je celo zrasel (+0,3 %, zaradi padca nafte), AUDUSD je ponoči padel na enoletno dno 0,6551. Druga lekcija dneva je »nasmeh dolarja«: ameriške tehnološke delnice so padle (Nasdaq 100 −1,6 %, VIX 23,3), dolar pa ni zrasel kot zatočišče. Strah je bil omejen na en sektor in ni segel v kreditni trg, zato dolar ni bil na levi strani nasmeha. Dolar ta teden poganjajo obresti, torej desna stran nasmeha. Trg za jutrišnjo sejo ameriške centralne banke vračunava dvig s približno 96 % verjetnosti, za junij 2027 pa obrestno mero okoli 4,72 % (SOFR). Ker je veliko upravljavcev premoženja že stavilo na dolar (neto dolgi 19,6 tisoč pogodb na dolarski indeks, CFTC 1. 12.), se je del teh stav pred sejo zapiral. Nauk: ko se DXY premakne, najprej ugotovi, katera valuta ga je premaknila, in šele nato sklepaj o dolarju.
+
 ### Najpogostejše napake začetnikov
 
 - Analiza EURUSD samo z evropskimi novicami.
