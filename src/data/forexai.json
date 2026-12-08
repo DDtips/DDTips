@@ -1,49 +1,50 @@
 {
- "izvozeno": "2026-12-08 09:05",
+ "izvozeno": "2026-12-08 09:17",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
-  "mapa": "2026-12-07",
-  "porocilo": "/forexai/2026-12-07/fx-analyses.html",
-  "pripravljeno": "Pripravljeno 7. 12. 2026 ob 08:28 CET · cene do 08:00 CET (Twelve Data spot FX in zlato, 1H sveča 07:00 UTC; Yahoo DXY in SOFR 07:53 CET) · vsi grafi iz istega zajema (07:03 UTC) · grafe klikni za povečavo · senčni način – ideje so raziskovalne hipoteze, odločitve so tvoje",
+  "mapa": "2026-12-08",
+  "porocilo": "/forexai/2026-12-08/fx-analyses.html",
+  "pripravljeno": "Pripravljeno 8. 12. 2026 ob 09:18 CET · cene do 08:00 CET (Twelve Data spot FX in zlato, 1H sveča 07:00 UTC; Yahoo DXY in SOFR 08:30 CET) · vsi grafi iz istega zajema (07:40 UTC) · grafe klikni za povečavo · senčni način – ideje so raziskovalne hipoteze, odločitve so tvoje",
   "ideje": [
    {
-    "Par": "EURUSD (K1)",
-    "Smer": "prodaja",
+    "Par": "EURUSD",
+    "Smer": "↓",
     "Status": "👀",
-    "Cona": "po Fedu prednostno 1,0900–1,0926; sicer 1,0835–1,0851; rezerva 1,0935–1,0990",
-    "Cilji": "1,0790 / 1,0768 / 1,0734",
-    "Tehnična razveljavitev": "4H nad 1,0935 (oz. 1,0866 za realno cono); D1 nad 1,1010",
-    "Fundamentalni pogoj": "ob dotiku SOFR jun. 27 ≥ 4,65 %",
-    "Horizont": "vstop ne pred 11. 12., do 16. 12."
+    "Cona": "1,0900–1,0926 (rezerva 1,0935–1,0990)",
+    "Cilji": "1,0835 / 1,0790 / 1,0768",
+    "Tehnična razveljavitev": "4H nad 1,0935 (cona) · D1 nad 1,1010 (projekcija)",
+    "Fundamentalni pogoj": "vstop ne pred pet 11. 12. (okna pet 11. 12. in 14.–16. 12.); SOFR jun. 27 ≥ 4,65 %; ovrže dot 2027 ≤ 4,125 % ali evropska terminska čez 1 leto ≥ 3,30 %",
+    "Horizont": "do 16. 12."
    },
    {
-    "Par": "CHFJPY (K6)",
-    "Smer": "prodaja",
-    "Status": "💡 (pogojno)",
-    "Cona": "189,90–190,45",
-    "Cilji": "188,04 / 187,33",
-    "Tehnična razveljavitev": "4H nad 190,60",
-    "Fundamentalni pogoj": "JPY test danes + SNB 10. 12. brez namiga o dvigu",
-    "Horizont": "do 22. 12."
-   },
-   {
-    "Par": "AUDCAD (K5)",
-    "Smer": "prodaja",
+    "Par": "AUDCAD",
+    "Smer": "↓",
     "Status": "💡",
-    "Cona": "0,9428–0,9467 (plitva 0,9380–0,9396)",
+    "Cona": "0,9428–0,9467 (plitva 0,9380–0,9396 šibkejša)",
     "Cilji": "0,9325 / 0,9262",
-    "Tehnična razveljavitev": "4H nad 0,9500",
-    "Fundamentalni pogoj": "golobja RBA + BoC brez »zadnjega dviga«",
-    "Horizont": "po 10. 12."
+    "Tehnična razveljavitev": "4H nad 0,9500 · D1 nad 0,9514",
+    "Fundamentalni pogoj": "BoC sre 15:45 brez »zadnji dvig«; Brent nad 85",
+    "Horizont": "do 16. 12."
+   },
+   {
+    "Par": "CHFJPY",
+    "Smer": "↓",
+    "Status": "⏸️",
+    "Cona": "–",
+    "Cilji": "–",
+    "Tehnična razveljavitev": "–",
+    "Fundamentalni pogoj": "test za jen je padel; ponovno samo, če SNB ne odpre vrat dvigu in se jen okrepi na novico BoJ",
+    "Horizont": "–"
    }
   ],
   "razlaga": [
-   "Danes ni nove priložnosti. Ostaja glavna swing ideja K1 – prodaja EURUSD po Fedu. Zgodba: Fed dviguje v močno povpraševanje, ECB zaradi energije ob šibki rasti (danes nemška naročila −3,1 %). Vračunano: dvig ECB 17. 12. in Fedov dvig v sredo; ni vračunano, da je december zadnji dvig ECB. Zakaj ne zdaj: najverjetnejši odziv na Fed gre najprej proti ideji. Ovrže jo fundamentalno dot 2027 ≤ 4,125 % ali SOFR jun. 27 pod 4,60 % dve zaprtji, tehnično 4H nad 1,0935.",
-   "Zavrnjeni kandidati: USDJPY (druga dolarska stava, cona posredovanja zgoraj) · AUDUSD (podvaja USD in AUD, pred RBA) · zlato (bias nejasen) · GBP pari (Bailey, BoE razdeljena) · CHFJPY na dnu 188,38 (ne prodajamo na dnu – šibak frank, ne močan jen). AUDCAD je ponoči naredil lažni preboj pod dvojnim dnom 0,9353 (dno 0,93434, zaprtje nazaj nad) – znak, da prodajalcem zmanjkuje moči; pred RBA in BoC ne lovimo."
+   "Danes ni nove priložnosti in nobenega vstopa. Glavna ideja ostaja prodaja EURUSD po Fedu in CPI.",
+   "Zgodba K1: Fed dviguje v gospodarstvo, ki raste, ECB pa v šibko rast (nemška naročila −3,1 %, proizvodnja −2,8 %), zaradi energije, ki zdaj popušča (Brent v ponedeljek −1,9 %, 89,9). Razlika v 2-letnih donosih je 177,6 bp (4. 12.). Česar trg po našem mnenju še ni vračunal: da bo ECB po 17. 12. zaradi cenejše nafte previdnejša (de Cos »merjeno«). Zakaj ne zdaj: najverjetnejši prvi odziv na Fed gre proti ideji in nam lahko da boljšo ceno. Najmočnejši ugovor: evro, ki ga zgodba šteje za šibkega, je bil v ponedeljek najmočnejša valuta, pogoj SOFR pa meri samo ameriško stran. Če evropska terminska mera čez eno leto za 7.–8. 12. pokaže vsaj +5 bp nad 3,11 %, ideja pade na 💡. Zato je zaupanje NIZKO. EURUSD in AUDCAD v zadnjih 60 dneh nista povezana (korelacija ≈0); skupna jima je samo hipoteza, da bi golobji Fed sprožil odboj AUD.",
+   "Zavrnjeni kandidati: AUDUSD prodaja (podvoji dolarsko stavo z evrom in stavo na AUD z AUDCAD) · USDJPY (dolar gor, BoJ in japonsko ministrstvo zapirata pot nad 162) · NZD pari (RBNZ jutri ob 02:00) · USDCHF nakup (druga dolarska stava, pred SNB). Vstopi, stop in cilji pri izvedbi so tvoja odločitev."
   ]
  },
  "bias": {
-  "posodobljeno": "2026-12-07 08:30 (jutranja analiza, SENČNI NAČIN – vrednosti biasa nespremenjene: vikend brez novega podatka, SOFR na vseh rokih 2027 enak kot v petek)",
+  "posodobljeno": "2026-12-08 09:20 (jutranja analiza, SENČNI NAČIN – smeri biasa nespremenjene; JPY test 7. 12. padel → JPY ostane NEJASNO; EUR sentiment BEARISH → NEVTRALNO po IA)",
   "valute": [
    {
     "Valuta": "USD",
@@ -60,10 +61,10 @@
     "Dolgoročni": "NEJASNO",
     "Srednjeročni": "BEARISH",
     "Tedenski": "BEARISH",
-    "Dnevni/intraday": "BEARISH",
-    "Sentiment": "BEARISH (kratki se zapirajo, COT −95,1 tis.)",
-    "Ujemanje": "✅ (HICP 3,7 % pod pričakovanji; tveganje: projekcije ECB 17. 12.)",
-    "Zadnja sprememba": "2026-11-30 · potrjeno 5. 12."
+    "Dnevni/intraday": "BEARISH ⚠️ (7. 12. EUR najmočnejši proti vsem ob govorcih ECB; EA obresti 7. 12. ❓)",
+    "Sentiment": "NEVTRALNO (kratki se zapirajo, COT −95,1 tis.; 7. 12. tok v korist EUR)",
+    "Ujemanje": "⚠️ preveri EA 1Y terminsko 7.–8. 12.: ≥ +5 bp nad 3,11 % → K1 na 💡; ≥ 3,30 % → srednjeročni NEVTRALNO",
+    "Zadnja sprememba": "2026-11-30 · sentiment 2026-12-08"
    },
    {
     "Valuta": "GBP",
@@ -79,11 +80,11 @@
     "Valuta": "JPY",
     "Dolgoročni": "BEARISH",
     "Srednjeročni": "BEARISH (pod vprašajem – BoJ 18. 12.)",
-    "Tedenski": "NEJASNO (predlog → NEVTRALNO; odloči test 7. 12.)",
+    "Tedenski": "NEJASNO (test 7. 12. padel: JGB 2Y +0,6 bt, USDJPY 160,36; predlog NEVTRALNO umaknjen)",
     "Dnevni/intraday": "NEJASNO",
     "Sentiment": "BEARISH vs USD; proti CHF/EUR/NZD na letnih vrhovih (večinoma šibkost teh valut)",
-    "Ujemanje": "⚠️ NEUJEMANJE (Kyodo 6. 12.: BoJ 18. 12. → 1,50 %, motiv obramba jena – GOVORICA; MoF z ameriškim soglasjem; cona posredovanja 162–163)",
-    "Zadnja sprememba": "2026-11-30 · predlog 6. 12."
+    "Ujemanje": "⚠️ NEUJEMANJE (BoJ 18. 12. → 1,50 % po Kyodo/Reuters virih – GOVORICA; Reuters 7. 12.: po decembru previdna; JP BDP Q3 −0,8 % ann.; Shirai: samostojno posredovanje »precej nad 160«)",
+    "Zadnja sprememba": "2026-11-30 · test 8. 12."
    },
    {
     "Valuta": "CHF",
@@ -111,9 +112,9 @@
     "Srednjeročni": "BEARISH",
     "Tedenski": "BEARISH",
     "Dnevni/intraday": "BEARISH",
-    "Sentiment": "BEARISH (rekordni kratki se zapirajo: −184,8 → −167,4 tis.)",
-    "Ujemanje": "✅ (⚠️ RBA 8. 12. = tveganje ostrega odboja)",
-    "Zadnja sprememba": "2026-12-04 · potrjeno 5. 12."
+    "Sentiment": "BEARISH (8. 12. letno dno 0,65514; rekordni kratki se zapirajo: −184,8 → −167,4 tis.)",
+    "Ujemanje": "✅ (RBA 8. 12. 4,85 % »ne vemo«, brez namiga o dvigu; trg vračunava znižanje do jun. 27 – PRIBLIŽEK)",
+    "Zadnja sprememba": "2026-12-04 · potrjeno 8. 12."
    },
    {
     "Valuta": "NZD",
@@ -136,8 +137,9 @@
     "Zadnja sprememba": "2026-12-05"
    }
   ],
-  "razvrstitev": "USD ≥ CAD > GBP ≈ JPY > EUR > AUD > NZD ≈ CHF (5. 12., potrjeno 6. 12.; FA predlaga JPY nad GBP po testu 7. 12.)",
+  "razvrstitev": "USD ≥ CAD > GBP ≈ JPY > EUR > AUD > NZD ≈ CHF (5. 12., potrjeno 8. 12.; predlog »JPY nad GBP« umaknjen – test 7. 12. padel)",
   "opozorila": [
+   "Jutro 8. 12.: JPY test padel (JGB 2Y 7. 12. 1,858 %, +0,6 bt; USDJPY 1H 21:00 UTC 160,36) → JPY NEJASNO, K6 → ⏸️. RBA 4,85 % soglasno, »ne vemo« → AUD letno dno 0,65514, nato 0,6578; AUD BEARISH potrjen. SOFR (07:00 UTC): dec. 26 4,293 · mar. 27 4,575 · jun. 27 4,72 · sep. 27 4,735 (−2) · dec. 27 4,68 (−2,5) po NY Fed (1-letna pričakovanja 3,5 % iz 3,9 %). DXY −0,25 % 7. 12. = moč EUR, ne šibkost USD (GBPUSD +0,02 %, AUDUSD −0,01 %, USDCAD +0,30 %; IA) – ni dokaza o izčrpanosti dolarja. EUR najmočnejši brez izmerjenih EA obresti (ECB YC 7. 12. ❓) → EUR sentiment NEVTRALNO, dnevni BEARISH ⚠️. Brent pon. −1,9 % (89,9), CAD je sledil. FOMC sre 20:00 vodi predsednik Warsh (FA). Nasdaq 100 −1,64 % (AI), brez širjenja v kredit/2Y.",
    "Jutro 7. 12.: vikend brez premika obresti (SOFR dec. 26 4,287 · mar. 27 4,570 · jun. 27 4,725 · sep. 27 4,755 · dec. 27 4,705 %, Yahoo 07:00 UTC). Trump »giant cut« = 0 bp (šum). Kyodo ponovljen + Takaichi (usklajevanje z ZDA) – jen se ni okrepil (USDJPY 160,72, vrh 160,98) → JPY test 22:00 zjutraj kaže na neuspeh; JGB 2Y 7. 12. ❓ (4. 12. 1,852 %, prag 1,882 %). Odloči jutranja analiza 8. 12.; če test pade → CHFJPY ⏸️ (IA podpira). Brent 93,0 (+1,5 %, Fudžejra/Huti/blokada) – CAD brez odziva, vodi BoC. DE naročila okt. −3,1 % (pričak. +1,0 %) podpirajo EUR BEARISH. Bailey 10:15 (GBP NEVTRALNO).",
    "JPY – test 7. 12. (IA 6. 12.): JPY tedenski → NEVTRALNO samo, če (a) MoF JGB 2Y 7. 12. ≥ +3 bp proti 4. 12. in (b) USDJPY Twelve Data 1H zaprtje 7. 12. 21:00 UTC ≤ 160,19. Test pade, če JGB < +1 bp ali USDJPY > 160,68 → JPY ostane NEJASNO, CHFJPY v ⏸️. Vmesno stanje = NEJASNO, odloči jutranja analiza 8. 12. BoJ seja 17.–18. 12. (boj.or.jp); Kyodo dvig 1,50 % je govorica. Precedens: dvig 18. 9. (7–2) je jen oslabil.",
    "Rok financiranja vlade ZDA pet 11. 12.: zaprtje lahko zamakne PPI 15. 12. in objavo COT.",
@@ -155,36 +157,27 @@
   ]
  },
  "ideje": {
-  "posodobljeno": "2026-12-07 08:30 CET (jutranja analiza – brez novih idej, cone nespremenjene; danes ni intraday ideje)",
+  "posodobljeno": "2026-12-08 09:20 CET (jutranja analiza – K6 → ⏸️, K1 in K5 ostaneta, danes ni intraday ideje)",
   "watchlist": [
    {
     "ID": "K1",
     "Instrument": "EURUSD",
     "Tip": "swing",
     "Smer": "↓",
-    "Območje interesa": "po FOMC samo še 1,0900–1,0926 (4H > 1,0935 = pade); ~~realna 1,0835–1,0851~~ razveljavljena 7. 12. (4H zaprtje 1,08694 > 1,0866); vmesna ovira 1,0880–1,0882; rezerva 1,0935–1,0990; D1 > 1,1010 = projekcija neveljavna; cilji 1,0790 / 1,0768 / 1,0734",
-    "Kaj čakamo": "vstop ne pred 11. 12. (okna pet 11. 12. in 14.–16. 12.); ob dotiku SR3 jun. 27 ≥ 4,65 %; postavitev (cena v coni + pogoj) ≈13 % (IA) – najverjetneje ob golobji sredi in vročem jedru CPI v četrtek; potrditev = 15M nižji vrh in preboj manjšega dna; velja do 16. 12.",
-    "Zaupanje": "NIZKA–SREDNJA",
-    "Datoteka": "reports/working/2026-12-06/TA-tedenski-obet.md §1"
+    "Območje interesa": "po FOMC samo še 1,0900–1,0926 (4H > 1,0935 = pade; 8. 12. nedotaknjena, likvidni vrh 1,08794); razpon pred FOMC 1,0856–1,0879, odpor 1,0880–1,0888; ~~realna 1,0835–1,0851~~ razveljavljena 7. 12. (4H zaprtje 1,08694 > 1,0866); vmesna ovira 1,0880–1,0882; rezerva 1,0935–1,0990; D1 > 1,1010 = projekcija neveljavna; cilji 1,0790 / 1,0768 / 1,0734",
+    "Kaj čakamo": "vstop ne pred pet 11. 12. (okna pet 11. 12. in 14.–16. 12.); ob dotiku SR3 jun. 27 ≥ 4,65 % (8. 12.: 4,72 %); ⚠️ EA 1Y terminska ≥ +5 bp nad 3,11 % → 💡; postavitev (cena v coni + pogoj) ≈13 % (IA) – najverjetneje ob golobji sredi in vročem jedru CPI v četrtek; potrditev = 15M nižji vrh in preboj manjšega dna; velja do 16. 12.",
+    "Zaupanje": "NIZKA (8. 12., IA)",
+    "Datoteka": "reports/working/2026-12-08/TA-jutro.md §1, IA-jutro.md"
    }
   ],
   "ideje": [
-   {
-    "ID": "K6",
-    "Instrument": "CHFJPY (izpeljano USDJPY/USDCHF – vrh/dno približek, ravni preveri na lastnem grafu)",
-    "Tip": "swing",
-    "Smer": "↓",
-    "Območje": "glavna 189,90–190,45 (4H > 190,60 = pade), plitva 189,25–189,50, rezerva 190,75–191,10; D1 > 191,60 = projekcija pade; cilji 188,04 / 187,33 / 185,90",
-    "Pogoj": "(1) JPY test 7. 12. (JGB 2Y ≥ +3 bp in USDJPY 1H 21:00 UTC ≤ 160,19) – če pade → ⏸️; (2) SNB 10. 12. brez namiga o dvigu; (3) vrnitev v cono po SNB (ne pred ≈10:15 CET, ne ±15 min okoli US CPI 14:30). Na spodnjem robu 188,0–188,6 ne prodajamo. Iskreno: dosedanji padec je stava na šibek CHF (od 21. 4. USDCHF +8,7 %, USDJPY +0,8 %) – odloči SNB, BoJ (18. 12.) je drugi katalizator. OIS SNB/BoJ ❓ → največ 💡. Zaupanje NIZKA–SREDNJA; horizont do 22. 12.",
-    "Datoteka": "reports/working/2026-12-06/TA-tedenski-obet.md §2, FA §7, IA-tedenski-obet.md"
-   },
    {
     "ID": "K5",
     "Instrument": "AUDCAD",
     "Tip": "swing",
     "Smer": "↓",
-    "Območje": "glavna 0,9428–0,9467 (4H > 0,9500 = pade), plitva 0,9380–0,9396; D1 > 0,9514 = projekcija pade; cilji 0,9325 / 0,9262",
-    "Pogoj": "šele po RBA 8. 12. (golobje mirovanje) in BoC 9. 12. (dvig brez »zadnji dvig«); raztegnjen (2,7 ATR pod povprečjem, dvojno dno 0,9353); rekordni kratki AUD in kitajski uvoz +41,6 % = tveganje odboja; vračunanost RBA/BoC ❓; Dejanu ni predstavljena kot glavna ideja (IA 6. 12.); zaupanje NIZKA",
+    "Območje": "glavna 0,9428–0,9467 (4H > 0,9500 = pade; prednostna), plitva 0,9380–0,9396 (7. 12. dvakrat preizkušena, šibkejša; 15M > 0,9405 = pade); dno 0,9343–0,9358 četrtič branjeno (tam ne prodajamo); D1 > 0,9514 = projekcija pade; cilji 0,9325 / 0,9262",
+    "Pogoj": "RBA 8. 12.: pogoj (golobje mirovanje) ni izpolnjen, tveganje jastrebje RBA se ni uresničilo; odloča BoC 9. 12. 15:45 (dvig brez »zadnji dvig«; NBC pričakuje jan. pavzo – tveganje ni robno); Brent nad 85 (8. 12. 89,6); raztegnjen (2,7 ATR pod povprečjem, dvojno dno 0,9353); rekordni kratki AUD in kitajski uvoz +41,6 % = tveganje odboja; vračunanost RBA/BoC ❓; Dejanu ni predstavljena kot glavna ideja (IA 6. 12.); zaupanje NIZKA",
     "Datoteka": "reports/working/2026-12-06/TA-tedenski-obet.md §3"
    }
   ],
@@ -196,7 +189,7 @@
    },
    {
     "Instrument": "AUDUSD ↓ (K2)",
-    "Razlog": "podvaja USD s K1 in AUD s K5; D1 preboj ni potrjen",
+    "Razlog": "podvaja USD s K1 in AUD s K5; 8. 12. letno dno 0,65514, drugi lažni preboj 0,6555",
     "Kaj bi to spremenilo": "D1 pod 0,6555 po golobji RBA in K1 ni aktiven"
    },
    {
@@ -205,8 +198,13 @@
     "Kaj bi to spremenilo": "D1 nad 3.892 + golobji FOMC · D1 pod 3.631 + jastrebji FOMC"
    },
    {
+    "Instrument": "K6 CHFJPY ↓ (od 8. 12.)",
+    "Razlog": "JPY test 7. 12. padel (JGB 2Y +0,6 bt, USDJPY 160,36); padec para nosi šibek CHF (187,97 izpeljano, prvi cilj 188,04 presežen na zaprtjih); cone 189,25–189,50 / 189,90–190,45 ostanejo zapisane",
+    "Kaj bi to spremenilo": "SNB 10. 12. brez namiga o dvigu in jen se okrepi na novico BoJ (JGB 2Y ≥ +3 bt v dnevu novice)"
+   },
+   {
     "Instrument": "AUDJPY / NZDJPY / EURJPY ↓",
-    "Razlog": "podvajajo dolgi jen s K6; NZD in JPY nejasna; EURJPY – ECB dviguje isti teden kot BoJ",
+    "Razlog": "JPY NEJASNO (test 7. 12. padel); NZD in JPY nejasna; EURJPY – ECB dviguje isti teden kot BoJ",
     "Kaj bi to spremenilo": "JPY test 7. 12. + RBNZ 9. 12. (NZD) / ECB 17. 12. (EUR)"
    },
    {
@@ -226,8 +224,8 @@
    },
    {
     "Instrument": "GBPUSD ↓ / EURGBP",
-    "Razlog": "BoE odbor razdeljen",
-    "Kaj bi to spremenilo": "Bailey 7. 12., UK CPI 16. 12., BoE 17. 12."
+    "Razlog": "BoE: trg 85,8 % za dvig 17. 12. (LSEG), UBS za december; Bailey 7. 12. brez sporočila o obrestih",
+    "Kaj bi to spremenilo": "UK BDP 11. 12., UK CPI 16. 12., BoE 17. 12."
    }
   ]
  },
@@ -956,6 +954,16 @@
     "datoteka": "/forexai/_agenti/2026-12-08/SA-jutro.md"
    },
    {
+    "po_domace": "Evro je včeraj zrasel in se ustavil tik pod območjem, kjer bi ga po četrtku želeli prodajati (1,0900–1,0926); tja ni prišel. Številka 1,0891, ki jo vidiš kot včerajšnji vrh, je le kratek skok ob polnoči, ko je na trgu skoraj nihče ni – pravi vrh je 1,0879. Avstralski dolar je po odločitvi avstralske centralne banke še tretjič padel do istega dna proti kanadskemu dolarju in se spet odbil, zato tam zdaj ne prodajamo; boljše prodajno območje je višje (0,9428–0,9467), odloči pa kanadska centralna banka jutri ob 15:45. Zlato stoji sredi svojega razpona in čaka ameriško centralno banko. Kaj bi naredili: danes nič – samo opazujemo, ali evro pred sredo zvečer pride v 1,0900–1,0926; prodajo bi preverili šele v četrtek po ameriški inflaciji, če se tam cena ustavi.",
+    "kratica": "TA",
+    "agent": "technical-analyst",
+    "opis": "Tehnični analitik",
+    "naslov": "TA – jutro, torek 8. 12. 2026",
+    "razdelek": "Povzetek za stran",
+    "povzetek": "- **EURUSD (👀):** razpon 1,0856–1,0879 od včeraj dopoldne; likvidni vrh 1,08794, rep 1,08912 ob menjavi dneva (23:00 CET) ne šteje. Prodajna cona 1,0900–1,0926 nedotaknjena in velja; vstop šele po FOMC/CPI.\n- **Pred FOMC:** dotik cone ni vstop in je ne pokvari; 4H zaprtje nad 1,0935 pred sredo jo razveljavi (ostane rezerva 1,0935–1,0990). Projekcijo ovrže D1 nad 1,1010 – tehnično, ne bias.\n- **AUDCAD (💡):** tretji test dna 0,9343–0,9358 (dno po RBA 0,93454), plitva cona 0,9380–0,9396 je 7. 12. dvakrat preizkušena (0,93939) → prednost ima 0,9428–0,9467 po BoC (sre 15:45 CET).\n- **CHFJPY (⏸️):** 187,97 (1H 07:00 UTC) – prvi cilj 188,04 presežen na zaprtjih, poganja ga šibek frank.\n- **Zlato (⏸️):** 3.779, 57 % razpona 3.631–3.892; podpora 3.747–3.753 je zdržala, odpor 3.795–3.799 / 3.823,6.\n- **Senca A:** #3 EURUSD in #5 CHFJPY nista aktivirana (ne štejeta), #4 AUDCAD čaka (najvišje v veljavnosti 0,93828, limit 0,9388).\n\n---",
+    "datoteka": "/forexai/_agenti/2026-12-08/TA-jutro.md"
+   },
+   {
     "po_domace": "Evro je včeraj zrasel in je zdaj le devet pipov pod mestom, kjer ga nameravamo prodajati, a šele po četrtku. To je najnevarnejši trenutek tedna: cena »vabi« dan pred odločitvijo ameriške centralne banke, ki jo prvič vodi novi predsednik, zato nihče ne ve, kako bo zvenel. Pri jenu smo imeli prav, vendar iz napačnega razloga: padel je dolar, jen pa se ni okrepil. Zadetek zato ni dokaz, da je zgodba pravilna. Kaj bi naredili: danes nič, samo vaja »kdo se je v resnici premaknil« ob 16:00.",
     "kratica": "RC",
     "agent": "risk-trading-coach",
@@ -964,6 +972,16 @@
     "razdelek": "Povzetek za stran",
     "povzetek": "- **Do četrtka ni vstopov.** Dotik cone evra pred sredo 20:00 zapišemo kot »cona dosežena prezgodaj«, ne kot vstop.\n- **Skupna nevarnost:** golobji Fed bi hkrati dvignil evro skozi cono in sprožil odboj avstralskega dolarja (rekordne kratke pozicije), zato sta obe ideji ena stava na ton Feda.\n- **Nafta ne deluje enako za obe ideji:** padec škodi ideji avstralski proti kanadskemu, pri evru proti dolarju pa vleče v obe smeri.\n- **Petek ni »običajen« petek:** to je prvi dovoljeni dan za evro, hkrati pa rok financiranja ameriške vlade, pred vikendom.\n- **Past dneva:** zadetek iz napačnega razloga utrdi zaupanje v zgodbo, ki je trg ni potrdil.\n\n---",
     "datoteka": "/forexai/_agenti/2026-12-08/RC-jutro.md"
+   },
+   {
+    "po_domace": "Včeraj ni oslabel dolar, ampak se je okrepil evro: proti funtu, avstralskemu dolarju in franku je zrasel enako kot proti dolarju, dolar pa je proti funtu in avstralskemu dolarju ostal na mestu. To je pomembno, ker naša glavna ideja stavi prav na šibek evro, in prav evro je bil včeraj najmočnejši. Ideja ostaja na čakanju, a z manj zaupanja, dokler ne vidimo, ali so se evropske obresti premaknile. Evro je zdaj približno 20 pipov pod območjem, kjer bi ga prodajali, ne 9 pipov. Kaj bi naredili: danes nič; po sredini odločitvi ameriške centralne banke in četrtkovi inflaciji preverimo, ali je evro še vedno šibkejši od dolarja.",
+    "kratica": "IA",
+    "agent": "independent-analyst",
+    "opis": "Neodvisni analitik",
+    "naslov": "IA-jutro.md",
+    "razdelek": "Povzetek za stran",
+    "povzetek": "- **Moč 7. 12. je bila evrska, ne dolarska.** EUR +0,37 do +0,48 % proti USD, GBP, CHF in AUD; GBPUSD +0,02 %, AUDUSD −0,01 %, USDCAD +0,30 %. »Padec dolarja ob višjem VIX« je posledica 58-odstotne teže evra v DXY. Izčrpanosti dolarske zgodbe ne dokazuje.\n- **Jen se je 7. 12. okrepil proti vsem razen evru** (GBPJPY −0,20 %, AUDJPY −0,22 %, CADJPY −0,52 %). Moj včerajšnji zapis »jen se ni okrepil« (prebran samo iz EURJPY) je bil napačen. J1 je še vedno zadetek iz drugega razloga, ker JGB 2Y nista premaknila, a zdaj je razlog zmeren beg v varnost in ne »samo dolar«.\n- **K1 velja, a z nižjim zaupanjem (NIZKA).** Noga, ki ji teza pripisuje šibkost (EUR), je bila najmočnejša valuta dneva. Ali so se premaknile obresti EA, še ne vemo (EA krivulja je s 4. 12.).\n- **»K1 in K5 sta ena stava« številčno ne drži:** korelacija dnevnih donosov EURUSD–AUDCAD je −0,00 (60 dni) in 0,08 (120 dni). Skupno tveganje je samo hipotetični odboj AUD ob golobjem Fedu.\n- **Popravi v poročilu:** »9 pipov pod cono« → **21 pipov** (likvidni vrh 1,08794). Nedoslednost »vstop ne pred četrtkom 14:45« (TA) proti »ne pred 11. 12.« (ACTIVE).\n\n| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| K1 EURUSD ↓ 👀 | PODPIRAM Z ZADRŽKI | EUR je bil 7. 12. najmočnejša valuta (+0,35 % proti košarici), merila obresti EA ni. Zaupanje NIZKA. Do meritve ECB krivulje za 7.–8. 12. ne višje. |\n…",
+    "datoteka": "/forexai/_agenti/2026-12-08/IA-jutro.md"
    },
    {
     "po_domace": "Napovedali smo dve stvari za ponedeljek: da bo dolar proti jenu zvečer nižje kot v petek in da bo ameriški tehnološki indeks Nasdaq zaprl pod petkovo ceno. Obe sta se uresničili. Pri jenu pa smo imeli prav iz napačnega razloga. Pričakovali smo, da se bo okrepil jen zaradi novic o japonski centralni banki. Jen se ni okrepil, saj je proti evru celo oslabel. Oslabel je dolar proti vsem valutam. Nauk je, da zadetek še ne pomeni, da je zgodba pravilna. Vedno preverimo, katera od obeh valut se je v resnici premaknila.",
@@ -978,6 +996,31 @@
   ],
   "ocene_neodvisnega": [
    {
+    "ideja": "K1 EURUSD ↓ 👀",
+    "ocena": "PODPIRAM Z ZADRŽKI",
+    "ugovor": "EUR je bil 7. 12. najmočnejša valuta (+0,35 % proti košarici), merila obresti EA ni. Zaupanje NIZKA. Do meritve ECB krivulje za 7.–8. 12. ne višje."
+   },
+   {
+    "ideja": "K5 AUDCAD ↓ 💡",
+    "ocena": "PODPIRAM Z ZADRŽKI",
+    "ugovor": "Pogoj RBA ni izpolnjen (RBA ni bila golobja), opora CAD (nafta) slabi, cena je četrtič na istem dnu. Ostane 💡, Dejanu ne kot ideja."
+   },
+   {
+    "ideja": "K6 CHFJPY → ⏸️",
+    "ocena": "PODPIRAM",
+    "ugovor": "Test je bil vnaprej zapisan in je padel (JGB 2Y +0,6 bt < +1). Padec para nosi frank."
+   },
+   {
+    "ideja": "Intraday (London, NY)",
+    "ocena": "PODPIRAM (brez ideje)",
+    "ugovor": "Dan pred FOMC, razpon 1,0856–1,0880."
+   },
+   {
+    "ideja": "Bias brez spremembe vrednosti",
+    "ocena": "PODPIRAM Z ZADRŽKI",
+    "ugovor": "Stolpec Sentiment EUR »BEARISH (kratki se zapirajo)« je sam s seboj v nasprotju. Predlagam EUR sentiment → NEVTRALNO, vrednosti dnevnega biasa ne spreminjam."
+   },
+   {
     "ideja": "— ocene napovedi",
     "ocena": "—",
     "ugovor": "—"
@@ -985,6 +1028,17 @@
   ]
  },
  "zgodovina_biasa": [
+  {
+   "cas": "2026-12-08 09:20 CET",
+   "kaj": "jutranja analiza (samodejni zagon)",
+   "tocke": [
+    "Prejšnji bias: nespremenjen od 5./7. 12.; JPY tedenski NEJASNO s predlogom NEVTRALNO (test 7. 12.).",
+    "Nove informacije: JGB 2Y 7. 12. 1,858 % (+0,6 bt, MoF) in USDJPY 1H 21:00 UTC 160,36 → JPY test padel. RBA 8. 12. 4,85 % (soglasno, »ne vemo«); AUDUSD letno dno 0,65514. NY Fed SCE 1-letna pričakovanja 3,5 % (3,9). SOFR jun. 27 4,72 % (−0,5 bt), dec. 27 4,68 % (−2,5). EUR 7. 12. najmočnejši proti vsem (EURUSD +0,39 %, EURGBP +0,37 %, EURCHF +0,48 %) ob govorcih ECB; EA obresti za 7. 12. ❓. JP BDP Q3 −0,8 % ann. Brent pon. −1,9 %.",
+    "Trenutni bias: smeri brez spremembe. JPY tedenski ostane NEJASNO (predlog umaknjen). EUR dnevni BEARISH z ⚠️, EUR sentiment BEARISH → NEVTRALNO (IA: opis »kratki se zapirajo« je bikovski tok). AUD BEARISH potrjen.",
+    "Vpliv na ideje: K6 CHFJPY 💡 → ⏸️. K1 EURUSD 👀 ostane (zaupanje NIZKA; vstop ne pred pet 11. 12.; ⚠️ EA 1Y terminska ≥ +5 bp nad 3,11 % → 💡). K5 AUDCAD 💡 (RBA pogoj ni izpolnjen, tveganje se ni uresničilo; odloča BoC 9. 12.). Nove napovedi: 0 (IA – brez roba nad naivno osnovo).",
+    "Posnetek prejšnjega: watchlist/bias-history/2026-12-08-pred-jutro.md. Poročilo: reports/fx/2026-12-08/."
+   ]
+  },
   {
    "cas": "2026-12-07 08:30 CET",
    "kaj": "jutranja analiza (pon.)",
@@ -1052,18 +1106,17 @@
   }
  ],
  "danes_zate": {
-  "mapa": "2026-12-07-pred-ny",
+  "mapa": "2026-12-08",
   "vrstice": [
    "Ura Dogodek Na kaj gledaš Kaj to pomeni za idejo",
-   "14:00–16:00 ni ameriških objav (ponedeljek, koledar prazen) EURUSD med 1,0864 in 1,0877; DXY okoli 104,60 brez vstopa – pravilo tedna (do četrtka 10. 12. nič novega)",
-   "22:00–23:00 izteče se test za jen in napoved za USDJPY 1-urna sveča 22:00–23:00 zapre pod 160,19 (zdaj 160,35) če ne → CHFJPY ostane v čakanju; odloči jutro 8. 12.",
-   "23:00 dnevno zaprtje EURUSD nad 1,0882 = prvi višji vrh na dnevnem grafu (samo tehnično) bias se ne spremeni, dokler se ne premaknejo obresti",
-   "04:00 / 04:30 (tor) kitajska trgovina · odločitev RBA golobje mirovanje proti ostremu (inflacija visoka, rekordni kratki AUD) AUDCAD: po RBA ne lovimo, čakamo še BoC (sre)"
+   "ves dan EURUSD tik pod cono 1,0900–1,0926 likvidni vrh 1,0879 (1,0891 ob 23. uri je bil le rep v tanki likvidnosti); ali cena cono doseže že pred Fedom prodaje evra ne odpiramo pred petkom – dotik danes je samo informacija, ne vstop",
+   "14:15 / 14:30 ADP (4-tedensko povprečje) · produktivnost in stroški dela Q3 majhen vpliv; gledaš samo, ali se premakne SOFR za junij 2027 (zdaj 4,72 %) pod 4,65 % bi dolarska zgodba oslabela",
+   "sre 02:00 RBNZ (pričakovano +25 bp na 3,00 %) ali bo pot obresti za 2027 nižja od tržne NZD pari ostajajo v čakanju; zaklenjena napoved o poti obresti se oceni po objavi"
   ]
  },
  "pregled_trga": {
-  "mapa": "2026-12-07",
-  "md": "# Pregled trga – ponedeljek, 7. 12. 2026\n\nPripravljeno 7. 12. 2026 dopoldne (čas zaključka v glavi poročil FX News & Fundamentals in FX Analyses) · cene do 08:00 CET (Twelve Data, Yahoo; ameriški in evropski indeksi, VIX in donosi = petkovo zaprtje) · senčni način\n\n## Za Dejana (po domače)\nČez vikend je bilo veliko hrupa, trg pa se skoraj ni premaknil. Ameriški predsednik je zahteval veliko znižanje obresti, japonski mediji so ponovili, da bo japonska centralna banka obresti dvignila, na Bližnjem vzhodu so gorele ladje. Kljub temu so stave na ameriške obresti do stotinke enake kot v petek, dolar je čvrst, jen celo malo šibkejši. Dolar ostaja najmočnejši, evro in avstralski dolar šibka, frank najšibkejši. **Kaj bi naredili: danes nič.** Do srede zvečer, ko odloča ameriška centralna banka, čakamo. Evro bi prodajali šele po tem, ob vrnitvi v 1,0900–1,0926, in samo, če ameriške obrestne stave ostanejo visoke.\n\n## Kaj se je zgodilo v petek in čez vikend\n**Petek: ameriški trg dela presenetil navzdol.** Delovnih mest je bilo 6 tisoč manj (pričakovano +90 tisoč, prej +144 tisoč po reviziji), plače +0,2 % (pričakovano 0,3 %). Brezposelnost pa je padla na 4,0 % (pričakovano 4,1 %). Trg je takoj zmanjšal stave na ameriške obresti: SOFR za junij 2027 s 4,80 na 4,725 %. Evro je skočil z 20-mesečnega dna 1,0790 na 1,0857, točno v naše prodajno območje 1,0835–1,0851, in tam so ga prodajalci vrnili. Dolar je kljub temu teden zaključil višje (DXY 104,90, šesti tedenski dobiček zapored). Kanada je presenetila navzgor (+23,9 tisoč delovnih mest, brezposelnost 6,4 %). Ameriške tehnološke delnice so padle zaradi Nvidie (Nasdaq 100 −2,6 %, S&P 500 −1,5 %), male družbe le −0,2 %. Kreditni trg je bil miren, dolgoročni donosi so padli (10-letni 5,02 %, −5 bazičnih točk). Zlato je zaprlo pri 3.784.\n\n**Domet gibanja:** premik pričakovanj, ne obrat. Stave so se premaknile in v ponedeljek držijo, a gre za en podatek, ki ga padec brezposelnosti delno ovrže. Cena na evru ni prebila nobene strukture.\n**Trgovalna teza:** EURUSD prodaja ostaja na seznamu za opazovanje, vstop ne pred petkom 11. 12., prednostno v 1,0900–1,0926 po Fedu. Ovrže jo napoved Feda brez dvigov v 2027 ali padec stav (SOFR jun. 2027) pod 4,60 % dva dni zapored. Tehnično: 4-urno zaprtje nad 1,0935.\n\n**Vikend: Japonska.** Agencija Kyodo je v soboto in ponovno v noči na ponedeljek poročala, da bo japonska centralna banka 18. 12. obresti dvignila na 1,50 %, tudi zato, da bi branila jen. Premierka Takaichi je zjutraj dodala, da se z ZDA tesno usklajujejo. Jen se ni okrepil: USDJPY je ponoči dosegel 160,98, zdaj je 160,72 (petek 160,68).\n**Domet gibanja:** kratkoročni odziv, pravzaprav brez odziva. Dvig je po ocenah medijev že vračunan (≈86 % konec novembra).\n**Trgovalna teza:** nič. Vse stave na močnejši jen čakajo na današnji test do 22:00 (USDJPY bi moral pasti na 160,19 ali nižje). Zjutraj kaže, da test ne bo uspel.\n\n**Vikend: Trump in Bližnji vzhod.** Trump je zahteval »velikansko« znižanje obresti. Stave na ameriške obresti se niso premaknile niti za stotinko. To je šum. Jemenski Huti so napadli Rijad, ZDA so onesposobile tanker, ki je poskušal prebiti blokado Irana, ob Fudžejri je zagorelo pet tankerjev. Brent je zrasel za 1,5 % na 93,0, kanadski dolar se ni premaknil.\n**Domet gibanja:** kratkoročni odziv; Brent je še pod vrhom s 3. 12. (95,90), dobava ni izmerljivo zmanjšana.\n**Trgovalna teza:** nič. O kanadskem dolarju v sredo odloča njegova centralna banka, ne nafta.\n\nBias je zdržal. Nenavadno je bilo zlato: po odprtju se je v uri in pol dvignilo na 3.824 (01:30 CET), nato do 02:45 CET padlo na 3.755, čeprav so se obresti premaknile le za približno 3 bazične točke. Hipoteza: zapiranje dolgih pozicij v tanki azijski likvidnosti pred Fedom. Bitcoin se je s sobotnega dna 40.841 vrnil na 48.200, kar je približno petkova večerna raven.\n\n## Kaj nas čaka danes\nDanes je miren dan. Ob 10:15 govori guverner Bank of England Bailey (ob 11:30 Breeden, ob 12:30 Ramsden). Po poročanju medijev trg za december vračunava dvig, ekonomisti pa ga ne pričakujejo (točne verjetnosti nimamo), anketa KPMG/REC pa danes kaže počasnejšo rast plač. Če Bailey reče, da dvig ni samoumeven, pričakujemo padec funta; če poudari inflacijo, rast. Ob 11:00 je končni BDP evroobmočja (0,4 %). Nemška naročila v industriji so zjutraj padla za 3,1 % (pričakovano +1,0 %), evro se ni premaknil. Ob 22:00 se izteče test za jen. Ponoči ob 04:30 odloča avstralska centralna banka (pričakovano mirovanje pri 4,85 %), ob 04:00 pridejo kitajski podatki o trgovini. Tveganje: če avstralska banka ob inflaciji 4,9 % zveni ostro, bodo rekordni kratki zapirali in AUD bo hitro zrasel.\n\n## Glavna zgodba\nTrg ima dvig Feda v sredo vračunan s ≈95 %. Do junija 2027 pričakuje še približno dva dviga (SOFR: december 4,29 %, marec 4,57 %, junij 4,725 %, december 2027 4,705 %). Fed je septembra za konec 2027 kazal 4,125 %, zato mora v sredo potrditi višjo pot. Če pokaže le še en dvig, pričakujemo prvi odziv dolarja navzdol, ker je trg postavljen na več. Zato pred Fedom ne prodajamo evra: najverjetnejši prvi premik po Fedu gre proti naši ideji in nam lahko da boljšo ceno.\n\n## Dolar in USD pari\nDXY 104,95, EURUSD 1,0828, GBPUSD 1,2994, AUDUSD 0,6588, USDCAD 1,4227, USDCHF 0,8532, USDJPY 160,72. Dolar je čvrst, a čaka. Evro je šibak zaradi razlike v obrestih (Fed dviguje v močno povpraševanje, ECB zaradi energije ob šibki rasti – to danes potrjujejo nemška naročila). Frank je najšibkejši: CHFJPY je pri 188,38, najnižje od 30. 9. (187,10), a zaradi šibkega franka, ne močnega jena.\n\n## Zlato\nSpot 3.770, med 3.631 in 3.892, ki odločata o smeri. Realni 10-letni donos 2,95 % (3. 12.) bi moral zlato tlačiti, a je zlato drugi teden rastlo, ker so ga kupovali skladi (neto dolgi 92,3 tisoč pogodb, 1. 12.). Nad 3.892 ob golobjem Fedu bi bila medvedja zgodba ovržena, pod 3.631 bi rast spodletela. Do Feda smeri ne izbiramo.\n\n## Delnice, banke, surovine in kripto\nAzija mirna: Nikkei −0,5 %, Hang Seng +0,5 %, Šanghaj −0,6 %. Ameriške terminske so ob Nvidii najprej zrasle, nato padle (ravni nimamo). Evropske banke so v petek izgubile 1 %, ameriške regionalne 0,4 %, visokodonosne obveznice mirujejo: stresa v kreditu ni. Nafta raste zaradi geopolitike, baker (+0,3 %) ne kaže strahu pred recesijo. Ta teden: Broadcom in Nvidijino poročilo v sredo, na dan Feda.\n\n## Obresti\nAmeriški 2-letni 4,86 %, 10-letni 5,02 % (petek), realni 10-letni 2,95 % (3. 12.). Razlika ZDA–evroobmočje pri 2-letnem donosu je bila 3. 12. 181,6 bazične točke, v petih dneh +17,5.\n\n## Kaj to pomeni danes\n- **Swing:** prednost ima dolar. EURUSD prodaja po Fedu (prednostno 1,0900–1,0926, sicer 1,0835–1,0851), cilji 1,0790 / 1,0768 / 1,0734. Pravilo ekipe: do četrtka nobenih novih vstopov.\n- **London (09–11): ni ideje.** Bailey ob 10:15 lahko premakne funt, a funt nima smeri (bias nevtralen), zato ga ne trgujemo. Uporabi ga kot vajo: pred govorom zapiši, kaj pričakuješ, po govoru primerjaj z gibanjem GBPUSD in 2-letnega britanskega donosa.\n- **New York (14–16): ni ideje.** Ni pomembne ameriške objave, pred Fedom je vsak premik dvosmeren.\n- **Kaj bi pogled obrnilo:** napoved Feda brez dvigov v 2027, stave za junij 2027 pod 4,60 % dva dni zapored, DXY pod 103,48. Za jen: USDJPY pod 160,19 do 22:00.\n\nViri: cene `data/ohlc/2026-12-07/` (Twelve Data, Yahoo; zajem 08:03 CET), SOFR CME prek Yahoo (08:00 CET), obresti US Treasury (3. 12.), BLS in StatCan (4. 12.), Kyodo prek FXStreet in investingLive (6.–7. 12.), Reuters/Investing.com (Takaichi, KPMG/REC 7. 12.), FXStreet (Fudžejra, Huti, Destatis 7. 12.), CNBC (tanker 7. 12.), CFTC COT 1. 12.\n"
+  "mapa": "2026-12-08",
+  "md": "# Pregled trga – torek, 8. 12. 2026\n\nPripravljeno 8. 12. 2026 dopoldne (čas zaključka v glavi poročil FX News & Fundamentals in FX Analyses) · cene do 08:00 CET (Twelve Data, Yahoo; ameriški in evropski indeksi, VIX in donosi = ponedeljkovo zaprtje) · senčni način\n\n## Za Dejana (po domače)\nVčeraj so v Ameriki padale tehnološke delnice (Nvidia, Tesla), a pravega strahu ni bilo: obresti so ostale na mestu, ponoči so azijske borze zrasle. Okrepil se je predvsem evro, dolar proti ostalim valutam pa se skoraj ni premaknil. Avstralska centralna banka je obresti pustila pri miru in avstralski dolar je padel na letno dno, jen pa se kljub novicam o japonskem dvigu obresti ni okrepil. Evro je zdaj 21 pipov pod območjem, kjer bi ga radi prodajali. **Kaj bi naredili: danes nič.** Evro bi prodajali šele v petek, po četrtkovi ameriški inflaciji, v 1,0900–1,0926, in samo, če ameriške obrestne stave ostanejo visoke.\n\n## Kaj se je zgodilo včeraj\n**Tehnološke delnice pod pritiskom, a brez bega v varnost.** Nasdaq 100 je padel za 1,64 % (26.454), S&P 500 za 1,02 %, male družbe (Russell) za 1,72 %, VIX je zrasel na 23,3 (vrh 24,7). Sprožilci: Nvidia −5,7 % (zamuda poročila 10-Q, kongresni prepis), Tesla po koncu pogovorov o združitvi s SpaceX, CoreWeave z novo izdajo delnic. Ameriški 2-letni donos se ni premaknil (4,79 %), visokodonosne obveznice so izgubile le 0,25 %, regionalne banke 1,6 %. Ponoči so terminske na ameriške indekse zrasle (+0,4 % / +0,8 %), Azija tudi (Nikkei +0,65 %, Hang Seng +1,0 %, Šanghaj +1,1 %). Evropa je padla le malo (DAX −0,45 %).\n**Domet gibanja:** kratkoročni odziv v enem sektorju. Obresti, kredit in Azija ne kažejo širjenja. Oceno bi nadgradil VIX nad 25 skupaj s padcem 2-letnega donosa in visokodonosnih obveznic. Prvi test sta Nvidijino poročilo in Fed v sredo.\n**Trgovalna teza:** nič. Do valut ni čistega kanala: dolar se ni odzval kot zatočišče, jutri pa vse preglasi Fed.\n\n**Zatočišča so delovala le malo.** DXY je izgubil 0,25 % (104,64), a skoraj v celoti zaradi evra: GBPUSD +0,02 %, AUDUSD −0,01 %, USDCAD +0,30 %. Jen se je okrepil za ≈0,2 % proti vsem razen evru, frank je oslabel (EURCHF +0,49 %), zlato je padlo za 0,4 % in se gibalo skupaj z delnicami. Hipoteza: vlagatelji so delnice prodajali po lastni izbiri, ne pod prisilo (kredit in 2-letni donos mirujeta), zato pravega bega v varnost ni bilo. Upravljavci premoženja so pred Fedom neto dolgi na dolarski indeks (19,6 tisoč pogodb, CFTC 1. 12.), kar je gneča, ne pa dokaz, da dolarska zgodba pojenja.\n\n**Evro najmočnejši, inflacijska pričakovanja nižja.** Evro je zrasel proti vsem: EURUSD +0,38 % na 1,0872, EURGBP +0,38 %, EURCHF +0,49 %. Člani ECB so ponovili, da je dvig 17. 12. pričakovan (Nagel, Moulin, de Cos »merjeno«). Anketa NY Fed: enoletna inflacijska pričakovanja so padla s 3,9 % na 3,5 %. Stave na ameriške obresti so se znižale samo za konec 2027 (december 2027 s 4,705 na 4,68 %), junij 2027 je ostal pri 4,72 %.\n**Domet gibanja:** kratkoročni odziv. Bližnje obrestne stave držijo, evropskih obresti za ponedeljek še nimamo, zato ne vemo, ali je evro zrasel zaradi obresti ali zaradi zapiranja kratkih pozicij. Nadgradil bi ga Fed s samo še enim dvigom v 2027 ali dvig evropskih terminskih mer nad 3,30 %.\n**Trgovalna teza:** EURUSD prodaja ostaja na seznamu za opazovanje. Čakamo v 1,0900–1,0926, vstop ne pred petkom 11. 12. (po četrtkovem CPI). Ovrže jo Fed brez dvigov v 2027 ali stave za junij 2027 pod 4,60 % dva dni zapored (fundamentalno) ter 4-urno zaprtje nad 1,0935 (tehnično).\n\n**Nafta navzdol.** Brent je v ponedeljek padel za 1,9 % na 89,9 (zjutraj 89,6): Iran govori o »poštenem mirovnem predlogu«, ZDA so osem iranskih tankerjev umaknile s seznama sankcij, Mednarodna agencija za energijo pričakuje presežek. Kanadski dolar je tokrat oslabel skupaj z nafto (USDCAD +0,3 %).\n**Domet gibanja:** kratkoročni odziv, drugi teden z istim znakom. Brent je nad pragom 85.\n**Trgovalna teza:** nič pred kanadsko centralno banko v sredo.\n\n**Ponoči: RBA in Japonska.** RBA je soglasno obdržala 4,85 %. Guvernerka je rekla, da »ne ve«, ali je to dovolj, in da bo brezposelnost še narasla. Trg je to vzel kot korak proti znižanju (po Commerzbanku je prvo znižanje do junija 2027 skoraj v celoti vračunano). AUDUSD je padel na letno dno 0,65514 in se vrnil na 0,6578. Kitajski uvoz je zrasel za 41,8 % (najhitreje v petih letih), baker in srebro +2,9 %. Japonski BDP je revidiran na −0,8 % anualizirano. Po Reutersovih virih bo BoJ 18. 12. dvignila na 1,50 %, potem pa bo previdna. Japonski 2-letni donos se je 7. 12. premaknil le za 0,6 bp, zato naš test za jen ni uspel.\n**Domet gibanja:** pri AUD kratkoročni odziv v obstoječem trendu. Pri jenu premalo za obrat.\n**Trgovalna teza:** AUD navzdol prek AUDCAD (zgodnja ideja), odloča BoC v sredo ob 15:45; pogoj »golobja RBA« sicer ni izpolnjen, a se ni uresničilo niti tveganje jastrebje RBA. AUDCAD je četrtič na dnu 0,9343–0,9358, tam ne prodajamo. Za jen ni teze, ideja CHFJPY gre na čakanje.\n\nBias je zdržal. Nenavadno: ponedeljkov »vrh« evra 1,0891 je nastal ob 23. uri v tanki likvidnosti. Pravi vrh je 1,0879, zato naša cona ni bila preizkušena. Bitcoin 47.520 (volatilnost po CNBC nad ravnjo ob propadu FTX).\n\n## Kaj nas čaka danes\nMiren dan pred viharjem. Ob 14:15 ADP, ob 14:30 produktivnost in stroški dela za tretje četrtletje (pričakovano 4,5 % in −1,6 %), oboje z majhnim vplivom. Zvečer je dražba 10-letnih ameriških obveznic: šibka dražba bi dvignila dolge donose, ne Fedovih pričakovanj. Fed danes začenja dvodnevno sejo. Ponoči ob 02:00 RBNZ (pričakovano +25 bp na 3,00 %): pot obresti pod tržno pomeni NZD dol, jastrebja pot pa pokrivanje kratkih. Ob 02:30 kitajska inflacija. Kaj bi spremenilo sliko že danes: stave za junij 2027 pod 4,65 % ali evro, ki s 4-urnim zaprtjem preseže 1,0935 še pred Fedom.\n\n## Glavna zgodba\nTrg dvig Feda v sredo vračunava s približno 96 %, do junija 2027 pa še okoli 43 bp (SOFR: december 2026 4,29 %, marec 2027 4,575 %, junij 2027 4,72 %, december 2027 4,68 %). Septembra je Fed za konec 2027 kazal 4,125 %. Vse je torej v projekcijah: če Fed nariše samo še en dvig v 2027, bo trg moral del stav odstraniti in dolar bo najprej padel. Ker so gneče na isti strani (dolgi dolar, kratki AUD in evro), je lahko padec ob golobjem presenečenju hitrejši od rasti ob jastrebjem. Zato pred Fedom ne prodajamo evra: najverjetnejši prvi premik gre proti ideji in nam da boljšo ceno.\n\n## Dolar in USD pari\nDXY 104,66, EURUSD 1,0868, GBPUSD 1,2993, AUDUSD 0,6578, NZDUSD 0,5404, USDCAD 1,4255, USDCHF 0,8538, USDJPY 160,49. Dolar je obrestna valuta, ne zatočišče. Evro je šibak srednjeročno, ker ECB dviguje v šibko rast (nemška proizvodnja oktober −2,8 %), kratkoročno pa ga podpirajo izjave ECB in zapiranje kratkih pozicij. Avstralski dolar je najšibkejši med blagovnimi valutami: Fed in BoC dvigujeta, RBA stoji. Frank ostaja najšibkejši do četrtkove švicarske seje. Vsak odboj evra v 1,0900–1,0926 po Fedu je kandidat za prodajo, dokler stave za junij 2027 ostanejo nad 4,65 %.\n\n## Zlato\nSpot 3.779, sredina razpona 3.631–3.892. Realni 10-letni donos je 2,89 % (v petih dneh +11 bp), kar bi moralo zlato tlačiti, a ga drži kupovanje kitajske centralne banke (25. mesec zapored) in skladi z velikimi dolgimi pozicijami (neto +92,3 tisoč pogodb). Včeraj se je gibalo z delnicami, ne nasprotno od dolarja. Golobji Fed → ponoven test 3.834–3.892, jastrebji → test 3.631. Do Feda smeri ne izbiramo.\n\n## Delnice, banke, surovine in kripto\nAmeriške delnice padajo zaradi umika iz umetne inteligence, ne zaradi kredita: visokodonosne obveznice mirujejo, regionalne banke so drugi teden pod pritiskom, a stres ostaja lokaliziran. Nvidijino poročilo in Broadcom prideta v sredo, na dan Feda. Nafta (Brent 89,6, WTI 81,2) izgublja premijo za geopolitiko, kar znižuje inflacijska pričakovanja in s tem pritisk na ECB in Bank of England. Za kanadski dolar to pomeni izgubo opore. Baker in srebro rasteta na kitajskih podatkih. Bitcoin je nestabilen (47.520), a brez smeri.\n\n## Obresti\nAmeriški 2-letni 4,79 %, 10-letni 5,00 %, realni 10-letni 2,89 % (7. 12.). Razlika ZDA–evroobmočje pri 2-letnem donosu je bila 4. 12. 177,6 bp (v petih dneh +10,2 bp), novejšega evropskega podatka ni.\n\n## Kaj to pomeni danes\n- **Swing:** prednost ostaja dolarju proti evru (zaupanje nizko, ker je bil evro v ponedeljek najmočnejši), vstop šele od petka: prodaja EURUSD v 1,0900–1,0926, cilji 1,0835 / 1,0790 / 1,0768. AUDCAD prodaja kot zgodnja ideja v 0,9428–0,9467 po BoC. CHFJPY na čakanju.\n- **London (09–11): ni ideje.** Opazuj evro: če 15-minutna sveča zapre nad 1,0880 in tam ostane, je naslednji test 1,0888 in nato cona 1,0900. Tam samo zapiši, ali vidiš zavrnitev (rep iz cone, zaprtje nazaj pod 1,0913, nižji vrh). To je vaja, ne vstop.\n- **New York (14–16): ni ideje.** Samo manjši ameriški podatki, pred Fedom je vsak premik dvosmeren.\n- **Kaj bi pogled obrnilo:** Fed brez dvigov v 2027, stave za junij 2027 pod 4,60 % dva dni zapored, DXY pod 103,48, evropske terminske mere nad 3,30 %, BoC »zadnji dvig«.\n\nViri: cene `data/ohlc/2026-12-08/` (Twelve Data, Yahoo; zajem 08:40 CET), SOFR CME prek Yahoo (08:20 CET), obresti US Treasury (7. 12.) in ECB (4. 12.), MoF JGB (7. 12.), CFTC COT 1. 12. (prek CNBC za dolarski indeks), RBA in Reuters (8. 12.), FXStreet, Investing.com, CNBC, Bloomberg, Kitco (7.–8. 12.).\n"
  },
  "senca": {
   "stanje": "Začeto: 2026-12-01 · Izbral: Dejan · Stanje: 🧪 SENČNI PREIZKUS (PENDING-CHANGES #32). To ni potrjena strategija in ni finančni nasvet. Realnih tradov ne odpiramo.",
@@ -1172,7 +1225,7 @@
   "steti": 5
  },
  "straza_spremlja": {
-  "posodobljeno": "2026-12-07 08:30 CET (jutranja analiza: cone nespremenjene; XAUUSD ravni na razpon 3.631–3.892 do FOMC (napoved J7-02); SR3 pragovi po lestvici 5. 12. (4,65 / 4,60 / 4,50); USDJPY 160,19 = JPY test danes 22:00 CET; ravni = reports/fx/2026-12-07/grafi-konfig.json)",
+  "posodobljeno": "2026-12-08 09:20 CET (jutranja analiza: K1 realna cona 1,0835–1,0851 odstranjena (razveljavljena 7. 12.), dodan razpon pred FOMC; dodan AUDCAD-K5; USDJPY test 160,19 zaključen (padel); ravni = reports/fx/2026-12-08/grafi-konfig.json)",
   "ideje": [
    {
     "id": "EURUSD-K1",
@@ -1180,14 +1233,14 @@
     "smer": "sell",
     "status": "👀",
     "cone": [
-     "1.09–1.0926 (prednostna po FOMC (izvor padca 1. 12.); 4H nad 1,0935 = pade)",
-     "1.0835–1.0851 (realna cona (zavrnila NFP 4. 12.); 4H nad 1,0866 = pade)",
+     "1.09–1.0926 (prednostna po FOMC (izvor padca 1. 12.); 4H nad 1,0935 = pade; 8. 12. nedotaknjena)",
+     "1.088–1.0888 (odpor pred cono (dno 23. 11. + D1 30. 11.))",
      "1.0935–1.099 (rezerva)"
     ],
     "cilji": [
-     "1.079 (cilj 1 (dno 4. 12.))",
-     "1.0768 (cilj 2)",
-     "1.0734 (cilj 3)"
+     "1.0835 (podpora / prvi cilj)",
+     "1.079 (cilj (dno 4. 12.))",
+     "1.0768 (cilj 2)"
     ],
     "razveljavitev": "nad 1.101"
    },
@@ -1212,7 +1265,8 @@
     "smer": "sell",
     "status": "⏸️",
     "cone": [
-     "3834–3892 (odpor (7. 12. vrh 3.823,6 zavrnjen pod njim))"
+     "3834–3892 (odpor (7. 12. vrh 3.823,6 zavrnjen pod njim))",
+     "3795–3799 (manjši odpor 7.–8. 12.)"
     ],
     "cilji": [
      "3753 (podpora 3.726–3.753 (zgornji rob))",
@@ -1243,11 +1297,27 @@
      "161.04–161.48 (odpor - test JPY po FOMC (nad 161,5 = jen brez podpore))"
     ],
     "cilji": [
-     "160.19 (podpora / test Kyodo (pon 22:00 CET pod = JPY test opravljen))",
+     "160.19 (podpora 160,14–160,19 (JPY test 7. 12. padel))",
      "159.39 (D1 pod = razpon prebit navzdol)",
      "158.42 (dno 20. 11.)"
     ],
     "razveljavitev": "nad 163.98"
+   },
+   {
+    "id": "AUDCAD-K5",
+    "instrument": "AUDCAD",
+    "smer": "sell",
+    "status": "💡",
+    "cone": [
+     "0.9428–0.9467 (glavna (prednostna po BoC 9. 12.); 4H nad 0,9500 = pade)",
+     "0.938–0.9396 (plitva, dvakrat preizkušena; 15M nad 0,9405 = pade)"
+    ],
+    "cilji": [
+     "0.9343 (dno razpona (četrti dotik) – D1 pod = preboj)",
+     "0.9325 (cilj 1)",
+     "0.9262 (cilj 2)"
+    ],
+    "razveljavitev": "nad 0.9514"
    }
   ],
   "obresti": [
@@ -1286,6 +1356,12 @@
   }
  },
  "razlozeno": [
+  {
+   "datum": "2026-12-08",
+   "tema": "Kako trg bere CB, ki ne naredi nič (načrt točka 10, delno): trg bere naslednjo potezo proti vračunanemu (RBA »ne vemo« + višja brezposelnost ob vračunanem znižanju do jun. 27 → AUD letno dno); vprašanje po seji: potrdila / zavrnila / pustila odprto; odprto = cena sledi relativni zgodbi (Fed, BoC dvigujeta). Dodatek: rep ob menjavi dneva (23:00 CET, EURUSD 1,0891) ni test cone – preverba z uro, drugimi dolarskimi pari, zaprtjem sveče",
+   "raven": "1",
+   "povezava": "/forex/analize?mapa=2026-12-08&p=fx-analyses.html"
+  },
   {
    "datum": "2026-12-07",
    "tema": "Ponovljena objava ni nova informacija: EA BDP ima tri ocene za isto četrtletje, trg reagira na prvo, kasnejše le ob reviziji; gib pred objavo brez premika obresti (EURUSD +30 pipov ob 9:00) ni »odziv na podatek«, ampak tok/pozicioniranje (hipoteza)",
@@ -2165,7 +2241,7 @@
    "impact": "Medium",
    "estimate": "3.8%",
    "previous": "4.6%",
-   "actual": null
+   "actual": "3.6%"
   },
   {
    "title": "Current Account n.s.a.",
@@ -2175,7 +2251,7 @@
    "impact": "Medium",
    "estimate": "2769.0¥",
    "previous": "2372.0¥",
-   "actual": null
+   "actual": "1.903¥"
   },
   {
    "title": "Gross Domestic Product (QoQ)",
@@ -2185,7 +2261,7 @@
    "impact": "High",
    "estimate": "0.0%",
    "previous": "0.0%",
-   "actual": null
+   "actual": "-0.2%"
   },
   {
    "title": "Gross Domestic Product Annualized",
@@ -2195,7 +2271,7 @@
    "impact": "Medium",
    "estimate": "0.0%",
    "previous": "-0.1%",
-   "actual": null
+   "actual": "-0.8%"
   },
   {
    "title": "Gross Domestic Product Deflator (YoY)",
@@ -2205,7 +2281,7 @@
    "impact": "Medium",
    "estimate": "2.4%",
    "previous": "2.4%",
-   "actual": null
+   "actual": "2.5%"
   },
   {
    "title": "BRC Like-For-Like Retail Sales (YoY)",
@@ -2215,67 +2291,67 @@
    "impact": "Medium",
    "estimate": "1.3%",
    "previous": "1.1%",
-   "actual": null
+   "actual": "0.2%"
   },
   {
    "title": "Exports (YoY)",
    "country": "CNY",
    "date": "2026-12-08",
-   "time": "04:00",
+   "time": "03:30",
    "impact": "Medium",
    "estimate": "30.5%",
    "previous": "35.2%",
-   "actual": null
+   "actual": "30.2%"
   },
   {
    "title": "Exports (YoY) CNY",
    "country": "CNY",
    "date": "2026-12-08",
-   "time": "04:00",
+   "time": "03:30",
    "impact": "Medium",
    "estimate": null,
    "previous": "28.7%",
-   "actual": null
+   "actual": "23.4%"
   },
   {
    "title": "Imports (YoY)",
    "country": "CNY",
    "date": "2026-12-08",
-   "time": "04:00",
+   "time": "03:30",
    "impact": "Medium",
    "estimate": "40.0%",
    "previous": "41.6%",
-   "actual": null
+   "actual": "41.8%"
   },
   {
    "title": "Imports (YoY) CNY",
    "country": "CNY",
    "date": "2026-12-08",
-   "time": "04:00",
+   "time": "03:30",
    "impact": "Medium",
    "estimate": null,
    "previous": "34.7%",
-   "actual": null
+   "actual": "34.3%"
   },
   {
    "title": "Trade Balance CNY",
    "country": "CNY",
    "date": "2026-12-08",
-   "time": "04:00",
+   "time": "03:30",
    "impact": "Medium",
    "estimate": "745.0",
    "previous": "712.78",
-   "actual": null
+   "actual": "791.03"
   },
   {
    "title": "Trade Balance USD",
    "country": "CNY",
    "date": "2026-12-08",
-   "time": "04:00",
+   "time": "03:30",
    "impact": "Medium",
    "estimate": "122.0$",
    "previous": "105.28$",
-   "actual": null
+   "actual": "117.54$"
   },
   {
    "title": "Consumer Confidence",
@@ -2285,7 +2361,7 @@
    "impact": "Medium",
    "estimate": null,
    "previous": "119.9",
-   "actual": null
+   "actual": "119.7"
   },
   {
    "title": "RBA Interest Rate Decision",
@@ -2335,7 +2411,7 @@
    "impact": "Medium",
    "estimate": null,
    "previous": "0.4%",
-   "actual": null
+   "actual": "-2.4%"
   },
   {
    "title": "Industrial Production s.a. (MoM)",
@@ -2345,7 +2421,7 @@
    "impact": "Medium",
    "estimate": "-0.2%",
    "previous": "0.7%",
-   "actual": null
+   "actual": "-2.8%"
   },
   {
    "title": "ECB's Lane speech",
@@ -3143,7 +3219,7 @@
    "date": "2026-12-15",
    "time": "09:00",
    "impact": "Medium",
-   "estimate": null,
+   "estimate": "4.1%",
    "previous": "4.1%",
    "actual": null
   },
@@ -4240,6 +4316,19 @@
  ],
  "porocila": [
   {
+   "mapa": "2026-12-08",
+   "porocila": [
+    {
+     "datoteka": "fx-news-fundamentals.html",
+     "naslov": "FX News & Fundamentals – 8. 12. 2026 (jutro)"
+    },
+    {
+     "datoteka": "fx-analyses.html",
+     "naslov": "FX Analyses – 8. 12. 2026 (jutro)"
+    }
+   ]
+  },
+  {
    "mapa": "2026-12-07-pred-ny",
    "porocila": [
     {
@@ -4410,14 +4499,14 @@
     {
      "#": "O1",
      "Znak": "Fundament: jastrebja RBA (»nadaljnje zaostrovanje ni izključeno«) ali BoC »to je zadnji dvig«",
-     "Stanje": "⏳ čaka",
-     "Kdaj/zakaj se je spremenil": "RBA 8. 12. 04:30 · BoC 9. 12. 15:45"
+     "Stanje": "❌ RBA (8. 12.: mirovanje 4,85 %, »ne vemo«, brez namiga o dvigu) · ⏳ BoC 9. 12. 15:45",
+     "Kdaj/zakaj se je spremenil": "RBA izjava prek Reuters 8. 12. 04:30; Bullock PK (FXStreet 05:30–06:12)"
     },
     {
      "#": "O2",
      "Znak": "Trg: Brent pod ≈85 USD (CAD izgubi oporo) ali skok bakra/delnic (AUD)",
-     "Stanje": "❌",
-     "Kdaj/zakaj se je spremenil": "Brent 91,6; baker +1,1 % v tednu"
+     "Stanje": "❌ (bliže) – Brent 89,6 (pon. −1,9 %), baker +2,9 % 8. 12. zjutraj",
+     "Kdaj/zakaj se je spremenil": "Yahoo BZ=F, HG=F 8. 12. 07:30 UTC"
     },
     {
      "#": "O3",
@@ -4490,7 +4579,7 @@
      "Pomen za zgodbo": ""
     }
    ],
-   "md": "\nPosodobljeno: 2026-12-07 09:00 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, RC, IA) · Zadnji podatki: Twelve Data spot do 7. 12. 07:00 UTC, Yahoo SR3 7. 12. 06:53 UTC, COT 1. 12., novice do 7. 12. 08:05 CET\n\n## Za Dejana (po domače)\nTo je par avstralskega proti kanadskemu dolarju – brez ameriškega dolarja, zato ni odvisen od odločitve ameriške centralne banke. Kanada ima boljše podatke od pričakovanj (rast, zaposlovanje) in njena centralna banka v sredo verjetno spet dvigne obresti, Avstralija pa ima šibkejše podatke in njena banka v torek verjetno miruje. Par je zato padal pet tednov zapored (−5,2 %) in je zdaj na močni podpori, zato ga na dnu ne prodajamo. Čakamo, ali se po obeh odločitvah centralnih bank vrne višje, v 0,9428–0,9467. Če bi avstralska banka zvenela ostro ali bi kanadska rekla »to je zadnji dvig«, ideja pade.\n\n## Jutro 7. 12. – kaj je novo\nFaza brez spremembe (💡). Ponoči lažni preboj: dno 0,93434 (02:00 CET) pod dvojnim dnom 0,9353, zaprtje nazaj nad (0,93584) – pobiranje stopov, ne preboj; plitva cona 0,9380–0,9396 nedotaknjena. Brent +1,5 % (93,0; Fudžejra, Huti) – CAD se ni odzval, ta teden ga vodi BoC. Čakamo: RBA 8. 12., BoC 9. 12. 15:45, prvo okno čet 10. 12. London. Opozorilo (RC): K1 in K5 imata skupno nit – nafto.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (AUD BEARISH · CAD tedensko BULLISH, srednjeročno NEVTRALNO) |\n| Faza | ZGODBA DRŽI (pozna – gibanje je staro 5 tednov) |\n| Swing ideja | 💡 IDEJA (K5 v watchlist/ACTIVE.md) – po RBA 8. 12. in BoC 9. 12. |\n| Zaupanje | NIZKA – par raztegnjen, dve CB v 36 urah, rekordni kratki AUD, vračunanost obeh CB ni izmerjena |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO (CA):** BDP Q3 anualizirano 2,2 % (pričakovano 1,5 %), LFS nov. +23,9 tis. (20 tis.), brezposelnost 6,4 % (6,6 %), plače 2,3–2,4 % (koledar 30. 11. in 4. 12.; StatCan 4. 12.). TD in RBC: BoC 9. 12. dvig na 2,75 %, »skoraj v celoti vračunan« (FXStreet 4. 12.).\n- **DEJSTVO (AU):** BDP Q3 0,3 % q/q (0,5 %), storitveni PMI 46,3, inflacijski kazalnik TD-MI 4,3 % (4,9 %). ING: RBA 8. 12. miruje pri 4,85 % (FXStreet 4. 12.).\n- **DEJSTVO (cena):** AUDCAD 0,9874 (28. 10.) → 0,9358 (4. 12.), −5,2 %, pet zaporednih padajočih tednov; teden −1,22 % (Twelve Data).\n- **DEJSTVO (COT 1. 12.):** AUD neto −167,4 tis. (z −184,8; upravljavci premoženja pokrivajo +39,7 tis.); CAD −65,1 tis. (−30,1 tis.; upravljavci premoženja prešli v kratke) (CFTC).\n- **INTERPRETACIJA (FA):** obrestna razlika AU−CA (4,85 − 2,50 = 235 bp) se oža z obeh strani: BoC dviguje ob podatkih nad pričakovanji, RBA je na vrhu ob podatkih pod pričakovanji. Ideja ni stava na Fed.\n- **Kaj je vračunano:** veliko – dvig BoC in mirovanje RBA. ❓ Vračunanost v bp ni izmerjena (AU in CA 2Y / OIS nista v zajemu – IA).\n- **INTERPRETACIJA (IA):** brezposelnost v Kanadi je padla delno zaradi manjšega iskanja dela (StatCan), plače rastejo počasi – BoC lahko dvig označi kot zadnjega.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz (podatek, vir, čas) |\n|---|---|---|---|\n| P1 | BoC dviguje ob podatkih nad pričakovanji | ✅ | BDP 2,2 %, LFS +23,9 tis. (30. 11., 4. 12.) |\n| P2 | RBA miruje ob podatkih pod pričakovanji | ✅ | BDP 0,3 %, PMI 46,3 (2. 12.) |\n| P3 | CAD se je odklopil od nafte | ✅ | USDCAD −0,26 % ob Brentu −4 % (teden) |\n| P4 | Cena potrjuje: nižja dna | ✅ | 5 tednov zapored nižje, dno 0,9353 (4. 12.) |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača navzgor)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil |\n|---|---|---|---|\n| O1 | Fundament: jastrebja RBA (»nadaljnje zaostrovanje ni izključeno«) ali BoC »to je zadnji dvig« | ⏳ čaka | RBA 8. 12. 04:30 · BoC 9. 12. 15:45 |\n| O2 | Trg: Brent pod ≈85 USD (CAD izgubi oporo) ali skok bakra/delnic (AUD) | ❌ | Brent 91,6; baker +1,1 % v tednu |\n| O3 | Tokovi: nadaljnje zapiranje kratkih AUD / dodajanje kratkih CAD | ⏳ delno (AUD kratki −17,4 tis.; CAD kratki rastejo) | CFTC 1. 12.; naslednji COT 11. 12. |\n| O4 | Tehnika: 4H nad 0,9500, D1 nad 0,9514 | ❌ | zaprtje 0,9358 (4. 12.); 8. 12. 07:00 UTC 0,9374, vrh 7. 12. 0,93939 |\n\nPravilo: obrat = vsaj en fundamentalni + en tržni + tehnični znak ✅. Samo tehnični znak = pullback.\n\n## Tehnične cone (technical-analyst 5. 12., posodobljeno 8. 12. ≈09:05 CET; Twelve Data spot, zajem 8. 12. 07:40 UTC; ATR14 D1 = 73 pipov)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam (kdo tam stoji) | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Vrh 27. 11. | 0,9500–0,9514 | D1/4H | odpor | zadnji D1 nižji vrh in vrh konsolidacije | **D1 nad 0,9514 = projekcija pade**; 4H nad 0,9500 = glavna cona pade |\n| Glavna prodajna | 0,9428–0,9467 | 4H/1H | odpor (konsolidacija pred prebojem) | 1.–3. 12. tri dni stal tu, nato padel; kupci v izgubi zapirajo na nič | **prednostna cona po BoC** (8. 12.: plitva je že dvakrat preizkušena) |\n| Plitva prodajna | 0,9380–0,9396 | 1H | odpor | konsolidacija 4. 12. pred NFP, vrh sunka 0,93955 | **7. 12. dvakrat preizkušena** (0,93882 ob 11:00, 0,93939 ob 19:00 UTC; najvišje 1H zaprtje 0,93917), zavrnjena brez zaprtja nad 0,9396 → šibkejša; 15M zaprtje nad 0,9405 = pade |\n| Razpon 7.–8. 12. | 0,9343–0,9394 | 1H/4H | razpon pred BoC | dno 7. 12. 0,93434, dno po RBA 0,93454 (8. 12. 01:00 UTC) | cena v sredini; na robovih ne lovimo |\n| Dvojno/trojno dno / HTF | 0,9343–0,9358 | D1 | podpora | dna 25. 11., 4. 12. (0,9353) in repi 7.–8. 12. (0,93434/0,93454), raven preboja iz jan. 2026; D1 zaprtja so vsa nad 0,9358 | **proti ideji** – kupci tu trikrat branili; D1 zaprtje pod 0,9343 = preboj |\n| Cilj 1 | 0,9325 | D1 | odpor jan. 2026 | vrhovi konsolidacije 8.–20. 1. 2026 | |\n| Cilj 2 | 0,9262 | D1 | dno jan. 2026 | dno konsolidacije 14. 1. 2026 | |\n- Raztegnjenost: zaprtje 2,7 ATR pod 20-dnevnim (0,9554) in 5,2 ATR pod 50-dnevnim povprečjem (0,9739) – na trenutni ceni ne prodajamo.\n- Kje bi čakali: 0,9428–0,9467 (ali 0,9380–0,9396), ne pred BoC 9. 12. 15:45; prvo okno čet 10. 12. London; potrditev na 15M (zavrnitev, nižji vrh, preboj manjšega dna); 15M zaprtje nad 0,9475 (glavna) oz. 0,9405 (plitva) = ideje ni.\n- Zakaj naj bi cona zdržala: kupci iz konsolidacije 1.–3. 12. so v izgubi in zapirajo na nič, prodajalci, ki so vstopili ob kanadskih podatkih, branijo pozicije.\n- Tehnična razveljavitev (ni sprememba biasa): 4H nad 0,9500, D1 nad 0,9514.\n- Graf: `watchlist/teze/grafi/AUDCAD.svg`.\n\n## Kaj čakamo (naslednji katalizatorji z urami SLO)\nTeden 7.–11. 12. (CET): tor 8. 12. 04:00 kitajska trgovina · 04:30 RBA · sre 9. 12. 15:45 BoC · prvo okno čet 10. 12. London (po obeh).\n- 8. 12. 04:30 RBA (PK 05:30) · 9. 12. 15:45 BoC (PK 16:30) · 10. 12. 01:00 AU inflacijska pričakovanja · 11. 12. 21:30 COT · 14. 12. 14:30 CA CPI.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-06 19:40 | brez spremembe con; K5 pade na tretje mesto in ni predstavljen kot glavna ideja | IA/FA 6. 12.: dva binarna dogodka (RBA, BoC), raztegnjen par, rekordni kratki AUD, kitajski uvoz +41,6 % (koledar) = tveganje odboja | 💡 ostaja; poročilo `reports/weekly/2026-12-06-outlook.md` |\n| 2026-12-05 10:25 | Prva sestavljanka; faza ZGODBA DRŽI (pozna) | CA BDP 2,2 % in LFS +23,9 tis. ob BoC dvigu; AU BDP 0,3 %, RBA miruje; par −5,2 % v 5 tednih (FA/TA 5. 12.); IA: vračunanost ni izmerjena | K5 💡 (NIZKA), po RBA in BoC; nadomesti AUD izpostavljenost prek K2; poročilo `reports/weekly/2026-12-05-review.md` |\n",
+   "md": "\nPosodobljeno: 2026-12-07 09:00 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, RC, IA) · Zadnji podatki: Twelve Data spot do 7. 12. 07:00 UTC, Yahoo SR3 7. 12. 06:53 UTC, COT 1. 12., novice do 7. 12. 08:05 CET\n\n## Za Dejana (po domače)\nTo je par avstralskega proti kanadskemu dolarju – brez ameriškega dolarja, zato ni odvisen od odločitve ameriške centralne banke. Kanada ima boljše podatke od pričakovanj (rast, zaposlovanje) in njena centralna banka v sredo verjetno spet dvigne obresti, Avstralija pa ima šibkejše podatke in njena banka v torek verjetno miruje. Par je zato padal pet tednov zapored (−5,2 %) in je zdaj na močni podpori, zato ga na dnu ne prodajamo. Čakamo, ali se po obeh odločitvah centralnih bank vrne višje, v 0,9428–0,9467. Če bi avstralska banka zvenela ostro ali bi kanadska rekla »to je zadnji dvig«, ideja pade.\n\n## Jutro 7. 12. – kaj je novo\n**8. 12. (jutro):** faza brez spremembe (💡). RBA mirovanje brez smeri → pogoj (1) »golobja RBA« **ni izpolnjen**, tveganje jastrebje RBA pa se ni uresničilo (IA 8. 12.; trg vračunava znižanje do jun. 2027 po Commerzbanku – OIS ❓). Par četrtič na dnu 0,9343–0,9358 (25. 11., 4., 7., 8. 12.; 0,93454), zdaj 0,9374. Nafta −3,6 % v dveh dneh jemlje CAD oporo (USDCAD +0,3 %) – proti ideji. Prednost ima glavna cona 0,9428–0,9467 po BoC (sre 15:45). IA: korelacija EURUSD–AUDCAD ≈0 (60 dni) – skupna je le hipoteza odboja AUD ob golobjem Fedu. NBC: BoC dec. dvig, jan. pavza → »zadnji dvig« ni robno tveganje.\n\n7. 12.: Faza brez spremembe (💡). Ponoči lažni preboj: dno 0,93434 (02:00 CET) pod dvojnim dnom 0,9353, zaprtje nazaj nad (0,93584) – pobiranje stopov, ne preboj; plitva cona 0,9380–0,9396 nedotaknjena. Brent +1,5 % (93,0; Fudžejra, Huti) – CAD se ni odzval, ta teden ga vodi BoC. Čakamo: RBA 8. 12., BoC 9. 12. 15:45, prvo okno čet 10. 12. London. Opozorilo (RC): K1 in K5 imata skupno nit – nafto.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (AUD BEARISH · CAD tedensko BULLISH, srednjeročno NEVTRALNO) |\n| Faza | ZGODBA DRŽI (pozna – gibanje je staro 5 tednov) |\n| Swing ideja | 💡 IDEJA (K5 v watchlist/ACTIVE.md) – po RBA 8. 12. in BoC 9. 12. |\n| Zaupanje | NIZKA – par raztegnjen, dve CB v 36 urah, rekordni kratki AUD, vračunanost obeh CB ni izmerjena |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO (CA):** BDP Q3 anualizirano 2,2 % (pričakovano 1,5 %), LFS nov. +23,9 tis. (20 tis.), brezposelnost 6,4 % (6,6 %), plače 2,3–2,4 % (koledar 30. 11. in 4. 12.; StatCan 4. 12.). TD in RBC: BoC 9. 12. dvig na 2,75 %, »skoraj v celoti vračunan« (FXStreet 4. 12.).\n- **DEJSTVO (AU):** BDP Q3 0,3 % q/q (0,5 %), storitveni PMI 46,3, inflacijski kazalnik TD-MI 4,3 % (4,9 %). ING: RBA 8. 12. miruje pri 4,85 % (FXStreet 4. 12.).\n- **DEJSTVO (cena):** AUDCAD 0,9874 (28. 10.) → 0,9358 (4. 12.), −5,2 %, pet zaporednih padajočih tednov; teden −1,22 % (Twelve Data).\n- **DEJSTVO (COT 1. 12.):** AUD neto −167,4 tis. (z −184,8; upravljavci premoženja pokrivajo +39,7 tis.); CAD −65,1 tis. (−30,1 tis.; upravljavci premoženja prešli v kratke) (CFTC).\n- **INTERPRETACIJA (FA):** obrestna razlika AU−CA (4,85 − 2,50 = 235 bp) se oža z obeh strani: BoC dviguje ob podatkih nad pričakovanji, RBA je na vrhu ob podatkih pod pričakovanji. Ideja ni stava na Fed.\n- **Kaj je vračunano:** veliko – dvig BoC in mirovanje RBA. ❓ Vračunanost v bp ni izmerjena (AU in CA 2Y / OIS nista v zajemu – IA).\n- **INTERPRETACIJA (IA):** brezposelnost v Kanadi je padla delno zaradi manjšega iskanja dela (StatCan), plače rastejo počasi – BoC lahko dvig označi kot zadnjega.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz (podatek, vir, čas) |\n|---|---|---|---|\n| P1 | BoC dviguje ob podatkih nad pričakovanji | ✅ | BDP 2,2 %, LFS +23,9 tis. (30. 11., 4. 12.) |\n| P2 | RBA miruje ob podatkih pod pričakovanji | ✅ | BDP 0,3 %, PMI 46,3 (2. 12.) |\n| P3 | CAD se je odklopil od nafte | ✅ | USDCAD −0,26 % ob Brentu −4 % (teden) |\n| P4 | Cena potrjuje: nižja dna | ✅ | 5 tednov zapored nižje, dno 0,9353 (4. 12.) |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača navzgor)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil |\n|---|---|---|---|\n| O1 | Fundament: jastrebja RBA (»nadaljnje zaostrovanje ni izključeno«) ali BoC »to je zadnji dvig« | ❌ RBA (8. 12.: mirovanje 4,85 %, »ne vemo«, brez namiga o dvigu) · ⏳ BoC 9. 12. 15:45 | RBA izjava prek Reuters 8. 12. 04:30; Bullock PK (FXStreet 05:30–06:12) |\n| O2 | Trg: Brent pod ≈85 USD (CAD izgubi oporo) ali skok bakra/delnic (AUD) | ❌ (bliže) – Brent 89,6 (pon. −1,9 %), baker +2,9 % 8. 12. zjutraj | Yahoo BZ=F, HG=F 8. 12. 07:30 UTC |\n| O3 | Tokovi: nadaljnje zapiranje kratkih AUD / dodajanje kratkih CAD | ⏳ delno (AUD kratki −17,4 tis.; CAD kratki rastejo) | CFTC 1. 12.; naslednji COT 11. 12. |\n| O4 | Tehnika: 4H nad 0,9500, D1 nad 0,9514 | ❌ | zaprtje 0,9358 (4. 12.); 8. 12. 07:00 UTC 0,9374, vrh 7. 12. 0,93939 |\n\nPravilo: obrat = vsaj en fundamentalni + en tržni + tehnični znak ✅. Samo tehnični znak = pullback.\n\n## Tehnične cone (technical-analyst 5. 12., posodobljeno 8. 12. ≈09:05 CET; Twelve Data spot, zajem 8. 12. 07:40 UTC; ATR14 D1 = 73 pipov)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam (kdo tam stoji) | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Vrh 27. 11. | 0,9500–0,9514 | D1/4H | odpor | zadnji D1 nižji vrh in vrh konsolidacije | **D1 nad 0,9514 = projekcija pade**; 4H nad 0,9500 = glavna cona pade |\n| Glavna prodajna | 0,9428–0,9467 | 4H/1H | odpor (konsolidacija pred prebojem) | 1.–3. 12. tri dni stal tu, nato padel; kupci v izgubi zapirajo na nič | **prednostna cona po BoC** (8. 12.: plitva je že dvakrat preizkušena) |\n| Plitva prodajna | 0,9380–0,9396 | 1H | odpor | konsolidacija 4. 12. pred NFP, vrh sunka 0,93955 | **7. 12. dvakrat preizkušena** (0,93882 ob 11:00, 0,93939 ob 19:00 UTC; najvišje 1H zaprtje 0,93917), zavrnjena brez zaprtja nad 0,9396 → šibkejša; 15M zaprtje nad 0,9405 = pade |\n| Razpon 7.–8. 12. | 0,9343–0,9394 | 1H/4H | razpon pred BoC | dno 7. 12. 0,93434, dno po RBA 0,93454 (8. 12. 01:00 UTC) | cena v sredini; na robovih ne lovimo |\n| Dvojno/trojno dno / HTF | 0,9343–0,9358 | D1 | podpora | dna 25. 11., 4. 12. (0,9353) in repi 7.–8. 12. (0,93434/0,93454), raven preboja iz jan. 2026; D1 zaprtja so vsa nad 0,9358 | **proti ideji** – kupci tu trikrat branili; D1 zaprtje pod 0,9343 = preboj |\n| Cilj 1 | 0,9325 | D1 | odpor jan. 2026 | vrhovi konsolidacije 8.–20. 1. 2026 | |\n| Cilj 2 | 0,9262 | D1 | dno jan. 2026 | dno konsolidacije 14. 1. 2026 | |\n- Raztegnjenost: zaprtje 2,7 ATR pod 20-dnevnim (0,9554) in 5,2 ATR pod 50-dnevnim povprečjem (0,9739) – na trenutni ceni ne prodajamo.\n- Kje bi čakali: 0,9428–0,9467 (ali 0,9380–0,9396), ne pred BoC 9. 12. 15:45; prvo okno čet 10. 12. London; potrditev na 15M (zavrnitev, nižji vrh, preboj manjšega dna); 15M zaprtje nad 0,9475 (glavna) oz. 0,9405 (plitva) = ideje ni.\n- Zakaj naj bi cona zdržala: kupci iz konsolidacije 1.–3. 12. so v izgubi in zapirajo na nič, prodajalci, ki so vstopili ob kanadskih podatkih, branijo pozicije.\n- Tehnična razveljavitev (ni sprememba biasa): 4H nad 0,9500, D1 nad 0,9514.\n- Graf: `watchlist/teze/grafi/AUDCAD.svg`.\n\n## Kaj čakamo (naslednji katalizatorji z urami SLO)\nTeden 7.–11. 12. (CET): tor 8. 12. 04:00 kitajska trgovina · 04:30 RBA · sre 9. 12. 15:45 BoC · prvo okno čet 10. 12. London (po obeh).\n- 8. 12. 04:30 RBA (PK 05:30) · 9. 12. 15:45 BoC (PK 16:30) · 10. 12. 01:00 AU inflacijska pričakovanja · 11. 12. 21:30 COT · 14. 12. 14:30 CA CPI.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-08 09:15 | O1 RBA del ❌; pogoj (1) ni izpolnjen (tveganje se ni uresničilo); plitva cona dvakrat preizkušena | RBA 4,85 % brez smeri (Reuters 8. 12.); četrti dotik dna 0,93454 (TA/IA 8. 12.); Brent 89,6 | K5 ostane 💡; prednost 0,9428–0,9467 po BoC 9. 12.; poročilo `reports/fx/2026-12-08/` |\n| 2026-12-06 19:40 | brez spremembe con; K5 pade na tretje mesto in ni predstavljen kot glavna ideja | IA/FA 6. 12.: dva binarna dogodka (RBA, BoC), raztegnjen par, rekordni kratki AUD, kitajski uvoz +41,6 % (koledar) = tveganje odboja | 💡 ostaja; poročilo `reports/weekly/2026-12-06-outlook.md` |\n| 2026-12-05 10:25 | Prva sestavljanka; faza ZGODBA DRŽI (pozna) | CA BDP 2,2 % in LFS +23,9 tis. ob BoC dvigu; AU BDP 0,3 %, RBA miruje; par −5,2 % v 5 tednih (FA/TA 5. 12.); IA: vračunanost ni izmerjena | K5 💡 (NIZKA), po RBA in BoC; nadomesti AUD izpostavljenost prek K2; poročilo `reports/weekly/2026-12-05-review.md` |\n",
    "graf": "/forexai/_teze/AUDCAD.svg"
   },
   {
@@ -4505,8 +4594,8 @@
     {
      "#": "O1",
      "Znak": "Fundament: jastrebja RBA 8. 12. ali šibek NFP 4. 12.",
-     "Stanje": "⏳ delno ✅ (NFP −6 tis. na dolarski strani); RBA čaka",
-     "Kdaj/zakaj se je spremenil": "BLS 4. 12.; RBA 8. 12. 04:30 SLO"
+     "Stanje": "delno ✅ (NFP −6 tis. na dolarski strani); RBA ❌ (8. 12. mirovanje brez namiga o dvigu)",
+     "Kdaj/zakaj se je spremenil": "BLS 4. 12.; RBA 8. 12. 04:30 SLO (Reuters)"
     },
     {
      "#": "O2",
@@ -4577,17 +4666,17 @@
      "Pomen za zgodbo": ""
     }
    ],
-   "md": "\nPosodobljeno: 2026-12-07 09:00 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, RC, IA) · Zadnji podatki: Twelve Data spot do 7. 12. 07:00 UTC, Yahoo SR3 7. 12. 06:53 UTC, COT 1. 12., novice do 7. 12. 08:05 CET\n\n## Za Dejana (po domače)\nAvstralski dolar je teden končal 1 % nižje, a v petek je po slabem ameriškem poročilu o zaposlovanju skočil točno do našega območja 0,6600–0,6612 in se od tam vrnil. Dnevna sveča je zaprla nazaj nad prejšnjim dnom (0,6558), zato padec skozi dno še ni potrjen. Vlagatelji, ki so stavili proti AUD, so svoje stave prvič zmanjšali. Idejo za AUDUSD smo zato začasno umaknili na čakanje: zgodba šibkega AUD ostaja, a jo raje spremljamo prek para AUDCAD, da ne bi dvakrat stavili na isto (na šibek AUD in na močan dolar hkrati).\n\n## Jutro 7. 12. – kaj je novo\nFaza brez spremembe (⏸️ – podvaja USD in AUD). Ponoči 0,65695–0,65913, zdaj 0,6588, med 0,6555 in 0,6600. Čakamo RBA tor 8. 12. 04:30 CET (pričak. mirovanje 4,85 %; ostro mirovanje ob CPI 4,9 % = tveganje pokrivanja rekordnih kratkih −167,4 tis.) in kitajsko trgovino 04:00.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (AUD srednje, tedensko, dnevno) · USD dnevni NEVTRALNO do FOMC |\n| Faza | ZGODBA DRŽI (pozicioniranje proti – kratki se zapirajo; D1 preboj ni potrjen) |\n| Swing ideja | ⏸️ WAIT (K2 umaknjen 5. 12. – podvaja USD s K1 in AUD s K5 AUDCAD) |\n| Zaupanje | NIZKA |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO:** BDP Q3 0,3 % proti 0,5 % (2. 12.); mediji pričakujejo dolgo pavzo RBA pri 4,85 % (StanChart prek FXStreet 3. 12.).\n- **DEJSTVO:** 4. 12. AUDUSD 0,6628 → 0,6555 (Twelve Data 02:00–10:00 SLO), 1H zaprtja 0,6585 (06:00) in 0,6559 (10:00). Hkrati Nikkei −2,7 %, Hang Seng −1,3 %, baker −1,7 %, AUDJPY −0,9 %.\n- **DEJSTVO:** COT: špekulanti neto kratko AUD −184,8 tis., najnižje od začetka serije jan. 2025 (CFTC 24. 11.).\n- **INTERPRETACIJA (SA):** padec = (2) sprememba sentimenta (risk-off v Aziji) + delno (4) pričakovanja RBA (❓ ni OIS). Izčrpanost je popustila, a ni dokazano končana.\n- **Lekcija:** izčrpanost pomeni »ta kanal ne potisne več«, ne pa »cena ne bo padla« – drug kanal (risk-off) je AUD potisnil brez domačega podatka.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz |\n|---|---|---|---|\n| P1 | Šibkejša domača rast → mehkejša RBA | ✅ | BDP 0,3 % (2. 12.) |\n| P2 | Močan USD (Fed) | ✅ | DXY 105,22 (4. 12.) |\n| P3 | Cena sledi slabim novicam | ✅ (od 4. 12.) | 1H zaprtje 0,6559 pod 0,6600 |\n| P4 | Risk-off / baker | ✅ | Nikkei −2,7 %, baker −1,7 % (4. 12.) |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača navzgor)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil |\n|---|---|---|---|\n| O1 | Fundament: jastrebja RBA 8. 12. ali šibek NFP 4. 12. | ⏳ delno ✅ (NFP −6 tis. na dolarski strani); RBA čaka | BLS 4. 12.; RBA 8. 12. 04:30 SLO |\n| O2 | Trg: baker in delnice nazaj gor | ❌ mešano | baker +1,1 % v tednu, a Nikkei/Hang Seng 4. 12. dol, Nasdaq 100 −2,6 % |\n| O3 | Tokovi: COT pokaže zapiranje rekordnih kratkih | ⏳ delno ✅ | neto −184,8 → −167,4 tis.; upravljavci premoženja +39,7 tis., vzvodni −26,4 tis. (CFTC 1. 12.) |\n| O4 | Tehnika: 4H zaprtje nad 0,6630, D1 nad 0,6668 | ❌ (vrh po NFP 0,66068, zaprtje 0,6585) | Twelve Data 4. 12. |\n\nPravilo: obrat = vsaj en fundamentalni + en tržni + tehnični znak ✅.\n\n## Tehnične cone (technical-analyst 5. 12., Twelve Data spot)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Vrh razpona | 0,6668 | D1 | odpor | vrh 30. 11. | D1 nad = projekcija pade |\n| Zadnji nižji vrh | 0,6628–0,6630 | 4H | odpor | vrh 4. 12. 00:00 UTC | 4H nad = cona pade |\n| Prodajna | 0,6600–0,6612 | 1H/4H | odpor (prebita podpora) | ujeti kupci 2.–3. 12.; 4. 12. zavrnila NFP sunek (0,66068) | **8. 12.: dvakrat preizkušena** (7. 12. vrh 0,66063, 4H 08:00 UTC; zavrnjena) – šibkejša |\n| Dno razpona | 0,6551–0,6558 | D1 | podpora | dna 25. 11., 4. 12. in po RBA 8. 12. (0,65514, 4H 04:00 UTC = letno dno) | **D1 zaprtje pod 0,6551 = preboj potrjen**; 8. 12. drugi lažni preboj (07:00 UTC spet 0,6578) |\n| Cilj 2 | 0,6538 | D1 | dno | dna 1.–2. 12. 2025 | |\n| Cilj 3 | 0,6500 | – | okrogla raven | | |\n- ⏸️: AUD stran spremljamo prek AUDCAD (K5). AUDUSD se vrne med ideje samo ob D1 zaprtju pod 0,6555 po golobji RBA in če K1 ni aktiven.\n- Graf: `watchlist/teze/grafi/AUDUSD.svg`.\n\n## Kaj čakamo\nTeden 7.–11. 12. (CET): tor 8. 12. 04:30 RBA · sre 9. 12. 20:00 FOMC · pet 11. 12. COT (stanje 8. 12.).\n- 8. 12. 04:30 RBA · 9. 12. 20:00 FOMC · 11. 12. 21:30 COT (stanje 8. 12.).\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-06 19:40 | brez spremembe (⏸️) | trgi zaprti; AUD izpostavljenost prek K5, USD prek K1 | ⏸️ ostaja |\n| 2026-12-05 10:15 | K2 💡 → ⏸️; O1 delno ✅ (NFP), O3 delno ✅ (COT −167,4 tis.); D1 zaprtje 0,6585 nazaj nad dnom razpona (preboj ni potrjen); cona 0,6600–0,6612 zavrnila NFP sunek 0,66068; cilj 0,6540 → 0,6538 | BLS 4. 12.; CFTC 1. 12.; Twelve Data 4. 12.; IA in RC 5. 12. (podvojena izpostavljenost) | faza ZGODBA DRŽI; AUD stran prek AUDCAD (K5); poročilo `reports/weekly/2026-12-05-review.md` |\n| 2026-12-04 11:17 | Faza ZGODBA SLABI → ZGODBA DRŽI; P3 ❌ → ✅; dnevni bias NEJASNO → BEARISH; nove cone 0,6580–0,6591 (NY) in 0,6600–0,6612 (swing) | 1H zaprtje 0,6559 (Twelve Data 10:00 SLO) ob risk-offu (Nikkei −2,7 %, baker −1,7 %) | K2 ⏸️ → 💡 (swing po RBA); NY intraday zavrnjen (IA: cilj na ceni, premalo prostora ob NFP); poročilo `reports/fx/2026-12-04/` |\n| 2026-12-02 17:30 | Prva sestavljanka; faza ZGODBA SLABI | AUD ne pade ob slabem BDP in močnem USD; COT rekordno kratko (FA/SA 2. 12.) | K2 ⏸️ do RBA 8. 12. |\n",
+   "md": "\nPosodobljeno: 2026-12-07 09:00 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, RC, IA) · Zadnji podatki: Twelve Data spot do 7. 12. 07:00 UTC, Yahoo SR3 7. 12. 06:53 UTC, COT 1. 12., novice do 7. 12. 08:05 CET\n\n## Za Dejana (po domače)\nAvstralski dolar je teden končal 1 % nižje, a v petek je po slabem ameriškem poročilu o zaposlovanju skočil točno do našega območja 0,6600–0,6612 in se od tam vrnil. Dnevna sveča je zaprla nazaj nad prejšnjim dnom (0,6558), zato padec skozi dno še ni potrjen. Vlagatelji, ki so stavili proti AUD, so svoje stave prvič zmanjšali. Idejo za AUDUSD smo zato začasno umaknili na čakanje: zgodba šibkega AUD ostaja, a jo raje spremljamo prek para AUDCAD, da ne bi dvakrat stavili na isto (na šibek AUD in na močan dolar hkrati).\n\n## Jutro 7. 12. – kaj je novo\n**8. 12. (jutro):** faza brez spremembe (⏸️). RBA 4,85 % brez smeri (»ne vemo«) → letno dno 0,65514 med PK, nato 0,6578 – drugi lažni preboj 0,6555. Kitajski uvoz +41,8 % in baker +2,9 % (O2 delno). Do FOMC ne, AUD stran prek AUDCAD; D1 zaprtje pod 0,6551 = preboj potrjen.\n\n7. 12.: Faza brez spremembe (⏸️ – podvaja USD in AUD). Ponoči 0,65695–0,65913, zdaj 0,6588, med 0,6555 in 0,6600. Čakamo RBA tor 8. 12. 04:30 CET (pričak. mirovanje 4,85 %; ostro mirovanje ob CPI 4,9 % = tveganje pokrivanja rekordnih kratkih −167,4 tis.) in kitajsko trgovino 04:00.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (AUD srednje, tedensko, dnevno) · USD dnevni NEVTRALNO do FOMC |\n| Faza | ZGODBA DRŽI (pozicioniranje proti – kratki se zapirajo; D1 preboj ni potrjen) |\n| Swing ideja | ⏸️ WAIT (K2 umaknjen 5. 12. – podvaja USD s K1 in AUD s K5 AUDCAD) |\n| Zaupanje | NIZKA |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO:** BDP Q3 0,3 % proti 0,5 % (2. 12.); mediji pričakujejo dolgo pavzo RBA pri 4,85 % (StanChart prek FXStreet 3. 12.).\n- **DEJSTVO:** 4. 12. AUDUSD 0,6628 → 0,6555 (Twelve Data 02:00–10:00 SLO), 1H zaprtja 0,6585 (06:00) in 0,6559 (10:00). Hkrati Nikkei −2,7 %, Hang Seng −1,3 %, baker −1,7 %, AUDJPY −0,9 %.\n- **DEJSTVO:** COT: špekulanti neto kratko AUD −184,8 tis., najnižje od začetka serije jan. 2025 (CFTC 24. 11.).\n- **INTERPRETACIJA (SA):** padec = (2) sprememba sentimenta (risk-off v Aziji) + delno (4) pričakovanja RBA (❓ ni OIS). Izčrpanost je popustila, a ni dokazano končana.\n- **Lekcija:** izčrpanost pomeni »ta kanal ne potisne več«, ne pa »cena ne bo padla« – drug kanal (risk-off) je AUD potisnil brez domačega podatka.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz |\n|---|---|---|---|\n| P1 | Šibkejša domača rast → mehkejša RBA | ✅ | BDP 0,3 % (2. 12.) |\n| P2 | Močan USD (Fed) | ✅ | DXY 105,22 (4. 12.) |\n| P3 | Cena sledi slabim novicam | ✅ (od 4. 12.) | 1H zaprtje 0,6559 pod 0,6600 |\n| P4 | Risk-off / baker | ✅ | Nikkei −2,7 %, baker −1,7 % (4. 12.) |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača navzgor)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil |\n|---|---|---|---|\n| O1 | Fundament: jastrebja RBA 8. 12. ali šibek NFP 4. 12. | delno ✅ (NFP −6 tis. na dolarski strani); RBA ❌ (8. 12. mirovanje brez namiga o dvigu) | BLS 4. 12.; RBA 8. 12. 04:30 SLO (Reuters) |\n| O2 | Trg: baker in delnice nazaj gor | ❌ mešano | baker +1,1 % v tednu, a Nikkei/Hang Seng 4. 12. dol, Nasdaq 100 −2,6 % |\n| O3 | Tokovi: COT pokaže zapiranje rekordnih kratkih | ⏳ delno ✅ | neto −184,8 → −167,4 tis.; upravljavci premoženja +39,7 tis., vzvodni −26,4 tis. (CFTC 1. 12.) |\n| O4 | Tehnika: 4H zaprtje nad 0,6630, D1 nad 0,6668 | ❌ (vrh po NFP 0,66068, zaprtje 0,6585) | Twelve Data 4. 12. |\n\nPravilo: obrat = vsaj en fundamentalni + en tržni + tehnični znak ✅.\n\n## Tehnične cone (technical-analyst 5. 12., Twelve Data spot)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Vrh razpona | 0,6668 | D1 | odpor | vrh 30. 11. | D1 nad = projekcija pade |\n| Zadnji nižji vrh | 0,6628–0,6630 | 4H | odpor | vrh 4. 12. 00:00 UTC | 4H nad = cona pade |\n| Prodajna | 0,6600–0,6612 | 1H/4H | odpor (prebita podpora) | ujeti kupci 2.–3. 12.; 4. 12. zavrnila NFP sunek (0,66068) | **8. 12.: dvakrat preizkušena** (7. 12. vrh 0,66063, 4H 08:00 UTC; zavrnjena) – šibkejša |\n| Dno razpona | 0,6551–0,6558 | D1 | podpora | dna 25. 11., 4. 12. in po RBA 8. 12. (0,65514, 4H 04:00 UTC = letno dno) | **D1 zaprtje pod 0,6551 = preboj potrjen**; 8. 12. drugi lažni preboj (07:00 UTC spet 0,6578) |\n| Cilj 2 | 0,6538 | D1 | dno | dna 1.–2. 12. 2025 | |\n| Cilj 3 | 0,6500 | – | okrogla raven | | |\n- ⏸️: AUD stran spremljamo prek AUDCAD (K5). AUDUSD se vrne med ideje samo ob D1 zaprtju pod 0,6555 po golobji RBA in če K1 ni aktiven.\n- Graf: `watchlist/teze/grafi/AUDUSD.svg`.\n\n## Kaj čakamo\nTeden 7.–11. 12. (CET): tor 8. 12. 04:30 RBA · sre 9. 12. 20:00 FOMC · pet 11. 12. COT (stanje 8. 12.).\n- 8. 12. 04:30 RBA · 9. 12. 20:00 FOMC · 11. 12. 21:30 COT (stanje 8. 12.).\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-08 09:15 | O1 RBA ❌; letno dno 0,65514, drugi lažni preboj 0,6555 | RBA 8. 12. (Reuters); Twelve Data 1H | ⏸️ do FOMC; preboj potrdi D1 pod 0,6551; poročilo `reports/fx/2026-12-08/` |\n| 2026-12-06 19:40 | brez spremembe (⏸️) | trgi zaprti; AUD izpostavljenost prek K5, USD prek K1 | ⏸️ ostaja |\n| 2026-12-05 10:15 | K2 💡 → ⏸️; O1 delno ✅ (NFP), O3 delno ✅ (COT −167,4 tis.); D1 zaprtje 0,6585 nazaj nad dnom razpona (preboj ni potrjen); cona 0,6600–0,6612 zavrnila NFP sunek 0,66068; cilj 0,6540 → 0,6538 | BLS 4. 12.; CFTC 1. 12.; Twelve Data 4. 12.; IA in RC 5. 12. (podvojena izpostavljenost) | faza ZGODBA DRŽI; AUD stran prek AUDCAD (K5); poročilo `reports/weekly/2026-12-05-review.md` |\n| 2026-12-04 11:17 | Faza ZGODBA SLABI → ZGODBA DRŽI; P3 ❌ → ✅; dnevni bias NEJASNO → BEARISH; nove cone 0,6580–0,6591 (NY) in 0,6600–0,6612 (swing) | 1H zaprtje 0,6559 (Twelve Data 10:00 SLO) ob risk-offu (Nikkei −2,7 %, baker −1,7 %) | K2 ⏸️ → 💡 (swing po RBA); NY intraday zavrnjen (IA: cilj na ceni, premalo prostora ob NFP); poročilo `reports/fx/2026-12-04/` |\n| 2026-12-02 17:30 | Prva sestavljanka; faza ZGODBA SLABI | AUD ne pade ob slabem BDP in močnem USD; COT rekordno kratko (FA/SA 2. 12.) | K2 ⏸️ do RBA 8. 12. |\n",
    "graf": "/forexai/_teze/AUDUSD.svg"
   },
   {
    "instrument": "CHFJPY",
-   "posodobljeno": "2026-12-07 09:00 (SLO)",
+   "posodobljeno": "2026-12-08 09:15 (SLO)",
    "bias": "BEARISH (CHF tedenski BEARISH proti JPY NEJASNO, predlog NEVTRALNO – test 7. 12.)",
    "faza": "ZGODBA DRŽI (srednjeročni trend navzdol), kratkoročno na podpori 188,0–188,4",
-   "ideja": "💡 IDEJA (K6) – pogojno: JPY test 7. 12. + SNB 10. 12. brez namiga o dvigu + vrnitev v cono; `watchlist/ACTIVE.md`",
+   "ideja": "⏸️ WAIT (K6, od 8. 12.) – JPY test 7. 12. padel; ponovno samo, če SNB 10. 12. ne odpre vrat dvigu **in** se jen okrepi na novico BoJ (JGB 2Y ≥ +3 bp v dnevu novice); `watchlist/ACTIVE.md`",
    "zaupanje": "NIZKA–SREDNJA – razlika politik jasna, a nobena stran ni izmerjena z OIS, par na podpori, ravni izpeljane",
-   "po_domace": "Švicarski frank je proti jenu od aprila padel z okoli 204 na 188,6. Švica drži obresti na nič, gospodarstvo se krči in inflacija pada, Japonska pa po poročanju Kyodo decembra spet dviguje. Iskreno: doslej je par padal predvsem zato, ker je slabel frank, ne zato, ker bi se krepil jen. Zato o ideji najprej odloči švicarska banka v četrtek, šele potem japonska 18. decembra. Na sedanji ceni (spodnji rob trimesečnega razpona) ne prodajamo. Čakamo, da po četrtku cena zraste nazaj v 189,90–190,45 in tam pokaže zavrnitev.",
+   "po_domace": "**8. 12.:** test za jen ni uspel – japonske obresti se niso premaknile, zato idejo umikamo na čakanje. Par pada naprej (187,97), a samo zato, ker slabi frank.\n\nŠvicarski frank je proti jenu od aprila padel z okoli 204 na 188,6. Švica drži obresti na nič, gospodarstvo se krči in inflacija pada, Japonska pa po poročanju Kyodo decembra spet dviguje. Iskreno: doslej je par padal predvsem zato, ker je slabel frank, ne zato, ker bi se krepil jen. Zato o ideji najprej odloči švicarska banka v četrtek, šele potem japonska 18. decembra. Na sedanji ceni (spodnji rob trimesečnega razpona) ne prodajamo. Čakamo, da po četrtku cena zraste nazaj v 189,90–190,45 in tam pokaže zavrnitev.",
    "znaki_obrata": [
     {
      "#": "O1",
@@ -4598,8 +4687,8 @@
     {
      "#": "O2",
      "Znak": "Trg: japonske obresti ne reagirajo na Kyodo (JGB 2Y < +1 bp 7. 12.) in jen šibi",
-     "Stanje": "❌ (test 7. 12.)",
-     "Kdaj/zakaj se je spremenil (vir, čas)": "MoF JGB, Twelve Data"
+     "Stanje": "✅ (8. 12.) – JGB 2Y 7. 12. 1,858 % (+0,6 bp), USDJPY 1H 21:00 UTC 160,36; JPY test padel",
+     "Kdaj/zakaj se je spremenil (vir, čas)": "MoF jgbcme.csv 7. 12.; Twelve Data (FA 8. 12.)"
     },
     {
      "#": "O3",
@@ -4666,7 +4755,7 @@
      "Pomen za zgodbo": "**8. 12.: prvi cilj dosežen** – D1 zaprtje 7. 12. 188,02 in 1H 8. 12. 07:00 UTC 187,97 (najnižje zaprtje od sep.; prejšnje najnižje D1 zaprtje 188,04, 11. 9.)"
     }
    ],
-   "md": "\nPosodobljeno: 2026-12-07 09:00 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, RC, IA) · Zadnji podatki: Twelve Data spot do 7. 12. 07:00 UTC, Yahoo SR3 7. 12. 06:53 UTC, COT 1. 12., novice do 7. 12. 08:05 CET\n\n## Za Dejana (po domače)\nŠvicarski frank je proti jenu od aprila padel z okoli 204 na 188,6. Švica drži obresti na nič, gospodarstvo se krči in inflacija pada, Japonska pa po poročanju Kyodo decembra spet dviguje. Iskreno: doslej je par padal predvsem zato, ker je slabel frank, ne zato, ker bi se krepil jen. Zato o ideji najprej odloči švicarska banka v četrtek, šele potem japonska 18. decembra. Na sedanji ceni (spodnji rob trimesečnega razpona) ne prodajamo. Čakamo, da po četrtku cena zraste nazaj v 189,90–190,45 in tam pokaže zavrnitev.\n\n## Jutro 7. 12. – kaj je novo\nFaza brez spremembe (💡, pogojno). Novo dno zaprtja 188,38 (izpeljano), v spodnjem robu 188,04–188,40; cone 189,25–189,50 / 189,90–190,45 nedotaknjene. Padec je spet šibkost franka (USDCHF 0,8532, +0,15 %), ne moč jena (USDJPY nad petkom). JPY test do 22:00 CET zjutraj kaže na neuspeh → v tem primeru ⏸️. Na dnu ne prodajamo; odloči SNB čet 10. 12. 09:30.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (CHF tedenski BEARISH proti JPY NEJASNO, predlog NEVTRALNO – test 7. 12.) |\n| Faza | ZGODBA DRŽI (srednjeročni trend navzdol), kratkoročno na podpori 188,0–188,4 |\n| Swing ideja | 💡 IDEJA (K6) – pogojno: JPY test 7. 12. + SNB 10. 12. brez namiga o dvigu + vrnitev v cono; `watchlist/ACTIVE.md` |\n| Zaupanje | NIZKA–SREDNJA – razlika politik jasna, a nobena stran ni izmerjena z OIS, par na podpori, ravni izpeljane |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO:** CHFJPY zaprtje 4. 12. 188,61; najvišje zaprtje leta 204,14 (21. 4.), najnižje 188,04 (11. 9.); 20 dni −2,1 % (izpeljano, Twelve Data).\n- **DEJSTVO:** od 21. 4. USDCHF +8,7 %, USDJPY +0,8 % (IA iz D1) → padec para je skoraj v celoti šibkost franka.\n- **DEJSTVO:** SNB 0 %, CH CPI 1,4 % (2. 12.), BDP Q3 −0,1 % (30. 11.); Nomura: brez dviga do 2028 (FXStreet 4. 12.).\n- **GOVORICA (verodostojna):** Kyodo 6. 12. 07:14 CET – BoJ 18. 12. dvigne na 1,50 %; »vse bolj namenjen obrambi jena« (Kyodo FOCUS, samo naslov). Pred tem ≈86 % vračunano (PRIBLIŽEK).\n- **INTERPRETACIJA / HIPOTEZA:** po dvigu BoJ je frank edina ničelna mera med osmimi spremljanimi valutami → ima vlogo valute za izposojo (carry), ki slabi v mirnem trgu. Tok ni izmerjen (COT CHF −8,3 tis., majhen).\n- **Kaj je vračunano:** mirovanje SNB in dvig BoJ. **Ni vračunano (INTERPRETACIJA):** golobja SNB ob padajoči inflaciji (scenarij C 25 %) in nadaljevanje BoJ marca 2027.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz (podatek, vir, čas) |\n|---|---|---|---|\n| P1 | SNB ostane na 0 % brez namiga o dvigu | ⏳ (10. 12.) | Nomura 4. 12.; CPI 1,4 % ↓ |\n| P2 | BoJ dviguje in brani jen | ⏳ (govorica) | Kyodo 6. 12.; seja 17.–18. 12. (boj.or.jp) |\n| P3 | Šibek frank proti dolarju | ✅ | USDCHF 0,8519, letni vrh 0,8546 (Twelve Data 4. 12.) |\n| P4 | Struktura nižjih vrhov | ✅ | 194,04 → 191,60 → 190,50 (izpeljano) |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača – par navzgor)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil (vir, čas) |\n|---|---|---|---|\n| O1 | Fundament: SNB odpre vrata dvigu ali BoJ golobji dvig (dva glasova proti, brez namiga o 1,75 %) | ❌ | SNB 10. 12., BoJ 18. 12. |\n| O2 | Trg: japonske obresti ne reagirajo na Kyodo (JGB 2Y < +1 bp 7. 12.) in jen šibi | ❌ (test 7. 12.) | MoF JGB, Twelve Data |\n| O3 | Tehnika: D1 zaprtje nad 191,60 | ❌ (188,61) | izpeljano D1 |\nPravilo: obrat = vsaj en fundamentalni + en tržni + en tehnični znak ✅.\n\n## Tehnične cone (technical-analyst 6. 12.; izpeljano, vrh/dno približek – preveri na lastnem grafu)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam (kdo tam stoji) | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Vrh razpona | 194,04 | D1 | odpor | vrh 5. 11. | – |\n| Razveljavitev | 191,60 | D1 | zadnji nižji vrh | vrh 25. 11. | D1 nad = projekcija pade |\n| Rezerva | 190,75–191,10 | 4H | odpor | konsolidacija 26.–27. 11. | če glavna pade |\n| Glavna prodajna | 189,90–190,45 | 4H/1H | izvor padca | dvojni vrh 1.–2. 12.; kupci iz konsolidacije v izgubi | prednostna po SNB; 4H nad 190,60 = pade |\n| Plitva prodajna | 189,25–189,50 | 1H | konsolidacija pred prebojem | 2.–3. 12. | šibkejša |\n| Spodnji rob | 188,04–188,40 | D1 | podpora | trikrat branjeno | proti ideji; D1 pod 188,0 = preboj |\n| Cilji | 188,04 · 187,33 · 185,90 | D1/W | dna | 11. 9. · 30. 9. · sep. 2025 | **8. 12.: prvi cilj dosežen** – D1 zaprtje 7. 12. 188,02 in 1H 8. 12. 07:00 UTC 187,97 (najnižje zaprtje od sep.; prejšnje najnižje D1 zaprtje 188,04, 11. 9.) |\n- **8. 12. (technical-analyst):** ⏸️ (JPY test 7. 12. padel). Izpeljano iz Twelve Data USDJPY 160,489 ÷ USDCHF 0,85381 (1H 07:00 UTC) = 187,97. Spodnji rob 188,04 je na zaprtjih tik prebit (6 pipov), a brez D1 zaprtja pod 187,9 in brez sunka – drsenje, ki ga poganja šibak frank (USDCHF), ne jen. Naslednje ravni navzdol 187,33 / 185,90; navzgor 188,40 in 189,25–189,50. Cone ostanejo zapisane le za morebitno ponovno aktivacijo po SNB 10. 12.\n- Kje bi čakali: vrnitev v 189,90–190,45 po SNB (čet 10. 12. ne pred ≈10:15 CET; ne ±15 min okoli US CPI 14:30).\n- Tehnična razveljavitev (ni sprememba biasa): 4H nad 190,60 · D1 nad 191,60.\n- Graf: `watchlist/teze/grafi/CHFJPY.svg`.\n\n## Kaj čakamo\n- pon 7. 12. test JPY (JGB 2Y, USDJPY 22:00 CET) · čet 10. 12. 09:30 SNB (PK 10:00) · 14:30 US CPI · pet 11. 12. COT · 18. 12. BoJ.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-06 19:40 | Prva sestavljanka; 💡 K6 (pogojno) | Kyodo 6. 12. (BoJ → 1,50 %); SNB 0 %, CH CPI 1,4 %, BDP −0,1 %; IA: padec para = šibek frank | čakamo test 7. 12. in SNB 10. 12.; poročilo `reports/weekly/2026-12-06-outlook.md` |\n",
+   "md": "\nPosodobljeno: 2026-12-08 09:15 (SLO) · Posodobil: jutranja analiza (FA, SA, TA, RC, IA) · Zadnji podatki: Twelve Data spot do 7. 12. 07:00 UTC, Yahoo SR3 7. 12. 06:53 UTC, COT 1. 12., novice do 7. 12. 08:05 CET\n\n## Za Dejana (po domače)\n**8. 12.:** test za jen ni uspel – japonske obresti se niso premaknile, zato idejo umikamo na čakanje. Par pada naprej (187,97), a samo zato, ker slabi frank.\n\nŠvicarski frank je proti jenu od aprila padel z okoli 204 na 188,6. Švica drži obresti na nič, gospodarstvo se krči in inflacija pada, Japonska pa po poročanju Kyodo decembra spet dviguje. Iskreno: doslej je par padal predvsem zato, ker je slabel frank, ne zato, ker bi se krepil jen. Zato o ideji najprej odloči švicarska banka v četrtek, šele potem japonska 18. decembra. Na sedanji ceni (spodnji rob trimesečnega razpona) ne prodajamo. Čakamo, da po četrtku cena zraste nazaj v 189,90–190,45 in tam pokaže zavrnitev.\n\n## Jutro 8. 12. – kaj je novo\nK6 💡 → **⏸️**. JPY test 7. 12. je padel: japonski 2-letni donos 1,858 % (+0,6 bp, prag +3 bp; MoF), USDJPY ob 22:00 CET 160,36 (meja 160,19 ni dosežena). Reuters (7. 12.): BoJ 18. 12. dvig na 1,50 %, nato previdna pri naslednjem – za jen golobje; JP BDP Q3 −0,8 % anualizirano. Par 187,97 (izpeljano), prvi cilj 188,04 presežen na zaprtjih, a padec nosi šibek frank (USDCHF 0,8538), ne jen. Znak O2 (trg) ✅ – trg novice o BoJ ne nagrajuje. To še ni obrat (O1 in O3 ❌), je pa razlog, da na jen ne stavimo. Odloča SNB čet 10. 12. 09:30.\n\n## Jutro 7. 12. – kaj je novo\nFaza brez spremembe (💡, pogojno). Novo dno zaprtja 188,38 (izpeljano), v spodnjem robu 188,04–188,40; cone 189,25–189,50 / 189,90–190,45 nedotaknjene. Padec je spet šibkost franka (USDCHF 0,8532, +0,15 %), ne moč jena (USDJPY nad petkom). JPY test do 22:00 CET zjutraj kaže na neuspeh → v tem primeru ⏸️. Na dnu ne prodajamo; odloči SNB čet 10. 12. 09:30.\n\n## Stanje\n| Polje | Vrednost |\n|---|---|\n| Bias (smer zgodbe) | BEARISH (CHF tedenski BEARISH proti JPY NEJASNO, predlog NEVTRALNO – test 7. 12.) |\n| Faza | ZGODBA DRŽI (srednjeročni trend navzdol), kratkoročno na podpori 188,0–188,4 |\n| Swing ideja | ⏸️ WAIT (K6, od 8. 12.) – JPY test 7. 12. padel; ponovno samo, če SNB 10. 12. ne odpre vrat dvigu **in** se jen okrepi na novico BoJ (JGB 2Y ≥ +3 bp v dnevu novice); `watchlist/ACTIVE.md` |\n| Zaupanje | NIZKA–SREDNJA – razlika politik jasna, a nobena stran ni izmerjena z OIS, par na podpori, ravni izpeljane |\n\n## Zgodba (zakaj gre cena v to smer)\n- **DEJSTVO:** CHFJPY zaprtje 4. 12. 188,61; najvišje zaprtje leta 204,14 (21. 4.), najnižje 188,04 (11. 9.); 20 dni −2,1 % (izpeljano, Twelve Data).\n- **DEJSTVO:** od 21. 4. USDCHF +8,7 %, USDJPY +0,8 % (IA iz D1) → padec para je skoraj v celoti šibkost franka.\n- **DEJSTVO:** SNB 0 %, CH CPI 1,4 % (2. 12.), BDP Q3 −0,1 % (30. 11.); Nomura: brez dviga do 2028 (FXStreet 4. 12.).\n- **GOVORICA (verodostojna):** Kyodo 6. 12. 07:14 CET – BoJ 18. 12. dvigne na 1,50 %; »vse bolj namenjen obrambi jena« (Kyodo FOCUS, samo naslov). Pred tem ≈86 % vračunano (PRIBLIŽEK).\n- **INTERPRETACIJA / HIPOTEZA:** po dvigu BoJ je frank edina ničelna mera med osmimi spremljanimi valutami → ima vlogo valute za izposojo (carry), ki slabi v mirnem trgu. Tok ni izmerjen (COT CHF −8,3 tis., majhen).\n- **Kaj je vračunano:** mirovanje SNB in dvig BoJ. **Ni vračunano (INTERPRETACIJA):** golobja SNB ob padajoči inflaciji (scenarij C 25 %) in nadaljevanje BoJ marca 2027.\n\n## Kosi, ki zgodbo podpirajo\n| # | Kos | Stanje | Dokaz (podatek, vir, čas) |\n|---|---|---|---|\n| P1 | SNB ostane na 0 % brez namiga o dvigu | ⏳ (10. 12.) | Nomura 4. 12.; CPI 1,4 % ↓ |\n| P2 | BoJ dviguje in brani jen | ⏳ (govorica) | Kyodo 6. 12.; seja 17.–18. 12. (boj.or.jp) |\n| P3 | Šibek frank proti dolarju | ✅ | USDCHF 0,8519, letni vrh 0,8546 (Twelve Data 4. 12.) |\n| P4 | Struktura nižjih vrhov | ✅ | 194,04 → 191,60 → 190,50 (izpeljano) |\n\n## Znaki obrata (kaj bi pokazalo, da se zgodba obrača – par navzgor)\n| # | Znak | Stanje | Kdaj/zakaj se je spremenil (vir, čas) |\n|---|---|---|---|\n| O1 | Fundament: SNB odpre vrata dvigu ali BoJ golobji dvig (dva glasova proti, brez namiga o 1,75 %) | ❌ | SNB 10. 12., BoJ 18. 12. |\n| O2 | Trg: japonske obresti ne reagirajo na Kyodo (JGB 2Y < +1 bp 7. 12.) in jen šibi | ✅ (8. 12.) – JGB 2Y 7. 12. 1,858 % (+0,6 bp), USDJPY 1H 21:00 UTC 160,36; JPY test padel | MoF jgbcme.csv 7. 12.; Twelve Data (FA 8. 12.) |\n| O3 | Tehnika: D1 zaprtje nad 191,60 | ❌ (188,61) | izpeljano D1 |\nPravilo: obrat = vsaj en fundamentalni + en tržni + en tehnični znak ✅.\n\n## Tehnične cone (technical-analyst 6. 12.; izpeljano, vrh/dno približek – preveri na lastnem grafu)\n| Cona | Od–do | Časovni okvir | Vrsta | Zakaj tam (kdo tam stoji) | Pomen za zgodbo |\n|---|---|---|---|---|---|\n| Vrh razpona | 194,04 | D1 | odpor | vrh 5. 11. | – |\n| Razveljavitev | 191,60 | D1 | zadnji nižji vrh | vrh 25. 11. | D1 nad = projekcija pade |\n| Rezerva | 190,75–191,10 | 4H | odpor | konsolidacija 26.–27. 11. | če glavna pade |\n| Glavna prodajna | 189,90–190,45 | 4H/1H | izvor padca | dvojni vrh 1.–2. 12.; kupci iz konsolidacije v izgubi | prednostna po SNB; 4H nad 190,60 = pade |\n| Plitva prodajna | 189,25–189,50 | 1H | konsolidacija pred prebojem | 2.–3. 12. | šibkejša |\n| Spodnji rob | 188,04–188,40 | D1 | podpora | trikrat branjeno | proti ideji; D1 pod 188,0 = preboj |\n| Cilji | 188,04 · 187,33 · 185,90 | D1/W | dna | 11. 9. · 30. 9. · sep. 2025 | **8. 12.: prvi cilj dosežen** – D1 zaprtje 7. 12. 188,02 in 1H 8. 12. 07:00 UTC 187,97 (najnižje zaprtje od sep.; prejšnje najnižje D1 zaprtje 188,04, 11. 9.) |\n- **8. 12. (technical-analyst):** ⏸️ (JPY test 7. 12. padel). Izpeljano iz Twelve Data USDJPY 160,489 ÷ USDCHF 0,85381 (1H 07:00 UTC) = 187,97. Spodnji rob 188,04 je na zaprtjih tik prebit (6 pipov), a brez D1 zaprtja pod 187,9 in brez sunka – drsenje, ki ga poganja šibak frank (USDCHF), ne jen. Naslednje ravni navzdol 187,33 / 185,90; navzgor 188,40 in 189,25–189,50. Cone ostanejo zapisane le za morebitno ponovno aktivacijo po SNB 10. 12.\n- Kje bi čakali: vrnitev v 189,90–190,45 po SNB (čet 10. 12. ne pred ≈10:15 CET; ne ±15 min okoli US CPI 14:30).\n- Tehnična razveljavitev (ni sprememba biasa): 4H nad 190,60 · D1 nad 191,60.\n- Graf: `watchlist/teze/grafi/CHFJPY.svg`.\n\n## Kaj čakamo\n- pon 7. 12. test JPY (JGB 2Y, USDJPY 22:00 CET) · čet 10. 12. 09:30 SNB (PK 10:00) · 14:30 US CPI · pet 11. 12. COT · 18. 12. BoJ.\n\n## Dnevnik sprememb (samo dodajanje, najnovejše zgoraj)\n| Čas (SLO) | Kaj se je spremenilo | Zakaj (novica/podatek, vir) | Vpliv na zgodbo/idejo |\n|---|---|---|---|\n| 2026-12-08 09:15 | K6 💡 → ⏸️; O2 ❌ → ✅ | JPY test 7. 12. padel: JGB 2Y 1,858 % (+0,6 bp, MoF), USDJPY 1H 21:00 UTC 160,36 (FA 8. 12.); Reuters: BoJ po decembru previdna | ni stave na jen; par pada zaradi CHF; ponovno po SNB 10. 12. samo z novim testom jena; poročilo `reports/fx/2026-12-08/` |\n| 2026-12-06 19:40 | Prva sestavljanka; 💡 K6 (pogojno) | Kyodo 6. 12. (BoJ → 1,50 %); SNB 0 %, CH CPI 1,4 %, BDP −0,1 %; IA: padec para = šibek frank | čakamo test 7. 12. in SNB 10. 12.; poročilo `reports/weekly/2026-12-06-outlook.md` |\n",
    "graf": "/forexai/_teze/CHFJPY.svg"
   },
   {
@@ -4896,6 +4985,27 @@
     "kaj": "TA: cone brez spremembe; dodan razpon 1,0856–1,0879 in opozorilo, da je 1,08912 rep ob menjavi dne",
     "zakaj": "Twelve Data 15M/1H 7.–8. 12. (zajem 07:40 UTC)",
     "vpliv": "cona 1,0900–1,0926 nedotaknjena, vstop šele po FOMC/CPI"
+   },
+   {
+    "cas": "2026-12-08 09:15",
+    "instrument": "AUDUSD",
+    "kaj": "O1 RBA ❌; letno dno 0,65514, drugi lažni preboj 0,6555",
+    "zakaj": "RBA 8. 12. (Reuters); Twelve Data 1H",
+    "vpliv": "⏸️ do FOMC; preboj potrdi D1 pod 0,6551; poročilo `reports/fx/2026-12-08/`"
+   },
+   {
+    "cas": "2026-12-08 09:15",
+    "instrument": "AUDCAD",
+    "kaj": "O1 RBA del ❌; pogoj (1) ni izpolnjen (tveganje se ni uresničilo); plitva cona dvakrat preizkušena",
+    "zakaj": "RBA 4,85 % brez smeri (Reuters 8. 12.); četrti dotik dna 0,93454 (TA/IA 8. 12.); Brent 89,6",
+    "vpliv": "K5 ostane 💡; prednost 0,9428–0,9467 po BoC 9. 12.; poročilo `reports/fx/2026-12-08/`"
+   },
+   {
+    "cas": "2026-12-08 09:15",
+    "instrument": "CHFJPY",
+    "kaj": "K6 💡 → ⏸️; O2 ❌ → ✅",
+    "zakaj": "JPY test 7. 12. padel: JGB 2Y 1,858 % (+0,6 bp, MoF), USDJPY 1H 21:00 UTC 160,36 (FA 8. 12.); Reuters: BoJ po decembru previdna",
+    "vpliv": "ni stave na jen; par pada zaradi CHF; ponovno po SNB 10. 12. samo z novim testom jena; poročilo `reports/fx/2026-12-08/`"
    },
    {
     "cas": "2026-12-07 13:05",
@@ -5296,6 +5406,19 @@
    ]
   },
   {
+   "cas_slo": "2026-12-08 08:07",
+   "vir": "google_cb",
+   "naslov": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - LancasterOnline",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaE5wZ3AzeWd2REVVNWdJYlVoNHVWVmhrN0pYTGRmLVgzUWd5TWgwd3NqVTdoZDJOX0tXWlkxaVhJeWZpYTh1UGE1UVBEc3R6bk1vVTBXWGJYZDZ5OWVGa0VBNGhyZVlKTHo1d2lwWHMtUmoxblcxY0pqUHI0T3N4ajBBT1ZnbUxtVjVsWHlrS004LXR6UmZyTUI4R094RFAyb3pyRnZQa1lKS1Z3S016QnVJUl9odmFkQnFBUkQtQldHdGZMTFNuSHBRS1ktSmNJZ2FONkJJUTQwcUpXd2hnM0daUjBNTGlHOVhnUGplY3NsWFZHb09rTGlZd0o2YUJwWWxlYXBkLTJfdEtKLVE?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija"
+   ]
+  },
+  {
    "cas_slo": "2026-12-08 07:55",
    "vir": "fxstreet",
    "naslov": "Swiss Franc: Evidence of SNB intervention remains inconclusive - Commerzbank",
@@ -5399,19 +5522,6 @@
    "teme": [
     "obresti",
     "rast"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:19",
-   "vir": "google_cb",
-   "naslov": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Times Union",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPem9UNWtOcHg3aGZnWG5RRW1qdWQwTEx3SlNYUGZQdGpsOG5oRl9Ya1NkbXp3VGRTWWxpajluY1RpTVFDT1YxNG9QYTkwbktxVjkySnMwME5PUFNjX0FvZ1JJVDNaQmZJRDctY3VuV1FzaFVmRG9MZEZtLU9JcDVFaG5qdGJQamZvQkZiU3hGZWF1WmV0aTN6b0I5akN5RnZiZk53ODlWOUtiM0ZHWno0Zg?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "inflacija"
    ]
   },
   {
