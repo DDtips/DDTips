@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-08 09:17",
+ "izvozeno": "2026-12-08 11:05",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-08",
@@ -769,6 +769,10 @@
  },
  "straza": [
   {
+   "cas": "2026-12-08 09:48",
+   "besedilo": "Vir yahoo nedosegljiv: vir nedosegljiv"
+  },
+  {
    "cas": "2026-12-08 08:40",
    "besedilo": "SR3: podatki zastareli (25 min, vir yahoo) – premikov ne ocenjujem"
   },
@@ -923,10 +927,6 @@
   {
    "cas": "2026-12-07 09:43",
    "besedilo": "Vir yahoo nedosegljiv: vir nedosegljiv"
-  },
-  {
-   "cas": "2026-12-07 09:27",
-   "besedilo": "AUDUSD-K2: cena v coni swing cona – po RBA 8. 12. 0,66000–0,66120 (zadnja 0,66018)"
   }
  ],
  "backtest": null,
@@ -2539,7 +2539,7 @@
    "date": "2026-12-09",
    "time": "08:00",
    "impact": "Medium",
-   "estimate": "15.7€",
+   "estimate": "16.4€",
    "previous": "15.6€",
    "actual": null
   },
@@ -2569,7 +2569,7 @@
    "date": "2026-12-09",
    "time": "13:00",
    "impact": "Medium",
-   "estimate": "0.8%",
+   "estimate": "0.82%",
    "previous": "0.65%",
    "actual": null
   },
@@ -5315,6 +5315,34 @@
  },
  "novice_pomembne": [
   {
+   "cas_slo": "2026-12-08 09:16",
+   "vir": "google_cb",
+   "naslov": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3B3XzZCaVdfZEdtcDVEZXNNRzE5Q29mLVFwc1o4NW90Zl94M3RvLUlkUnBvcXkxcWljZXNidlFRWGRMSURDaFZoSTBMeVdyQ3V3VVFGS0ZiVVhtUUpoRmZMOXAwRkppSWlpQ1kxZDVVWmRlQlo4VVdjd1lRSVpoYzlWWWltc3hlYmlzTG5MbENKcUlJMmJuRg?oc=5",
+   "valute": [
+    "USD",
+    "XAU"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-08 09:11",
+   "vir": "fxstreet",
+   "naslov": "Australian Dollar: Rate cut repricing could offer support - Commerzbank",
+   "link": "https://www.fxstreet.com/news/australian-dollar-rate-cut-repricing-could-offer-support-commerzbank-202612080811",
+   "valute": [
+    "AUD",
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija",
+    "banke_kredit"
+   ]
+  },
+  {
    "cas_slo": "2026-12-08 09:03",
    "vir": "google_cb",
    "naslov": "Indian Rupee Gains On Lower Oil Prices, Fed Policy Awaited - InsuranceNewsNet",
@@ -5803,30 +5831,6 @@
    ],
    "teme": [
     "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 00:47",
-   "vir": "google_cb",
-   "naslov": "Global shocks, local consequences: Five takeaways from the Federal Reserve’s Energy and the Economy conference - Kansas City Fed",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUWxRT3ctVzFOcnlkem5OVDVyNWNZYWxxSlpldXhxUFk5MHFwZUpnWDQxWEtHZjBGN0xfNWZDdG5lSmxJNkc3ZXQ4RW5zWTlNdWkzRWpxQzZxUkJZbVVJbHJqOEl2c19OV0J1Zk03SHNoeE9CRDg1NDNOUHhNb0x6Z2RuSlg3ZDlNZGlYRlU3WUdjNUlqeWNRN1lPbGl0Q3piZUNlSEkwVmkxdUpVcU9rQS1vNVpWMVd0Z0l4dU00Q2NKektjSl9aRGdwQV9HUTg2XzUxcnJVMklfQQ?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": []
-  },
-  {
-   "cas_slo": "2026-12-08 00:30",
-   "vir": "fxstreet",
-   "naslov": "RBA set to hold interest rates at 4.85% in December as Bullock's guidance takes center stage",
-   "link": "https://www.fxstreet.com/news/rba-expected-to-hold-interest-rates-at-485-amid-persistent-inflation-slower-growth-202612072330",
-   "valute": [
-    "AUD"
-   ],
-   "teme": [
-    "obresti",
-    "banke_kredit",
-    "podjetja"
    ]
   }
  ]
