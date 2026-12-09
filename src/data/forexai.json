@@ -1,50 +1,49 @@
 {
- "izvozeno": "2026-12-09 11:05",
+ "izvozeno": "2026-12-09 11:09",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
-  "mapa": "2026-12-08",
-  "porocilo": "/forexai/2026-12-08/fx-analyses.html",
-  "pripravljeno": "Pripravljeno 8. 12. 2026 ob 09:18 CET · cene do 08:00 CET (Twelve Data spot FX in zlato, 1H sveča 07:00 UTC; Yahoo DXY in SOFR 08:30 CET) · vsi grafi iz istega zajema (07:40 UTC) · grafe klikni za povečavo · senčni način – ideje so raziskovalne hipoteze, odločitve so tvoje",
+  "mapa": "2026-12-09",
+  "porocilo": "/forexai/2026-12-09/fx-analyses.html",
+  "pripravljeno": "Pripravljeno 9. 12. 2026 ob 11:10 CET (jutranji zagon, nadaljevan ob 11:00 po prekinitvi ob 10:44) · cene do 10:00 CET (Twelve Data spot FX in zlato, 1H sveča 09:00 UTC; Yahoo DXY in SOFR 10:22 CET) · vsi grafi iz istega zajema (09:32 UTC) · grafe klikni za povečavo · senčni način – ideje so raziskovalne hipoteze, odločitve so tvoje",
   "ideje": [
    {
     "Par": "EURUSD",
     "Smer": "↓",
     "Status": "👀",
     "Cona": "1,0900–1,0926 (rezerva 1,0935–1,0990)",
-    "Cilji": "1,0835 / 1,0790 / 1,0768",
+    "Cilji": "1,0836 / 1,0790 / 1,0768",
     "Tehnična razveljavitev": "4H nad 1,0935 (cona) · D1 nad 1,1010 (projekcija)",
-    "Fundamentalni pogoj": "vstop ne pred pet 11. 12. (okna pet 11. 12. in 14.–16. 12.); SOFR jun. 27 ≥ 4,65 %; ovrže dot 2027 ≤ 4,125 % ali evropska terminska čez 1 leto ≥ 3,30 %",
+    "Fundamentalni pogoj": "vstop ne pred čet 10. 12. po CPI (prednostno pet 11. 12.); SOFR jun. 27 ≥ 4,65 %; ovrže mediana 2027 ≤ 4,125 %",
     "Horizont": "do 16. 12."
    },
    {
     "Par": "AUDCAD",
     "Smer": "↓",
     "Status": "💡",
-    "Cona": "0,9428–0,9467 (plitva 0,9380–0,9396 šibkejša)",
+    "Cona": "0,9428–0,9467 (plitva 0,9380–0,9396 izrabljena)",
     "Cilji": "0,9325 / 0,9262",
     "Tehnična razveljavitev": "4H nad 0,9500 · D1 nad 0,9514",
-    "Fundamentalni pogoj": "BoC sre 15:45 brez »zadnji dvig«; Brent nad 85",
+    "Fundamentalni pogoj": "BoC danes brez »zdaj počakamo«; Brent nad 85",
     "Horizont": "do 16. 12."
    },
    {
-    "Par": "CHFJPY",
+    "Par": "EURGBP",
     "Smer": "↓",
-    "Status": "⏸️",
-    "Cona": "–",
-    "Cilji": "–",
-    "Tehnična razveljavitev": "–",
-    "Fundamentalni pogoj": "test za jen je padel; ponovno samo, če SNB ne odpre vrat dvigu in se jen okrepi na novico BoJ",
-    "Horizont": "–"
+    "Status": "💡",
+    "Cona": "0,8360–0,8370 / 0,8378–0,8392",
+    "Cilji": "0,8319 / 0,8250",
+    "Tehnična razveljavitev": "4H nad 0,8375 · D1 nad 0,8392",
+    "Fundamentalni pogoj": "britanska inflacija 16. 12. ne pod pričakovanji; ne hkrati z EURUSD",
+    "Horizont": "do 18. 12."
    }
   ],
   "razlaga": [
-   "Danes ni nove priložnosti in nobenega vstopa. Glavna ideja ostaja prodaja EURUSD po Fedu in CPI.",
-   "Zgodba K1: Fed dviguje v gospodarstvo, ki raste, ECB pa v šibko rast (nemška naročila −3,1 %, proizvodnja −2,8 %), zaradi energije, ki zdaj popušča (Brent v ponedeljek −1,9 %, 89,9). Razlika v 2-letnih donosih je 177,6 bp (4. 12.). Česar trg po našem mnenju še ni vračunal: da bo ECB po 17. 12. zaradi cenejše nafte previdnejša (de Cos »merjeno«). Zakaj ne zdaj: najverjetnejši prvi odziv na Fed gre proti ideji in nam lahko da boljšo ceno. Najmočnejši ugovor: evro, ki ga zgodba šteje za šibkega, je bil v ponedeljek najmočnejša valuta, pogoj SOFR pa meri samo ameriško stran. Če evropska terminska mera čez eno leto za 7.–8. 12. pokaže vsaj +5 bp nad 3,11 %, ideja pade na 💡. Zato je zaupanje NIZKO. EURUSD in AUDCAD v zadnjih 60 dneh nista povezana (korelacija ≈0); skupna jima je samo hipoteza, da bi golobji Fed sprožil odboj AUD.",
-   "Zavrnjeni kandidati: AUDUSD prodaja (podvoji dolarsko stavo z evrom in stavo na AUD z AUDCAD) · USDJPY (dolar gor, BoJ in japonsko ministrstvo zapirata pot nad 162) · NZD pari (RBNZ jutri ob 02:00) · USDCHF nakup (druga dolarska stava, pred SNB). Vstopi, stop in cilji pri izvedbi so tvoja odločitev."
+   "Danes ni nove priložnosti in nobenega vstopa. Glavna ideja ostaja prodaja EURUSD po Fedu in inflaciji.",
+   "Zavrnjeni kandidati: USDJPY nakup (območje posredovanja) in prodaja (druga stava na Fed) · AUDNZD prodaja (čista razlika RBNZ–RBA, a novozelandski dolar je nejasen, par je od 4. 12. že −1,05 % in bi podvojil kratki AUD z AUDCAD) · AUDUSD in USDCHF (podvajata stavo na dolar) · jenski križi (posredovanje bi jih zadelo vse hkrati). Vstopi, stop in cilji pri izvedbi so tvoja odločitev."
   ]
  },
  "bias": {
-  "posodobljeno": "2026-12-08 09:20 (jutranja analiza, SENČNI NAČIN – smeri biasa nespremenjene; JPY test 7. 12. padel → JPY ostane NEJASNO; EUR sentiment BEARISH → NEVTRALNO po IA)",
+  "posodobljeno": "2026-12-09 11:10 (jutranja analiza, SENČNI NAČIN – smeri biasa nespremenjene; spremenjen samo stolpec Sentiment: GBP → NEVTRALNO, JPY → BEARISH, NZD → BEARISH, XAUUSD → NEVTRALNO, po IA; NZD dnevni ostane NEJASNO)",
   "valute": [
    {
     "Valuta": "USD",
@@ -69,12 +68,12 @@
    {
     "Valuta": "GBP",
     "Dolgoročni": "NEJASNO",
-    "Srednjeročni": "NEVTRALNO",
+    "Srednjeročni": "NEVTRALNO (nagib BULLISH – Nomura 3 dvigi BoE)",
     "Tedenski": "NEVTRALNO",
     "Dnevni/intraday": "NEVTRALNO",
-    "Sentiment": "BEARISH",
-    "Ujemanje": "⚠️ NEUJEMANJE (Bailey 7. 12., CPI 16. 12., BoE 17. 12.)",
-    "Zadnja sprememba": "2026-11-30"
+    "Sentiment": "NEVTRALNO (GBPUSD 3. dan rasti nad 1,30, EURGBP drsi; COT −36,0 tis.)",
+    "Ujemanje": "✅ (pogoj za tedenski BULLISH: UK BDP pet 11. 12. ni negativen in UK CPI 16. 12. ne pod konsenzom)",
+    "Zadnja sprememba": "2026-11-30 · sentiment 2026-12-09"
    },
    {
     "Valuta": "JPY",
@@ -82,7 +81,7 @@
     "Srednjeročni": "BEARISH (pod vprašajem – BoJ 18. 12.)",
     "Tedenski": "NEJASNO (test 7. 12. padel: JGB 2Y +0,6 bt, USDJPY 160,36; predlog NEVTRALNO umaknjen)",
     "Dnevni/intraday": "NEJASNO",
-    "Sentiment": "BEARISH vs USD; proti CHF/EUR/NZD na letnih vrhovih (večinoma šibkost teh valut)",
+    "Sentiment": "BEARISH – široka šibkost (8.–9. 12. najšibkejša proti vsem 7; USDJPY 161,33, AUDJPY +0,4 % ponoči, kljub nižjim US in JGB donosom = tokovi, hipoteza); ne MOČNO, cona posredovanja 161,5–164",
     "Ujemanje": "⚠️ NEUJEMANJE (BoJ 18. 12. → 1,50 % po Kyodo/Reuters virih – GOVORICA; Reuters 7. 12.: po decembru previdna; JP BDP Q3 −0,8 % ann.; Shirai: samostojno posredovanje »precej nad 160«)",
     "Zadnja sprememba": "2026-11-30 · test 8. 12."
    },
@@ -121,8 +120,8 @@
     "Dolgoročni": "NEVTRALNO",
     "Srednjeročni": "NEJASNO",
     "Tedenski": "NEJASNO",
-    "Dnevni/intraday": "NEJASNO",
-    "Sentiment": "MOČNO BEARISH (17-letno dno)",
+    "Dnevni/intraday": "NEJASNO (predlog NEVTRALNO zavrnjen – OIS ❓)",
+    "Sentiment": "BEARISH (RBNZ 9. 12. +25 bp, vrh poti 3,50 %; NZDUSD 0,5447 → 0,5419; gneča kratkih popušča)",
     "Ujemanje": "⏸️ (RBNZ +25 bp 9. 12. vračunan; smer premika proti BEARISH, če je pot OCR pod OIS)",
     "Zadnja sprememba": "2026-11-30"
    },
@@ -132,13 +131,14 @@
     "Srednjeročni": "BEARISH (pod vprašajem – odloči FOMC)",
     "Tedenski": "NEJASNO (z BEARISH slabi)",
     "Dnevni/intraday": "NEJASNO",
-    "Sentiment": "BULLISH kratkoročno (+3,55 %, prvi višji vrh in dno po 6 tednih)",
+    "Sentiment": "NEVTRALNO (razpon 3.737–3.799 brez smeri pred FOMC; geopolitični skok 9. 12. vrnjen)",
     "Ujemanje": "⚠️ NEUJEMANJE (drugi teden rasti proti realnim meram in USD)",
     "Zadnja sprememba": "2026-12-05"
    }
   ],
   "razvrstitev": "USD ≥ CAD > GBP ≈ JPY > EUR > AUD > NZD ≈ CHF (5. 12., potrjeno 8. 12.; predlog »JPY nad GBP« umaknjen – test 7. 12. padel)",
   "opozorila": [
+   "Jutro 9. 12.: RBNZ +25 bp na 3,00 %, vrh poti 3,50 % (Reuters; uradna tabela 403), »projekcija, ne obljuba« → NZD skok vrnjen, NZD ostane NEJASNO (OIS ❓). JGB 2Y 8. 12. 1,837 % (−2,1 bp); USDJPY 161,33, jen najšibkejši proti vsem; Kihara = prva stopnja svaril; Citi posredovanje ≈162–164. SOFR (09:22 UTC): dec. 26 4,295 · mar. 27 4,58 · jun. 27 4,725 · dec. 27 4,68 (torek popoldne jun. 27 4,76). US 2Y 8. 12. 4,83 % (+4 bp). EA obresti ❓ (ECB 503); naslov Reuters 10:17 »EA donosi blizu 4-mesečnega dna« – brez številke, US donosi dopoldne tudi nižji → pogoj »merjeno na obeh straneh« za K1 ni izpolnjen. Brent nočni padec na 88 = napaka vira (10:00 CET 90,78). FOMC scenariji FA: A 15 % · B 45 % · C 27 % · D 5 % · E (brez dot plota) 8 %. BoC danes 15:45: »zdaj počakamo« → CAD tedenski BULLISH pade, K5 pade.",
    "Jutro 8. 12.: JPY test padel (JGB 2Y 7. 12. 1,858 %, +0,6 bt; USDJPY 1H 21:00 UTC 160,36) → JPY NEJASNO, K6 → ⏸️. RBA 4,85 % soglasno, »ne vemo« → AUD letno dno 0,65514, nato 0,6578; AUD BEARISH potrjen. SOFR (07:00 UTC): dec. 26 4,293 · mar. 27 4,575 · jun. 27 4,72 · sep. 27 4,735 (−2) · dec. 27 4,68 (−2,5) po NY Fed (1-letna pričakovanja 3,5 % iz 3,9 %). DXY −0,25 % 7. 12. = moč EUR, ne šibkost USD (GBPUSD +0,02 %, AUDUSD −0,01 %, USDCAD +0,30 %; IA) – ni dokaza o izčrpanosti dolarja. EUR najmočnejši brez izmerjenih EA obresti (ECB YC 7. 12. ❓) → EUR sentiment NEVTRALNO, dnevni BEARISH ⚠️. Brent pon. −1,9 % (89,9), CAD je sledil. FOMC sre 20:00 vodi predsednik Warsh (FA). Nasdaq 100 −1,64 % (AI), brez širjenja v kredit/2Y.",
    "Jutro 7. 12.: vikend brez premika obresti (SOFR dec. 26 4,287 · mar. 27 4,570 · jun. 27 4,725 · sep. 27 4,755 · dec. 27 4,705 %, Yahoo 07:00 UTC). Trump »giant cut« = 0 bp (šum). Kyodo ponovljen + Takaichi (usklajevanje z ZDA) – jen se ni okrepil (USDJPY 160,72, vrh 160,98) → JPY test 22:00 zjutraj kaže na neuspeh; JGB 2Y 7. 12. ❓ (4. 12. 1,852 %, prag 1,882 %). Odloči jutranja analiza 8. 12.; če test pade → CHFJPY ⏸️ (IA podpira). Brent 93,0 (+1,5 %, Fudžejra/Huti/blokada) – CAD brez odziva, vodi BoC. DE naročila okt. −3,1 % (pričak. +1,0 %) podpirajo EUR BEARISH. Bailey 10:15 (GBP NEVTRALNO).",
    "JPY – test 7. 12. (IA 6. 12.): JPY tedenski → NEVTRALNO samo, če (a) MoF JGB 2Y 7. 12. ≥ +3 bp proti 4. 12. in (b) USDJPY Twelve Data 1H zaprtje 7. 12. 21:00 UTC ≤ 160,19. Test pade, če JGB < +1 bp ali USDJPY > 160,68 → JPY ostane NEJASNO, CHFJPY v ⏸️. Vmesno stanje = NEJASNO, odloči jutranja analiza 8. 12. BoJ seja 17.–18. 12. (boj.or.jp); Kyodo dvig 1,50 % je govorica. Precedens: dvig 18. 9. (7–2) je jen oslabil.",
@@ -986,6 +986,16 @@
     "datoteka": "/forexai/_agenti/2026-12-09/RC-jutro.md"
    },
    {
+    "po_domace": "Danes ne bi naredili nič, ker zvečer odloča ameriška centralna banka, popoldne pa kanadska. Prodaja evra proti dolarju ostaja glavna ideja, vendar še ne vemo zanesljivo, ali evropske obresti res padajo hitreje od ameriških. Zato ostaja na seznamu za opazovanje z nizkim zaupanjem. Ideja avstralski proti kanadskemu dolarju je danes skoraj met kovanca na kanadsko banko, zato ne sklepaj ničesar, če se testni vstop konča z izgubo ali dobičkom. Pogled bi spremenilo, če bi ameriška banka za prihodnje leto pokazala brez dvigov ali če bi kanadska rekla, da je z dvigi končala.\n\n---\nPripravljeno 2026-12-09 ≈11:55 CET · independent-analyst · cene `data/ohlc/2026-12-09/` (Twelve Data 1H do 09:00 UTC, Yahoo do 09:22 UTC) · vhod FA/SA/TA/RC-jutro, osnutek `reports/fx/2026-12-09/pregled-trga.md`.",
+    "kratica": "IA",
+    "agent": "independent-analyst",
+    "opis": "Neodvisni analitik",
+    "naslov": "IA-jutro.md",
+    "razdelek": "Povzetek za stran",
+    "povzetek": "- Pred Fedom ni nobene ideje za vstop. Vse štiri ideje so odvisne od dogodkov danes in v četrtek (BoC 15:45, FOMC 20:00, US CPI čet 14:30).\n- **K1 EURUSD ↓ ostane 👀, zaupanje NIZKA.** Za evrsko stran imamo samo naslov (»EA donosi blizu 4-mesečnega dna«) brez številke. Ameriški donosi so dopoldne tudi nižji, zato razlike ne moremo izmeriti in pogoj »merjeno na obeh straneh« ni izpolnjen. Cena je bila 7. 12. ob 23:00 CET že na 1,0891, kar je 9 pipov pod cono, ne 24.\n- **K5 AUDCAD je v bistvu stava na BoC.** FA sam daje 55 %, da BoC ne nakaže nadaljnjih dvigov, kar je blizu pogoja, ob katerem ideja pade. Senčni primer #4 je odprt v coni, ki jo TA šteje za izrabljeno, in ima SL 13 pipov čez BoC. Njegov izid bo šum dogodka, ne test vstopnega pravila.\n- **EURGBP ↓ podpiram kot 💡 z NIZKO.** Ostaja samo kot rezerva z lastnim razlogom. Ni nadomestek za K1, če ga FOMC ovrže.\n- **AUDNZD ↓ ostane kandidat, ne 💡.** Bias NZD je še nejasen. Par je od 4. 12. padel za 1,05 %, torej je del razlike že vračunan.\n- **Bias:** GBP sentiment → NEVTRALNO (DA), JPY sentiment → BEARISH (DA), XAU sentiment → NEVTRALNO (DA, a z drugim razlogom), NZD sentiment → BEARISH (DA), NZD dnevni → NEVTRALNO (NE).\n- **Napovedi: 0.** Pri vseh štirih kandidatih je p ≤ p0 ali pa je za oceno potrebna presoja. FOMC ima že 3 zaklenjene napovedi.\n\n| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n…",
+    "datoteka": "/forexai/_agenti/2026-12-09/IA-jutro.md"
+   },
+   {
     "po_domace": "Avstralski dolar se v prvem tednu decembra ni odbil navzgor, kot je ekipa ugibala. Ostal je v ozkem pasu nekoliko nižje, zato ta napoved ni uspela. Trg je ves teden pričakoval, da bo ameriška centralna banka obresti držala visoko, kar je ekipa pravilno predvidela. Novozelandska centralna banka je dvignila obresti in napovedala še enega ali dva dviga. Ekipa je napovedala, da njena pot ostane pod določeno mejo, kar se je zgodilo, a zato, ker je bila meja visoko, ne zato, ker bi bila banka mehka. Skupaj je ekipa po 22 ocenjenih napovedih še vedno približno enako dobra kot preprosto ugibanje »nič se ne spremeni«.",
     "kratica": "IA",
     "agent": "independent-analyst",
@@ -997,6 +1007,26 @@
    }
   ],
   "ocene_neodvisnega": [
+   {
+    "ideja": "K1 EURUSD ↓ 👀",
+    "ocena": "PODPIRAM Z ZADRŽKI",
+    "ugovor": "Razlika obresti EA−US ni izmerjena. Cono je cena 7. 12. skoraj dosegla (1,0891). Dosegljiva je predvsem ob golobjem Fedu, takrat pa mora SOFR jun. 27 ob dotiku še vedno ostati ≥ 4,65 %."
+   },
+   {
+    "ideja": "K5 AUDCAD ↓ 💡",
+    "ocena": "PODPIRAM Z ZADRŽKI (do 15:45)",
+    "ugovor": "FA-jev p 0,45 za »nadaljnji dvigi« pomeni približno 55 % golobje izjave BoC. Senčni #4 je meritev dogodka, ne možnosti A."
+   },
+   {
+    "ideja": "EURGBP ↓ 💡 (nova)",
+    "ocena": "PODPIRAM Z ZADRŽKI",
+    "ugovor": "Opira se na napoved ene banke (Nomura). Trend −3,4 % je delno vračunan. Ne hkrati s K1 in ne kot nadomestek."
+   },
+   {
+    "ideja": "AUDNZD ↓ kandidat",
+    "ocena": "NE PODPIRAM (še)",
+    "ugovor": "NZD je NEJASNO (§3). Premik −1,05 % od 4. 12. je že v ceni. Isti kratki AUD kot K5."
+   },
    {
     "ideja": "P-05 AUDUSD odboj",
     "ocena": "0",
@@ -1015,6 +1045,17 @@
   ]
  },
  "zgodovina_biasa": [
+  {
+   "cas": "2026-12-09 11:10 CET",
+   "kaj": "jutranja analiza (senčni način)",
+   "tocke": [
+    "Prejšnji bias: nespremenjen od 5./8. 12.",
+    "Nove informacije: RBNZ +25 bp na 3,00 %, vrh poti 3,50 %, »projekcija, ne obljuba« – NZDUSD 0,5447 → 0,5419. USDJPY 161,33, jen najšibkejši proti vsem 7 ob nižjih US in JGB donosih (JGB 2Y 8. 12. 1,837 %, −2,1 bp). SOFR jun. 27 4,725 % (09:22 UTC; torek popoldne 4,76). US 2Y 8. 12. 4,83 % (+4 bp). EA obresti ❓ (naslov »EA donosi blizu 4-mesečnega dna« brez številke). GBPUSD 3. dan rasti, Nomura 3 dvigi BoE. Zlato razpon 3.737–3.799. Brent nočni padec = napaka vira.",
+    "Trenutni bias: smeri brez spremembe. Sentiment: GBP BEARISH → NEVTRALNO (⚠️ neujemanje GBP odpade), JPY → BEARISH (široka šibkost), NZD MOČNO BEARISH → BEARISH, XAUUSD BULLISH kratkoročno → NEVTRALNO. Predlog NZD dnevni → NEVTRALNO zavrnjen (IA: OIS ❓, odklenil bi AUDNZD).",
+    "Vpliv na ideje: K1 EURUSD 👀 ostane (NIZKA; vstop ne pred CPI čet 10. 12., prednostno pet 11. 12.). K5 AUDCAD 💡 – odloči BoC 15:45. Nova 💡 EURGBP ↓ (BoE proti ECB; ne hkrati s K1; sprožilec UK CPI 16. 12.). AUDNZD ostane kandidat (⏸️). Nove napovedi: 0 (IA – p ≤ p0).",
+    "Posnetek prejšnjega: watchlist/bias-history/2026-12-09-pred-jutro.md. Poročilo: reports/fx/2026-12-09/."
+   ]
+  },
   {
    "cas": "2026-12-08 09:20 CET",
    "kaj": "jutranja analiza (samodejni zagon)",
@@ -1093,17 +1134,18 @@
   }
  ],
  "danes_zate": {
-  "mapa": "2026-12-08",
+  "mapa": "2026-12-09",
   "vrstice": [
    "Ura Dogodek Na kaj gledaš Kaj to pomeni za idejo",
-   "ves dan EURUSD tik pod cono 1,0900–1,0926 likvidni vrh 1,0879 (1,0891 ob 23. uri je bil le rep v tanki likvidnosti); ali cena cono doseže že pred Fedom prodaje evra ne odpiramo pred petkom – dotik danes je samo informacija, ne vstop",
-   "14:15 / 14:30 ADP (4-tedensko povprečje) · produktivnost in stroški dela Q3 majhen vpliv; gledaš samo, ali se premakne SOFR za junij 2027 (zdaj 4,72 %) pod 4,65 % bi dolarska zgodba oslabela",
-   "sre 02:00 RBNZ (pričakovano +25 bp na 3,00 %) ali bo pot obresti za 2027 nižja od tržne NZD pari ostajajo v čakanju; zaklenjena napoved o poti obresti se oceni po objavi"
+   "15:45 (PK 16:30) Kanadska centralna banka dvig na 2,75 % je pričakovan; ali pusti odprta vrata nadaljnjim dvigom »zdaj počakamo« → ideja prodaje AUDCAD pade; »morda še« → ideja se krepi",
+   "20:00 / 20:30 Fed: odločitev, projekcije, Warsh mediana za konec 2027: ≥ 4,625 % / 4,375 % / ≤ 4,125 % ≤ 4,125 % → prodaja EURUSD pade; drugače ostaja na seznamu za petek",
+   "po 20:00 SOFR jun. 2027 (zdaj 4,725 %) ali ostane nad 4,65 % do četrtkovega zaprtja pod 4,60 % dve zaprtji → dolar tedensko nevtralen",
+   "noč na četrtek USDJPY 161,3 ali jastrebji Fed par potisne v 162–164 in ali se oglasi Tokio jenski pari ostanejo na čakanju"
   ]
  },
  "pregled_trga": {
   "mapa": "2026-12-09",
-  "md": "# Pregled trga – sreda, 9. 12. 2026 (dan Feda)\n\nPripravljeno 9. 12. 2026 ≈11:40 CET (nadaljevanje jutranjega zagona, ki se je ob 10:44 ustavil pri tehnični analizi) · cene do 10:00 CET (Twelve Data FX in zlato, zadnja 1H sveča 09:00 UTC; Yahoo DXY, obveznice, SOFR, surovine 10:22 CET; ameriški indeksi = zaprtje 8. 12.) · senčni način\n\n## Za Dejana (po domače)\nDanes zvečer ob 20:00 ameriška centralna banka skoraj zagotovo dvigne obresti – to je že v cenah. Štelo bo samo, koliko dvigov nariše za leto 2027: trg jih pričakuje približno dva, banka jih bo po naši oceni verjetneje pokazala manj, zato je prvi odziv dolarja bolj verjetno navzdol. Najšibkejša valuta je ta hip japonski jen (dolar 161,3 jena), a je blizu ravni, kjer je Japonska julija posredovala, zato ga ne lovimo. Evro stoji pri 1,0865, 35 pipov pod območjem 1,0900–1,0926, kjer bi ga po Fedu in četrtkovi ameriški inflaciji preverili za prodajo. Kaj bi naredili: danes nič – vstop najprej v petek; pogled bi spremenila napoved Feda brez dvigov v letu 2027.\n\n## Kaj se je zgodilo včeraj (torek 8. 12. in noč na sredo)\nTorek je bil dan čakanja. Ameriški 2-letni donos se je dvignil za 4 bazične točke na 4,83 %, 10-letni je ostal pri 5,01 %, dražba 10-letnih obveznic je imela močno povpraševanje. Trg je pred Fedom dodal malo jastrebjosti: pogodba SOFR za junij 2027 je popoldne dosegla 4,76 %, ponoči pa se je vrnila na 4,725–4,735 %. Delnice so se odbile ozko: S&P 500 +0,5 %, Nasdaq 100 +0,9 % (Microsoft, IBM, Cisco), Nvidia pa je padla peti dan zapored, male družbe (Russell −0,3 %) in regionalne banke (novo dno) so ostale šibke. Visokodonosne obveznice so mirne – stres v bankah ostaja lokalen.\n\n**RBNZ (sre 02:00):** dvig na 3,00 % po pričakovanjih, nova pot obresti z vrhom 3,50 % (višje kot septembra), a z besedami »projekcija, ne obljuba« in »to ni močan cikel dvigov«. NZDUSD je skočil na 0,5447 in do jutra vrnil večino skoka (0,5419).\n**Domet gibanja:** kratkoročni odziv – en dogodek, polovica premika vrnjena, novozelandskih tržnih obresti nimamo.\n**Trgovalna teza:** nič. Novozelandski dolar ostaja nejasen; kandidat za kasneje je prodaja AUDNZD (RBNZ dviguje, RBA miruje), a cena je premik zavrnila.\n\n**Jen nad 161:** USDJPY je dosegel 161,33, jen je padal proti vsem valutam, čeprav so ameriški donosi ponoči padli in japonski 2-letni donos se je 8. 12. znižal na 1,837 %. Svarilo vladnega sekretarja Kihare in Uedin »dvigovali bomo naprej« nista pomagala.\n**Domet gibanja:** kratkoročni odziv v obstoječem trendu – gibanje nosijo tokovi (hipoteza: zapiranje dolgih jenov, carry pred Fedom), ne nova obrestna informacija.\n**Trgovalna teza:** nič. Nakup dolarja proti jenu pomeni vstop v območje 162–164, kjer je možno posredovanje; prodaja bi bila druga stava na Fed.\n\n**Napad na Rijad:** hutijski izstrelek je zadel stolp v Rijadu. Zlato je v 75 minutah skočilo s 3.737 na 3.785 in se vrnilo, nafta WTI se ni premaknila. Nočni »padec Brenta za 3 %« iz enega vira je bil napaka podatka – Brent je ob 10:00 spet pri 90,8.\n**Domet gibanja:** kratkoročni odziv brez kanala dobave nafte. **Trgovalna teza:** nič.\n\nBias je zdržal: dolar ostaja obrestna valuta (močan proti jenu in franku, šibkejši proti funtu in novozelandskemu dolarju), evro brez smeri. Nenavadno je bilo, da jen in zlato nista izkoristila nižjih ameriških donosov – znak, da ju ta hip premikajo pozicije, ne obresti.\n\n## Kaj nas čaka danes\n- **dopoldne:** evropske delnice so odprle višje (obramba, banke). Donosi evroobmočja so blizu 4-mesečnega dna (Investing.com 10:17 – številke nimamo), Francija je znižala napoved rasti. To podpira našo zgodbo o šibkem evru, a ni izmerjeno.\n- **15:45 BoC** (novinarska konferenca 16:30): pričakovan dvig na 2,75 %. Boljše za CAD: »morda nadaljnji dvigi«; slabše: »zdaj počakamo« – takrat ideja AUDCAD pade.\n- **16:00** prodaja obstoječih domov v ZDA (majhen vpliv); čez dan glasovanje Predstavniškega doma o začasnem financiranju vlade (rok pet).\n- **20:00 FOMC + projekcije, 20:30 Warsh:** dvig na 4,00–4,25 % je vračunan (≈95 %). Ključna je projekcija za konec 2027: 4,625 % ali več → dolar gor, zlato dol; 4,375 % (en dvig, najverjetneje) → dolar najprej navzdol; 4,125 % ali manj → dolarska zgodba oslabi, ideja prodaje evra pade. Majhna možnost: Fed pod Warshem objavi projekcije brez »pik«, takrat odloča samo tiskovna konferenca.\n- **jutri:** 09:30 SNB, **14:30 ameriška inflacija** (jedro m/m 0,2 % pričakovano).\n\n## Glavna zgodba\nFed dviguje v gospodarstvo, ki raste, trg pa je šel še dlje od Feda: vračunava približno dva dodatna dviga do junija 2027 (SOFR jun. 27 4,725 %). Zato je zvečer asimetrija za dolar navzdol – banka mora pokazati vsaj tako jastrebjo pot kot trg, da ga ne razočara. Gneča je na isti strani: dolgi dolar, kratki avstralski in novozelandski dolar ter evro, dolgo zlato.\n\n## Dolar in USD pari\nDXY 104,76, blizu 21-mesečnega vrha, a moč prihaja od jena in franka. EURUSD 1,0865 stoji v razponu 1,0836–1,0879 že tretji dan; dokler SOFR za junij 2027 ostane nad 4,65 %, je vsak odboj evra v 1,0900–1,0926 kandidat za prodajo. GBPUSD 1,3028 je tretji dan višje – funt podpirajo stave na več dvigov Banke Anglije. AUDUSD 0,6587 pod 0,6600, USDCAD 1,4253 čaka BoC, USDCHF 0,8550 pod 20-dnevnim vrhom 0,8565 pred SNB.\n\n## Zlato\nSpot 3.780, razpon pred Fedom 3.737–3.799. Realni 10-letni donos 2,88 % je blizu vrhov, kar zlatu ne pomaga; drži ga kupovanje centralnih bank in gneča dolgih skladov. Če Fed pokaže manj dvigov in realne obresti padejo → test 3.834–3.892; jastrebji Fed → likvidacija proti 3.726–3.753 in 3.685. Dnevno zaprtje nad 3.892 bi ovrglo medvedjo zgodbo, pod 3.631 rast.\n\n## Delnice, banke, surovine in kripto\nAzija je ponoči padla (Nikkei −1,1 %, Hang Seng −0,8 %) zaradi strahu okoli umetne inteligence in Nvidie (rok za četrtletno poročilo, S&P pregleduje bonitetno oceno), ameriške terminske pogodbe so bile do −0,8 %. VIX 22,8 – pod mejo 25. Regionalne banke v ZDA so tretji teden šibke (KRE dno 64,82), visokodonosni kredit (HYG 76,2) pa miren. Evropa je odprla višje. Nafta: Brent 90,8, WTI 82,4 – geopolitična premija (Iran, Huti) proti presežku ponudbe; za CAD prag 85 ni ogrožen. Baker +1,75 % na 5,60 – opora avstralskemu dolarju. Bitcoin 48.200 (+1,9 %) kljub padcu Azije – ni enotnega razpoloženja. Stellantis na najnižji ravni od 2021.\n\n## Obresti\nUS 2Y 4,83 % (+4 bp), 10Y 5,01 %, realni 10Y 2,88 % (US Treasury, 8. 12.); danes dopoldne ameriški donosi rahlo nižje (CNBC 10:48). Evropske krivulje za 8.–9. 12. nimamo (strežnik ECB nedosegljiv), zato razlike US−EA 2Y danes ne moremo izmeriti.\n\n## Kaj to pomeni danes\n- **Swing:** prednost ima dolar proti evru, a vstop šele po Fedu in inflaciji (najprej pet 11. 12.) v coni 1,0900–1,0926. Rezerva brez stave na Fed: prodaja EURGBP ob vrnitvi v 0,8360–0,8370 ali 0,8378–0,8392 (sprožilec britanska inflacija 16. 12.).\n- **Intraday London (09–11):** ni ideje – minilo, dan Feda. **New York (14–16):** ni ideje – BoC ob 15:45 pade v okno, Fed zvečer; vsak premik pred 20:00 je pozicioniranje.\n- **Kako bi prepoznal odboj, ko pride čas (EURUSD, splošen okvir):** cena v 1,0900–1,0926 v oknu London ali New York, ne 15 minut ob objavi; na 5M/15M rep iz cone ali zaprtje nazaj pod polovico cone (1,0913); nato nižji vrh in preboj zadnjega manjšega dna – šele to je potrditev. 15M zaprtje nad 1,0926 = ideje ni več. Cona naj bi zdržala, ker so tam 1. 12. prodajalci začeli padec za 70 pipov in jo bodo branili.\n- **Kaj bi pogled obrnilo:** projekcija Feda za 2027 pri 4,125 % ali nižje ali SOFR jun. 27 pod 4,60 % dve zaprtji (dolar) · 4H zaprtje EURUSD nad 1,0935 (cona) · BoC »zadnji dvig« (CAD).\n\nViri: `data/ohlc/2026-12-09/` (Twelve Data, Yahoo; zajem 09:32 UTC), `obresti.json` (US Treasury 8. 12.; EA ❓), MoF JGB 8. 12., Reuters prek Investing.com (RBNZ, Ueda, Citi, evropske delnice 09:31, donosi EA 10:17, Francija 10:54), FXStreet (Silk, Conway, Kihara, »Forex Today« 9. 12.), CNBC (Huti/Rijad 07:24, donosi 10:48, Trumpova e-pošta), Bloomberg naslovi (Lagarde, »Fedova jastrebjost vračunana«). Delovni zapisi: `reports/working/2026-12-09/`.\n"
+  "md": "# Pregled trga – sreda, 9. 12. 2026 (dan Feda)\n\nPripravljeno 9. 12. 2026 ob 11:10 CET (čas po ukazu `date`) (nadaljevanje jutranjega zagona, ki se je ob 10:44 ustavil pri tehnični analizi) · cene do 10:00 CET (Twelve Data FX in zlato, zadnja 1H sveča 09:00 UTC; Yahoo DXY, obveznice, SOFR, surovine 10:22 CET; ameriški indeksi = zaprtje 8. 12.) · senčni način\n\n## Za Dejana (po domače)\nDanes zvečer ob 20:00 ameriška centralna banka skoraj zagotovo dvigne obresti – to je že v cenah. Štelo bo samo, koliko dvigov nariše za leto 2027: trg jih pričakuje približno dva, banka jih bo po naši oceni verjetneje pokazala manj, zato je prvi odziv dolarja bolj verjetno navzdol. Najšibkejša valuta je ta hip japonski jen (dolar 161,3 jena), a je blizu ravni, kjer je Japonska julija posredovala, zato ga ne lovimo. Evro stoji pri 1,0865, 35 pipov pod območjem 1,0900–1,0926, kjer bi ga po Fedu in četrtkovi ameriški inflaciji preverili za prodajo. Kaj bi naredili: danes nič – vstop najprej v petek; pogled bi spremenila napoved Feda brez dvigov v letu 2027.\n\n## Kaj se je zgodilo včeraj (torek 8. 12. in noč na sredo)\nTorek je bil dan čakanja. Ameriški 2-letni donos se je dvignil za 4 bazične točke na 4,83 %, 10-letni je ostal pri 5,01 %, dražba 10-letnih obveznic je imela močno povpraševanje. Trg je pred Fedom dodal malo jastrebjosti: pogodba SOFR za junij 2027 je popoldne dosegla 4,76 %, ponoči pa se je vrnila na 4,725–4,735 %. Delnice so se odbile ozko: S&P 500 +0,5 %, Nasdaq 100 +0,9 % (Microsoft, IBM, Cisco), Nvidia pa je padla peti dan zapored, male družbe (Russell −0,3 %) in regionalne banke (novo dno) so ostale šibke. Visokodonosne obveznice so mirne – stres v bankah ostaja lokalen.\n\n**RBNZ (sre 02:00):** dvig na 3,00 % po pričakovanjih, nova pot obresti z vrhom 3,50 % (višje kot septembra), a z besedami »projekcija, ne obljuba« in »to ni močan cikel dvigov«. NZDUSD je skočil na 0,5447 in do jutra vrnil večino skoka (0,5419).\n**Domet gibanja:** kratkoročni odziv – en dogodek, polovica premika vrnjena, novozelandskih tržnih obresti nimamo.\n**Trgovalna teza:** nič. Novozelandski dolar ostaja nejasen; kandidat za kasneje je prodaja AUDNZD (RBNZ dviguje, RBA miruje), a par je že od 4. 12. padel za 1,05 % (razlika je delno v ceni), skok ob RBNZ pa je vrnil.\n\n**Jen nad 161:** USDJPY je dosegel 161,33, jen je padal proti vsem valutam, čeprav so ameriški donosi ponoči padli in japonski 2-letni donos se je 8. 12. znižal na 1,837 %. Svarilo vladnega sekretarja Kihare in Uedin »dvigovali bomo naprej« nista pomagala.\n**Domet gibanja:** kratkoročni odziv v obstoječem trendu – gibanje nosijo tokovi (hipoteza: zapiranje dolgih jenov, carry pred Fedom), ne nova obrestna informacija.\n**Trgovalna teza:** nič. Nakup dolarja proti jenu pomeni vstop v območje 162–164, kjer je možno posredovanje; prodaja bi bila druga stava na Fed.\n\n**Napad na Rijad:** hutijski izstrelek je zadel stolp v Rijadu. Zlato je v približno uri in pol skočilo s 3.737 na 3.785, se vrnilo na 3.760 in do 10:00 spet zrasel na 3.780; nafta WTI se ni premaknila. Nočni »padec Brenta za 3 %« iz enega vira je bil napaka podatka – Brent je ob 10:00 spet pri 90,8.\n**Domet gibanja:** kratkoročni odziv brez kanala dobave nafte. **Trgovalna teza:** nič.\n\nBias je zdržal: dolar ostaja obrestna valuta (močan proti jenu in franku, šibkejši proti funtu in novozelandskemu dolarju), evro brez smeri. Nenavadno je bilo, da jen ni izkoristil nižjih ameriških donosov – znak (hipoteza), da ga ta hip premikajo pozicije, ne obresti.\n\n## Kaj nas čaka danes\n- **dopoldne:** evropske delnice so odprle višje (obramba, banke). Donosi evroobmočja so blizu 4-mesečnega dna (Investing.com 10:17 – številke nimamo), Francija je znižala napoved rasti. Interpretacija: to gre v smer naše zgodbe o šibkem evru, a ameriški donosi so dopoldne tudi nižji, zato razlika ni izmerjena.\n- **15:45 BoC** (novinarska konferenca 16:30): pričakovan dvig na 2,75 %. Boljše za CAD: »morda nadaljnji dvigi«; slabše: »zdaj počakamo« – takrat ideja AUDCAD pade.\n- **16:00** prodaja obstoječih domov v ZDA (majhen vpliv); čez dan glasovanje Predstavniškega doma o začasnem financiranju vlade (rok pet).\n- **20:00 FOMC + projekcije, 20:30 Warsh:** dvig na 4,00–4,25 % je vračunan (≈95 %). Ključna je projekcija za konec 2027: 4,625 % ali več → dolar gor, zlato dol; 4,375 % (en dvig, najverjetneje) → dolar najprej navzdol; 4,125 % ali manj → dolarska zgodba oslabi, ideja prodaje evra pade. Majhna možnost: Fed pod Warshem objavi projekcije brez »pik«, takrat odloča samo tiskovna konferenca.\n- **jutri:** 09:30 SNB, **14:30 ameriška inflacija** (jedro m/m 0,2 % pričakovano).\n\n## Glavna zgodba\nFed dviguje v gospodarstvo, ki raste, trg pa je šel še dlje od Feda: vračunava približno dva dodatna dviga do junija 2027 (SOFR jun. 27 4,725 %). Zato je zvečer asimetrija za dolar navzdol – banka mora pokazati vsaj tako jastrebjo pot kot trg, da ga ne razočara. Gneča je na isti strani: dolgi dolar, kratki avstralski in novozelandski dolar ter evro, dolgo zlato.\n\n## Dolar in USD pari\nDXY 104,76, blizu 21-mesečnega vrha, a moč prihaja od jena in franka. EURUSD 1,0865 stoji v razponu 1,0836–1,0879 od ponedeljka (rep 1,0891 ob menjavi dneva 7. 12. v 23. uri je bil 9 pipov pod cono, a v tanki likvidnosti); dokler SOFR za junij 2027 ostane nad 4,65 %, je vsak odboj evra v 1,0900–1,0926 kandidat za prodajo. GBPUSD 1,3028 je tretji dan višje – funt podpirajo stave na več dvigov Banke Anglije. AUDUSD 0,6587 pod 0,6600, USDCAD 1,4253 čaka BoC, USDCHF 0,8550 pod 20-dnevnim vrhom 0,8565 pred SNB.\n\n## Zlato\nSpot 3.780, razpon pred Fedom 3.737–3.799. Realni 10-letni donos 2,88 % je blizu vrhov, kar zlatu ne pomaga; drži ga kupovanje centralnih bank in gneča dolgih skladov. Če Fed pokaže manj dvigov in realne obresti padejo → test 3.834–3.892; jastrebji Fed → likvidacija proti 3.726–3.753 in 3.685. Dnevno zaprtje nad 3.892 bi ovrglo medvedjo zgodbo, pod 3.631 rast.\n\n## Delnice, banke, surovine in kripto\nAzija je ponoči padla (Nikkei −1,1 %, Hang Seng −0,8 %) zaradi strahu okoli umetne inteligence in Nvidie (rok za četrtletno poročilo, S&P pregleduje bonitetno oceno), ameriške terminske pogodbe so bile do −0,8 %. VIX 22,8 – pod mejo 25. Regionalne banke v ZDA so tretji teden šibke (KRE dno 64,82), visokodonosni kredit (HYG 76,2) pa miren. Evropa je odprla višje. Nafta: Brent 90,8, WTI 82,4 – geopolitična premija (Iran, Huti) proti presežku ponudbe; za CAD prag 85 ni ogrožen. Baker +1,75 % na 5,60 – opora avstralskemu dolarju. Bitcoin 48.200 (+1,9 %) kljub padcu Azije – ni enotnega razpoloženja. Stellantis na najnižji ravni od 2021.\n\n## Obresti\nUS 2Y 4,83 % (+4 bp), 10Y 5,01 %, realni 10Y 2,88 % (US Treasury, 8. 12.); danes dopoldne ameriški donosi rahlo nižje (CNBC 10:48). Evropske krivulje za 8.–9. 12. nimamo (strežnik ECB nedosegljiv), zato razlike US−EA 2Y danes ne moremo izmeriti.\n\n## Kaj to pomeni danes\n- **Swing:** prednost ima dolar proti evru, a vstop šele po Fedu in inflaciji (najprej pet 11. 12.) v coni 1,0900–1,0926. Rezerva brez stave na Fed: prodaja EURGBP ob vrnitvi v 0,8360–0,8370 ali 0,8378–0,8392 (sprožilec britanska inflacija 16. 12.).\n- **Intraday London (09–11):** ni ideje – minilo, dan Feda. **New York (14–16):** ni ideje – BoC ob 15:45 pade v okno, Fed zvečer; vsak premik pred 20:00 je pozicioniranje.\n- **Kako bi prepoznal odboj, ko pride čas (EURUSD, splošen okvir):** cena v 1,0900–1,0926 v oknu London ali New York, ne 15 minut ob objavi; na 5M/15M rep iz cone ali zaprtje nazaj pod polovico cone (1,0913); nato nižji vrh in preboj zadnjega manjšega dna – šele to je potrditev. 15M zaprtje nad 1,0926 = ideje ni več. Cona naj bi zdržala, ker so tam 1. 12. prodajalci začeli padec za 70 pipov in jo bodo branili.\n- **Kaj bi pogled obrnilo:** projekcija Feda za 2027 pri 4,125 % ali nižje ali SOFR jun. 27 pod 4,60 % dve zaprtji (dolar) · 4H zaprtje EURUSD nad 1,0935 (cona) · BoC »zadnji dvig« (CAD).\n\nViri: `data/ohlc/2026-12-09/` (Twelve Data, Yahoo; zajem 09:32 UTC), `obresti.json` (US Treasury 8. 12.; EA ❓), MoF JGB 8. 12., Reuters prek Investing.com (RBNZ, Ueda, Citi, evropske delnice 09:31, donosi EA 10:17, Francija 10:54), FXStreet (Silk, Conway, Kihara, »Forex Today« 9. 12.), CNBC (Huti/Rijad 07:24, donosi 10:48, Trumpova e-pošta), Bloomberg naslovi (Lagarde, »Fedova jastrebjost vračunana«). Delovni zapisi: `reports/working/2026-12-09/`.\n"
  },
  "senca": {
   "stanje": "Začeto: 2026-12-01 · Izbral: Dejan · Stanje: 🧪 SENČNI PREIZKUS (PENDING-CHANGES #32). To ni potrjena strategija in ni finančni nasvet. Realnih tradov ne odpiramo.",
@@ -4265,6 +4307,19 @@
  ],
  "porocila": [
   {
+   "mapa": "2026-12-09",
+   "porocila": [
+    {
+     "datoteka": "fx-news-fundamentals.html",
+     "naslov": "FX News & Fundamentals – 9. 12. 2026 (jutro)"
+    },
+    {
+     "datoteka": "fx-analyses.html",
+     "naslov": "FX Analyses – 9. 12. 2026 (jutro)"
+    }
+   ]
+  },
+  {
    "mapa": "2026-12-08",
    "porocila": [
     {
@@ -5259,6 +5314,18 @@
  },
  "novice_pomembne": [
   {
+   "cas_slo": "2026-12-09 11:00",
+   "vir": "google_cb",
+   "naslov": "Warsh risks Trump’s wrath with Fed poised for another rate hike - Politico",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXdtVzFZbEdzQ1hvOU4yNlVkZDVQUUpLWnYyR21EV18xVUhGd2pBVWRxY2pfZ2Y0aFlLbFJjekxXUmRLWEFkaFlyVGlfZWRKNzFYUTU4cUM0UF9jbllKMmFyZ1UtblR6NDN6RWNweUM0TGYzaVpkeFR3M0l0SXNXbGJGdTRWZXBnZzdWNWxpZUxQZFFoS2RhX0ZrNC1lMFYtQmpaLVEydWJINVViVXI4YmRR?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
    "cas_slo": "2026-12-09 10:48",
    "vir": "cnbc",
    "naslov": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
@@ -5739,19 +5806,6 @@
     "JPY"
    ],
    "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-09 07:30",
-   "vir": "google_cb",
-   "naslov": "Fed interest rate hike anticipated as inflation remains concern - TelegraphHerald.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemlLcEYwSHZfVnlkUGFubHd4aTByaWZDaS1qWnhWNmFIYU56d3gxbEVwRmZJaWhpX01yMllLb2x5dUhEeUdtRzNZQ0dfZU5BTUs0SnNWUFo2ZUw3S0NVOUlRNnVYWEI1cU10LVMwNEVDc254NFhTaUxGd2xaMVZHT0tHYUdzV1FRM09BcHZHUzBrTTNEbmczYw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
     "inflacija"
    ]
   }
