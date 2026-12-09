@@ -59,6 +59,10 @@ Tri glavne: **JPY, CHF, USD.** Pogosto se jim pridruži **zlato**.
 - Najčistejši par za razpoloženje je **AUDJPY** (tvegana proti varni valuti); CHFJPY je par dveh zatočišč in razpoloženja ne pokaže dobro.
 - Zlato pogosto potrdi risk-off; če zlato pada skupaj z delnicami, gre lahko za prisilne prodaje.
 
+### Danes na trgu (sreda, 9. 12. 2026)
+
+Ponoči je bil trg rahlo previden: Nikkei je padel za 1,1 %, Hang Seng za 0,8 %, ameriške terminske pogodbe na indekse za 0,4–0,8 %, ameriške obveznice so pridobile (2-letni donos približno 2–3 bazične točke nižje, izpeljano iz terminske pogodbe). Po knjigi bi se jen moral okrepiti, a se je zgodilo nasprotno: bil je najšibkejša valuta proti vsem, USDJPY je dosegel 161,33, AUDJPY je pridobil 0,4 %. Primer prve napake s spodnjega seznama: obrestna razlika (ameriške obresti okoli 4 %, japonske 1,25 %) in tokovi pred odločitvijo Feda so bili močnejši od vloge zatočišča. Tudi frank ni deloval kot varna valuta: USDCHF je v torek dosegel 20-dnevni vrh 0,8565, ker trg pred odločitvijo SNB v četrtek pričakuje nizke švicarske obresti. Japonska vlada svari, da tečaj spremlja »z visoko stopnjo nujnosti«, julija pa je skupaj z ZDA posredovala pri približno 163. Tu je druga napaka: kdor kupuje USDJPY blizu 162–164, tvega nenaden padec ob posredovanju. Zlato se je ob napadu na Rijad za kratek čas dvignilo za 47 dolarjev (3.737 → 3.785), nato pa je skok v eni uri izgubilo, ker nafta ni reagirala. Kratkotrajen strah zlata ne dvigne trajno. Nauk dneva: zatočišče deluje samo, ko strah premaga obrestno razliko. Pri jenu in franku tega danes ni bilo.
+
 ### Najpogostejše napake začetnikov
 
 - Mislil, da je JPY vedno varen – obrestna razlika lahko prevlada.

@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-08 22:13",
+ "izvozeno": "2026-12-09 10:33",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-08",
@@ -230,11 +230,23 @@
   ]
  },
  "napovedi": {
-  "ocenjenih": 19,
-  "zadetki": 13,
-  "brier": 0.215,
-  "brier_naivno": 0.214,
+  "ocenjenih": 22,
+  "zadetki": 15,
+  "brier": 0.21,
+  "brier_naivno": 0.207,
   "ocenjene": [
+   {
+    "id": "2026-12-06/R1",
+    "datum": "2026-12-06",
+    "napoved": "Monetary Policy Statement 9. 12.: projekcija OCR za četrtletje dec. 2027 pod 3,75 %",
+    "horizont": "9. 12. 02:00 CET",
+    "p": 0.68,
+    "p0": 0.6,
+    "preveri": "",
+    "zaupanje": "NIZKA",
+    "izid": 1,
+    "komentar": "RBNZ MPS dec. 2026: OCR +25 bt na 3,00 %. Projekcija OCR (četrtletno povprečje) za Q4 2027 = 3,42 % < 3,75 % (sep. MPS 3,15 %), vrh poti 3,50 % (Westpac IQ 9. 12., tabela RBNZ). Tabela seže do Q4 2029, zato napoved ni razveljavljena."
+   },
    {
     "id": "2026-12-06/J1",
     "datum": "2026-12-06",
@@ -440,6 +452,18 @@
     "komentar": "EURUSD 1. 12. najvišje 1,09259 ob 11:30 CET (Twelve Data 15M) – 9,1 pipa pod 1,0935"
    },
    {
+    "id": "V2-02",
+    "datum": "2026-11-30",
+    "napoved": "SR3M27 implicirana mera ob zaprtju 8. 12. ≥ 4,550 %",
+    "horizont": "do 8. 12.",
+    "p": 0.65,
+    "p0": 0.7,
+    "preveri": "9. 12.",
+    "zaupanje": "SREDNJA",
+    "izid": 1,
+    "komentar": "SR3M27 zaprtje 8. 12. (1H sveča 21:00 UTC) 95,240 → 4,760 % ≥ 4,550 %. Razpon mere 8. 12. 4,710–4,765 % (Yahoo 1H), ves dan ≥21 bp nad pragom. Ob zapisu napovedi 30. 11. 4,685 %."
+   },
+   {
     "id": "V2-01",
     "datum": "2026-11-30",
     "napoved": "DXY (DX-Y.NYB) doseže 104,59 ali več preden dnevno zapre pod 103,48",
@@ -450,18 +474,6 @@
     "zaupanje": "NIZKA–SREDNJA",
     "izid": 1,
     "komentar": "DXY (Yahoo DX-Y.NYB) prvič ≥104,59 v 15M sveči 1. 12. 16:00 CET (high 104,715); brez D1 zaprtja pod 103,48"
-   },
-   {
-    "id": "P-01",
-    "datum": "2026-11-30",
-    "napoved": "EURUSD doseže 1,0935 ali več preden doseže 1,0800",
-    "horizont": "1.–9. 12. (do 20:00 CET)",
-    "p": 0.6,
-    "p0": 0.55,
-    "preveri": "10. 12.",
-    "zaupanje": "NIZKA–SREDNJA",
-    "izid": 0,
-    "komentar": "prvič ≤1,0800 v 15M sveči 4. 12. 08:30 CET (low 1,07996; najnižje 1,07988 ob 10:30 CET, Twelve Data spot); najvišje od 1. 12. 1,09259 (1. 12. 11:30 CET), 9,1 pipa pod 1,0935"
    }
   ],
   "odprte": [
@@ -472,16 +484,6 @@
     "horizont": "9. 12. 19:00 CET",
     "p": 0.8,
     "p0": 0.72,
-    "preveri": "",
-    "zaupanje": "NIZKA"
-   },
-   {
-    "id": "2026-12-06/R1",
-    "datum": "2026-12-06",
-    "napoved": "Monetary Policy Statement 9. 12.: projekcija OCR za četrtletje dec. 2027 pod 3,75 %",
-    "horizont": "9. 12. 02:00 CET",
-    "p": 0.68,
-    "p0": 0.6,
     "preveri": "",
     "zaupanje": "NIZKA"
    },
@@ -746,16 +748,6 @@
     "zaupanje": "NIZKA"
    },
    {
-    "id": "V2-02",
-    "datum": "2026-11-30",
-    "napoved": "SR3M27 implicirana mera ob zaprtju 8. 12. ≥ 4,550 %",
-    "horizont": "do 8. 12.",
-    "p": 0.65,
-    "p0": 0.7,
-    "preveri": "9. 12.",
-    "zaupanje": "SREDNJA"
-   },
-   {
     "id": "P-06",
     "datum": "2026-11-30",
     "napoved": "EURUSD doseže 1,0640 ali manj",
@@ -764,10 +756,94 @@
     "p0": 0.25,
     "preveri": "1. 4. 2027",
     "zaupanje": "NIZKA"
+   },
+   {
+    "id": "P-04",
+    "datum": "2026-11-30",
+    "napoved": "GC=F doseže 3.430 ali manj",
+    "horizont": "1. 12. 2026 – 15. 1. 2027",
+    "p": 0.5,
+    "p0": 0.45,
+    "preveri": "18. 1. 2027",
+    "zaupanje": "NIZKA"
+   },
+   {
+    "id": "P-03",
+    "datum": "2026-11-30",
+    "napoved": "GC=F doseže 3.835 ali več preden doseže 3.425",
+    "horizont": "1.–18. 12.",
+    "p": 0.45,
+    "p0": 0.45,
+    "preveri": "21. 12.",
+    "zaupanje": "NIZKA"
    }
   ]
  },
  "straza": [
+  {
+   "cas": "2026-12-09 10:23",
+   "besedilo": "EURUSD-K1: približevanje coni odpor pred cono (dno 23. 11. + D1 30. 11.) 1,08800–1,08880 (oddaljenost 0,00149, 0,25 ATR)"
+  },
+  {
+   "cas": "2026-12-09 09:01",
+   "besedilo": "XAUUSD-AU: približevanje coni manjši odpor 7.–8. 12. 3795,0–3799,0 (oddaljenost 24,3, 0,21 ATR)"
+  },
+  {
+   "cas": "2026-12-09 09:01",
+   "besedilo": "AUDUSD-K2: približevanje coni swing cona – po RBA 8. 12. 0,66000–0,66120 (oddaljenost 0,00138, 0,24 ATR)"
+  },
+  {
+   "cas": "2026-12-09 07:55",
+   "besedilo": "AUDCAD-K5: približevanje coni plitva, dvakrat preizkušena; 15M nad 0,9405 = pade 0,93800–0,93960 (oddaljenost 0,00077, 0,10 ATR)"
+  },
+  {
+   "cas": "2026-12-09 07:55",
+   "besedilo": "USDJPY-teden: cena v coni odpor - test JPY po FOMC (nad 161,5 = jen brez podpore) 161,040–161,480 (zadnja 161,224)"
+  },
+  {
+   "cas": "2026-12-09 06:10",
+   "besedilo": "NZDUSD ↓ -0,08 % v 15 min (3,1× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-09 06:10",
+   "besedilo": "Vir yahoo nedosegljiv: 'open'"
+  },
+  {
+   "cas": "2026-12-09 04:36",
+   "besedilo": "ZT ↑ +0,04 % v 60 min (3,4× običajno za to uro)"
+  },
+  {
+   "cas": "2026-12-09 02:50",
+   "besedilo": "XAUUSD-AU: dosežen podpora 3,726–3,753 (zgornji rob) 3753,0"
+  },
+  {
+   "cas": "2026-12-09 02:50",
+   "besedilo": "AUDUSD-K2: približevanje coni swing cona – po RBA 8. 12. 0,66000–0,66120 (oddaljenost 0,00040, 0,07 ATR)"
+  },
+  {
+   "cas": "2026-12-09 02:50",
+   "besedilo": "EURUSD-K1: približevanje coni odpor pred cono (dno 23. 11. + D1 30. 11.) 1,08800–1,08880 (oddaljenost 0,00127, 0,21 ATR)"
+  },
+  {
+   "cas": "2026-12-09 02:50",
+   "besedilo": "CNY Consumer Price Index (YoY): 0,6% (pričak. 0,6, prej. 0,7)"
+  },
+  {
+   "cas": "2026-12-09 02:03",
+   "besedilo": "AUDCAD-K5: cena v coni plitva, dvakrat preizkušena; 15M nad 0,9405 = pade 0,93800–0,93960 (zadnja 0,93816)"
+  },
+  {
+   "cas": "2026-12-09 02:03",
+   "besedilo": "USDJPY-teden: približevanje coni odpor - test JPY po FOMC (nad 161,5 = jen brez podpore) 161,040–161,480 (oddaljenost 0,158, 0,20 ATR)"
+  },
+  {
+   "cas": "2026-12-09 02:03",
+   "besedilo": "XAUUSD-AU: približevanje coni manjši odpor 7.–8. 12. 3795,0–3799,0 (oddaljenost 26,9, 0,24 ATR)"
+  },
+  {
+   "cas": "2026-12-09 02:03",
+   "besedilo": "NZD RBNZ Interest Rate Decision: 3,0% (pričak. 3,0, prej. 2,75)"
+  },
   {
    "cas": "2026-12-08 14:57",
    "besedilo": "Vir twelvedata nedosegljiv: vir nedosegljiv"
@@ -863,167 +939,58 @@
   {
    "cas": "2026-12-07 23:25",
    "besedilo": "CHF močnejši od košarice (+4,0σ v 60 min) brez objave – možna nova zgodba, preveri novice"
-  },
-  {
-   "cas": "2026-12-07 23:25",
-   "besedilo": "DXY ↑ +0,02 % v 15 min (4,8× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 23:25",
-   "besedilo": "USDCHF ↓ -0,17 % v 60 min (5,0× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 21:06",
-   "besedilo": "CAD šibkejši od košarice (-3,1σ v 60 min) brez objave – možna nova zgodba, preveri novice"
-  },
-  {
-   "cas": "2026-12-07 21:06",
-   "besedilo": "WTI ↓ -0,96 % v 60 min (3,3× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 20:48",
-   "besedilo": "USDCAD ↓ -0,04 % v 15 min (3,1× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 20:22",
-   "besedilo": "AUDUSD-K2: približevanje coni swing cona – po RBA 8. 12. 0,66000–0,66120 (oddaljenost 0,00123, 0,22 ATR)"
-  },
-  {
-   "cas": "2026-12-07 20:22",
-   "besedilo": "USDCAD ↑ +0,11 % v 60 min (3,9× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 17:38",
-   "besedilo": "VIX ↑ +5,20 % v 60 min (3,1× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 15:11",
-   "besedilo": "XAUUSD-AU: dosežen podpora 3,726–3,753 (zgornji rob) 3753,0"
-  },
-  {
-   "cas": "2026-12-07 14:17",
-   "besedilo": "AUDUSD-K2: približevanje coni swing cona – po RBA 8. 12. 0,66000–0,66120 (oddaljenost 0,00071, 0,13 ATR)"
-  },
-  {
-   "cas": "2026-12-07 13:40",
-   "besedilo": "Vir twelvedata nedosegljiv: vir nedosegljiv"
-  },
-  {
-   "cas": "2026-12-07 13:40",
-   "besedilo": "Vir yahoo nedosegljiv: vir nedosegljiv"
-  },
-  {
-   "cas": "2026-12-07 13:40",
-   "besedilo": "Vir fxstreet nedosegljiv: vir nedosegljiv"
-  },
-  {
-   "cas": "2026-12-07 13:08",
-   "besedilo": "EURUSD-K1: približevanje coni realna cona (zavrnila NFP 4. 12.); 4H nad 1,0866 = pade 1,08350–1,08510 (oddaljenost 0,00150, 0,24 ATR)"
-  },
-  {
-   "cas": "2026-12-07 11:05",
-   "besedilo": "GBPUSD ↓ -0,14 % v 60 min (3,5× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 11:01",
-   "besedilo": "EUR Employment Change (QoQ): 0% (pričak. 0,0, prej. 0,0)"
   }
  ],
  "backtest": null,
  "mnenja": {
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "agenti": [
    {
-    "po_domace": "Avstralska centralna banka je obresti pustila pri miru in rekla, da ne ve, kaj bo naredila naprej. Trg ji ne verjame, da bo še dvigovala, zato je avstralski dolar ponoči padel na najnižjo raven v letu, nato pa se je malo pobral. Test za japonski jen ni uspel: japonske obresti se niso premaknile, jen se ni dovolj okrepil, zato jen ostaja »nejasen« in idejo z jenom proti franku umikamo na čakanje. Evro je bil včeraj presenetljivo močan proti vsem, ker so evropski bančniki pred sejo zveneli strogo; to cene približuje coni, kjer bi ga po četrtku želeli prodajati. Kaj bi naredili: danes nič – do srede zvečer (ameriška centralna banka) in četrtka (ameriška inflacija) čakamo, nato preverimo prodajo evra proti dolarju v vnaprej narisani coni.",
+    "po_domace": "Novozelandska centralna banka je dvignila obresti in pokazala, da bo morda še enkrat ali dvakrat, a je hkrati rekla, da to ni obljuba – zato se je novozelandski dolar najprej okrepil, nato pa vrnil polovico. Japonski jen je spet šibek, ker japonske obresti padajo, medtem ko ameriške ostajajo visoke; japonska vlada grozi s posredovanjem, zato jena ne bi prodajali tako visoko. Danes ob 20:00 odloča ameriška centralna banka – pomembno ni, ali dvigne (to je skoraj gotovo), ampak koliko dvigov nariše za prihodnje leto. Kaj bi naredili: danes nič; po četrtkovi ameriški inflaciji preverimo prodajo evra proti dolarju v coni 1,0900–1,0926, kot rezervo pa prodajo evra proti funtu, če bo britanska inflacija 16. 12. ostala visoka.\n\n---\n\nPripravljeno: **2026-12-09 ≈10:45 CET** · fundamental-analyst\nPodatki: `data/ohlc/2026-12-09/` (zajem 07:11 UTC; zadnje 1H sveče 07:00–09:00 UTC) · `obresti.json` (zajem 09:25 UTC; Treasury za **8. 12.**; EA vse ❓ – prazen odgovor) · MoF jgbcme.csv (WebFetch ≈10:30 CET, zadnji dan **8. 12.**) · ECB data-api (WebFetch 503 ≈10:35 CET) · rbnz.govt.nz (403) · novice `data/novice/2026-12-08.jsonl`, `2026-12-09.jsonl` + izvirniki (Investing.com/Reuters, FXStreet).\nIzhodišče: `reports/working/2026-12-08/FA-jutro.md`, `IA-jutro.md` (ne ponavljam).",
     "kratica": "FA",
     "agent": "fundamental-analyst",
     "opis": "Fundamentalni analitik",
-    "naslov": "FA – jutro, torek 8. 12. 2026 (senčni način)",
+    "naslov": "FA-jutro.md",
     "razdelek": "Povzetek za stran",
-    "povzetek": "- **JPY test 7. 12. je padel:** JGB 2Y 1,858 % (+0,6 bt proti 1,852 %; prag ≥ +3 bt, pod +1 bt = neuspeh) · USDJPY 1H 21:00 UTC zaprtje **160,36** (vmesno med 160,19 in 160,68). → JPY tedenski ostane **NEJASNO**, **K6 CHFJPY → ⏸️**.\n- **RBA (4,85 %, soglasno, »hold hold«)** ni bila ne jastrebja ne golobja; trg je po Commerzbanku že skoraj v celoti vračunal prvi rez do junija 2027. AUDUSD letno dno **0,65514**, nato odboj na 0,6578. AUD bias ostaja **BEARISH**; pogoj K5 (1) »golobje mirovanje« izpolnjen samo delno (ni jastrebjega presenečenja).\n- **Obresti ZDA:** SOFR blizu mirujejo, konec poti −2 do −2,5 bt (sep. 27 4,735 %, dec. 27 4,68 %) po anketi NY Fed (1-letna pričakovanja 3,5 % iz 3,9 %). Jun. 27 **4,72 %** ≥ 4,65 → dolarska zgodba velja.\n- **Nova napetost:** EUR včeraj najmočnejši (EURUSD +0,38 %, EURGBP +0,38 %, EURCHF +0,40 %) ob jastrebjih govorcih ECB; EA obresti za 7. 12. ❓ – ne vem, ali je to repricing ECB ali tok. EURUSD vrh 1,0891, 9 pipov pod cono K1.\n- **Kaj bi spremenilo pogled:** FOMC dot 2027 ≤ 4,125 % (USD ↓, K1 pade); EA 1Y terminska ≥ 3,30 % (EUR srednjeročni → NEVTRALNO); Brent pod 85 USD (CAD tedenski BULLISH pade).\n\n---",
-    "datoteka": "/forexai/_agenti/2026-12-08/FA-jutro.md"
+    "povzetek": "- **RBNZ +25 bp na 3,00 %** (pričakovano); nova pot OCR je višja in hitrejša kot septembra, **vrh 3,50 %** (Reuters, sekundarno – uradna tabela rbnz.govt.nz ni dostopna, 403). Silk: »projekcija, ne obljuba«; Conway: »ne močan cikel dvigov«. NZDUSD +0,6 % na 0,5447, nato vrnil pol (0,5419); AUDNZD skoraj ves premik vrnil. → NZD ostane **NEJASNO** (premik pričakovanj ni dokazan). Napoved R1 (dec. 2027 pod 3,75 %) je **začasno zadetek** (vrh 3,50 %), dokončno ob uradni tabeli.\n- **Jen 161,33:** JGB 2Y je 8. 12. **padel na 1,837 % (−2,1 bp)**, 10Y −5 bp (MoF) – trg BoJ ne vračunava hitreje; Ueda »nadaljujemo z dvigi« je ponovil znano, Kihara le ustno opozorilo. Slabitev jena = obrestna razlika + pred-FOMC, ne nova BoJ informacija. JPY ostane **NEJASNO** (asimetrija: posredovanje 162–164 po Citi).\n- **»Brent −3 % ponoči« je verjetno napaka vira, ne dogodek:** Brent (Yahoo) je v eni uri padel 90,52 → 88,48, WTI je v isti uri **zrasel** (82,05 → 82,37), novice govorijo o višji geopolitični premiji. Ne razlagam ga; CAD ni reagiral.\n- **ZDA:** US 2Y 8. 12. 4,83 % (+4 bp); SOFR jun. 27 **4,735 %** (≥ 4,65 – dolarska zgodba velja); trg vračunava ≈2 dodatna dviga do jun. 27 (MUFG, FedWatch jan. 68 % prek FXStreet). EA obresti ❓ (ECB podatkovni strežnik 503) → pogoj K1 ni preverljiv.\n…",
+    "datoteka": "/forexai/_agenti/2026-12-09/FA-jutro.md"
    },
    {
-    "po_domace": "Včeraj so v Ameriki spet padale tehnološke delnice (Nvidia, Tesla), a strah se ni razširil: obresti so ostale na mestu, kreditni trg je bil miren, ponoči pa so azijske borze in ameriške terminske pogodbe zrasle. Dolar je nekoliko popustil, ker so ga mnogi kupili že pred sredino odločitvijo ameriške centralne banke in zdaj del zaslužka pobirajo. Nafta je padla, ker Mednarodna agencija za energijo pričakuje presežek nafte, Iran pa govori o dogovoru, zato je kanadski dolar oslabel. Avstralska centralna banka je obresti pustila pri miru in ni nakazala novih dvigov, zato je avstralski dolar za kratek čas padel na enoletno dno. Kaj bi naredili: danes ne bi naredili nič, ker jutri zvečer odloča ameriška centralna banka in pred tem vsak vstop pomeni stavo na en sam dogodek.",
+    "po_domace": "Danes zvečer ameriška centralna banka skoraj zagotovo dvigne obresti. Trg to že ve, zato bo štelo samo, ali bo nakazala še več dvigov ali manj. Ponoči je najbolj padal japonski jen, čeprav so ameriške obresti malo padle in japonska vlada svari, da pozorno spremlja tečaj. Jen je že blizu ravni, pri kateri je Japonska julija posredovala na trgu, zato je nakup dolarja proti jenu zdaj nevaren. Novozelandska centralna banka je obresti dvignila in nakazala še nekaj dvigov, zato je novozelandski dolar poskočil, a je do jutra večino skoka izgubil. Kaj bi naredili: danes ne bi naredili nič, ker zvečer odloča ameriška centralna banka. Po odločitvi bi najprej pogledali, ali se ameriške obresti premaknejo in ali Tokio posreduje pri jenu.\n\n---\n\nPripravljeno: sreda 9. 12. 2026 ≈10:40 CET (`date` 10:26 CET) · cene `data/ohlc/2026-12-09/` (zajem 07:11 UTC; FX in zlato spot Twelve Data; Yahoo: ameriški indeksi, VIX, ETF-ji in donosi do zaprtja NY 8. 12., Azija, terminske, ZT/SR3 in DXY do ≈07:00 UTC; EU banke zadnja sveča 7. 12. = ❓ za 8. 12.) · `obresti.json` (Treasury za 8. 12.; EA krivulja ❓ – prazen odgovor) · novice `data/novice/2026-12-08/09.jsonl` do 10:06 CET + WebFetch (Reuters prek Investing.com, FXStreet) + WebSearch · CFTC COT: zadnji je za torek **1. 12.**, naslednji (stanje 8. 12.) v pet. 11. 12. 21:30 CET. Senat je objavil začasni proračunski zakon za preprečitev zaprtja 12. 12. (Investing 04:01), zato je tveganje zamika COT manjše. · SENČNI NAČIN\nIzhodišče: `reports/working/2026-12-08/SA-jutro.md`. Ponavljam samo novo.",
     "kratica": "SA",
     "agent": "sentiment-analyst",
     "opis": "Sentiment in tokovi",
-    "naslov": "SA – jutro, torek 8. 12. 2026",
+    "naslov": "SA – jutro, sreda 9. 12. 2026 (dan FOMC)",
     "razdelek": "Povzetek za stran",
-    "povzetek": "- **Režim: MEŠANO – sektorski umik iz AI delnic, ne sistemski risk-off.** Nasdaq 100 −1,6 %, Russell −1,7 %, VIX 23,3 (vrh 24,7), a 2Y in SOFR ±0, HY obveznice le −0,25 %, ponoči terminske +0,4/+0,8 %, Azija +0,6–1,1 %.\n- **Zatočišča niso delovala:** dolar −0,25 % (umik pred FOMC), jen le +0,2 %, frank najšibkejši (EURCHF +0,5 %), zlato −0,4 %. Edini »varni« premik so bile dolge obveznice (10Y −2 bt).\n- **Vračunano (SOFR, 07:00 UTC):** dec. 26 4,29 · mar. 27 4,575 · jun. 27 **4,72** (včeraj 4,725) · sep. 27 4,735 (−2) · dec. 27 4,68 (−2,5). Dvig jutri 96 % (CME prek CNBC). Pot za 2027 se rahlo niža; pogoj BIAS za dolar (≥ 4,65 %) velja.\n- **Pozicioniranje:** upravljavci premoženja neto dolgo dolarski indeks (+19,6 tis., CFTC 1. 12. prek CNBC) + dolgo zlato (+92,3 tis.) + rekordno kratek AUD = asimetrija FOMC navzdol za USD in zlato, navzgor za AUD.\n- **RBA:** mirovanje 4,85 %, »inflacija trdovratna«, a brezposelnost raste; AUDUSD dno 0,6551, nato 0,6578. Kratkoročni odziv, ⏸️ do FOMC.\n- **Kaj bi spremenilo sliko:** VIX nad 25 skupaj s padcem 2Y in širjenjem na kredit (HY) = pravi risk-off; Brent pod 85 = CAD izgubi oporo (AUDCAD O2).\n\n---",
-    "datoteka": "/forexai/_agenti/2026-12-08/SA-jutro.md"
+    "povzetek": "- **Režim: MEŠANO, pred dogodkom.** V torek se je tehnologija odbila (NDX +0,9 %, VIX 21,8), a male družbe in regionalne banke so padle na nova dna (Russell −0,3 %, KRE −0,1 %, dno 64,82). Ponoči je Azija padla (Nikkei −1,1 %, Hang Seng −0,8 %), ameriške terminske pogodbe so bile −0,4 do −0,8 % (FXStreet 08:45). Ameriške obveznice so pridobivale (SOFR jun. 27 4,76 → 4,735 %).\n- **Jen je bil najšibkejša valuta 8.–9. 12. proti vsem.** USDJPY je dosegel 161,33 (07:15 UTC), GBPJPY 210, AUDJPY ponoči +0,4 %. Ponoči je jen padal tudi, ko so ameriški donosi padali. Tega ni povzročila razlika obresti, ampak tokovi (hipoteza). Svarilo Kihare »z visoko stopnjo nujnosti« in Ueda »dvigovali bomo naprej« jena nista ustavila.\n- **Cona posredovanja je blizu:** julijsko skupno posredovanje Japonske in ZDA je bilo pri 163 (Reuters 9. 12.). Citi ga pričakuje pri 164 ali nižje, ne bi ga presenetilo že pri 162. Mesečni vrh je 161,47. Jastrebji FOMC lahko par potisne naravnost v cono, kjer odloča Tokio.\n- **RBNZ +25 bt na 3,00 %, vrh poti 3,50 % (višje od septembra):** NZDUSD je skočil na 0,5447 in se do 07:00 UTC vrnil na 0,5422. To je kratkoročni odziv, gneča kratkih na NZD (−58,8 tis., CFTC 1. 12.) pa popušča.\n- **Napad Hutijev na Rijad:** zlato +47 USD v 75 min (3.737 → 3.785), nato nazaj na 3.760, WTI se ni premaknil. Brez kanala dobave nafte je to šum.\n…",
+    "datoteka": "/forexai/_agenti/2026-12-09/SA-jutro.md"
    },
    {
-    "po_domace": "Evro je včeraj zrasel in se ustavil tik pod območjem, kjer bi ga po četrtku želeli prodajati (1,0900–1,0926); tja ni prišel. Številka 1,0891, ki jo vidiš kot včerajšnji vrh, je le kratek skok ob polnoči, ko je na trgu skoraj nihče ni – pravi vrh je 1,0879. Avstralski dolar je po odločitvi avstralske centralne banke še tretjič padel do istega dna proti kanadskemu dolarju in se spet odbil, zato tam zdaj ne prodajamo; boljše prodajno območje je višje (0,9428–0,9467), odloči pa kanadska centralna banka jutri ob 15:45. Zlato stoji sredi svojega razpona in čaka ameriško centralno banko. Kaj bi naredili: danes nič – samo opazujemo, ali evro pred sredo zvečer pride v 1,0900–1,0926; prodajo bi preverili šele v četrtek po ameriški inflaciji, če se tam cena ustavi.",
-    "kratica": "TA",
-    "agent": "technical-analyst",
-    "opis": "Tehnični analitik",
-    "naslov": "TA – jutro, torek 8. 12. 2026",
-    "razdelek": "Povzetek za stran",
-    "povzetek": "- **EURUSD (👀):** razpon 1,0856–1,0879 od včeraj dopoldne; likvidni vrh 1,08794, rep 1,08912 ob menjavi dneva (23:00 CET) ne šteje. Prodajna cona 1,0900–1,0926 nedotaknjena in velja; vstop šele po FOMC/CPI.\n- **Pred FOMC:** dotik cone ni vstop in je ne pokvari; 4H zaprtje nad 1,0935 pred sredo jo razveljavi (ostane rezerva 1,0935–1,0990). Projekcijo ovrže D1 nad 1,1010 – tehnično, ne bias.\n- **AUDCAD (💡):** tretji test dna 0,9343–0,9358 (dno po RBA 0,93454), plitva cona 0,9380–0,9396 je 7. 12. dvakrat preizkušena (0,93939) → prednost ima 0,9428–0,9467 po BoC (sre 15:45 CET).\n- **CHFJPY (⏸️):** 187,97 (1H 07:00 UTC) – prvi cilj 188,04 presežen na zaprtjih, poganja ga šibek frank.\n- **Zlato (⏸️):** 3.779, 57 % razpona 3.631–3.892; podpora 3.747–3.753 je zdržala, odpor 3.795–3.799 / 3.823,6.\n- **Senca A:** #3 EURUSD in #5 CHFJPY nista aktivirana (ne štejeta), #4 AUDCAD čaka (najvišje v veljavnosti 0,93828, limit 0,9388).\n\n---",
-    "datoteka": "/forexai/_agenti/2026-12-08/TA-jutro.md"
-   },
-   {
-    "po_domace": "Evro je včeraj zrasel in je zdaj le devet pipov pod mestom, kjer ga nameravamo prodajati, a šele po četrtku. To je najnevarnejši trenutek tedna: cena »vabi« dan pred odločitvijo ameriške centralne banke, ki jo prvič vodi novi predsednik, zato nihče ne ve, kako bo zvenel. Pri jenu smo imeli prav, vendar iz napačnega razloga: padel je dolar, jen pa se ni okrepil. Zadetek zato ni dokaz, da je zgodba pravilna. Kaj bi naredili: danes nič, samo vaja »kdo se je v resnici premaknil« ob 16:00.",
-    "kratica": "RC",
-    "agent": "risk-trading-coach",
-    "opis": "Trener",
-    "naslov": "RC – jutro, torek 8. 12. 2026 (senčni način)",
-    "razdelek": "Povzetek za stran",
-    "povzetek": "- **Do četrtka ni vstopov.** Dotik cone evra pred sredo 20:00 zapišemo kot »cona dosežena prezgodaj«, ne kot vstop.\n- **Skupna nevarnost:** golobji Fed bi hkrati dvignil evro skozi cono in sprožil odboj avstralskega dolarja (rekordne kratke pozicije), zato sta obe ideji ena stava na ton Feda.\n- **Nafta ne deluje enako za obe ideji:** padec škodi ideji avstralski proti kanadskemu, pri evru proti dolarju pa vleče v obe smeri.\n- **Petek ni »običajen« petek:** to je prvi dovoljeni dan za evro, hkrati pa rok financiranja ameriške vlade, pred vikendom.\n- **Past dneva:** zadetek iz napačnega razloga utrdi zaupanje v zgodbo, ki je trg ni potrdil.\n\n---",
-    "datoteka": "/forexai/_agenti/2026-12-08/RC-jutro.md"
-   },
-   {
-    "po_domace": "Včeraj ni oslabel dolar, ampak se je okrepil evro: proti funtu, avstralskemu dolarju in franku je zrasel enako kot proti dolarju, dolar pa je proti funtu in avstralskemu dolarju ostal na mestu. To je pomembno, ker naša glavna ideja stavi prav na šibek evro, in prav evro je bil včeraj najmočnejši. Ideja ostaja na čakanju, a z manj zaupanja, dokler ne vidimo, ali so se evropske obresti premaknile. Evro je zdaj približno 20 pipov pod območjem, kjer bi ga prodajali, ne 9 pipov. Kaj bi naredili: danes nič; po sredini odločitvi ameriške centralne banke in četrtkovi inflaciji preverimo, ali je evro še vedno šibkejši od dolarja.",
-    "kratica": "IA",
-    "agent": "independent-analyst",
-    "opis": "Neodvisni analitik",
-    "naslov": "IA-jutro.md",
-    "razdelek": "Povzetek za stran",
-    "povzetek": "- **Moč 7. 12. je bila evrska, ne dolarska.** EUR +0,37 do +0,48 % proti USD, GBP, CHF in AUD; GBPUSD +0,02 %, AUDUSD −0,01 %, USDCAD +0,30 %. »Padec dolarja ob višjem VIX« je posledica 58-odstotne teže evra v DXY. Izčrpanosti dolarske zgodbe ne dokazuje.\n- **Jen se je 7. 12. okrepil proti vsem razen evru** (GBPJPY −0,20 %, AUDJPY −0,22 %, CADJPY −0,52 %). Moj včerajšnji zapis »jen se ni okrepil« (prebran samo iz EURJPY) je bil napačen. J1 je še vedno zadetek iz drugega razloga, ker JGB 2Y nista premaknila, a zdaj je razlog zmeren beg v varnost in ne »samo dolar«.\n- **K1 velja, a z nižjim zaupanjem (NIZKA).** Noga, ki ji teza pripisuje šibkost (EUR), je bila najmočnejša valuta dneva. Ali so se premaknile obresti EA, še ne vemo (EA krivulja je s 4. 12.).\n- **»K1 in K5 sta ena stava« številčno ne drži:** korelacija dnevnih donosov EURUSD–AUDCAD je −0,00 (60 dni) in 0,08 (120 dni). Skupno tveganje je samo hipotetični odboj AUD ob golobjem Fedu.\n- **Popravi v poročilu:** »9 pipov pod cono« → **21 pipov** (likvidni vrh 1,08794). Nedoslednost »vstop ne pred četrtkom 14:45« (TA) proti »ne pred 11. 12.« (ACTIVE).\n\n| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| K1 EURUSD ↓ 👀 | PODPIRAM Z ZADRŽKI | EUR je bil 7. 12. najmočnejša valuta (+0,35 % proti košarici), merila obresti EA ni. Zaupanje NIZKA. Do meritve ECB krivulje za 7.–8. 12. ne višje. |\n…",
-    "datoteka": "/forexai/_agenti/2026-12-08/IA-jutro.md"
-   },
-   {
-    "po_domace": "Napovedali smo dve stvari za ponedeljek: da bo dolar proti jenu zvečer nižje kot v petek in da bo ameriški tehnološki indeks Nasdaq zaprl pod petkovo ceno. Obe sta se uresničili. Pri jenu pa smo imeli prav iz napačnega razloga. Pričakovali smo, da se bo okrepil jen zaradi novic o japonski centralni banki. Jen se ni okrepil, saj je proti evru celo oslabel. Oslabel je dolar proti vsem valutam. Nauk je, da zadetek še ne pomeni, da je zgodba pravilna. Vedno preverimo, katera od obeh valut se je v resnici premaknila.",
+    "po_domace": "Avstralski dolar se v prvem tednu decembra ni odbil navzgor, kot je ekipa ugibala. Ostal je v ozkem pasu nekoliko nižje, zato ta napoved ni uspela. Trg je ves teden pričakoval, da bo ameriška centralna banka obresti držala visoko, kar je ekipa pravilno predvidela. Novozelandska centralna banka je dvignila obresti in napovedala še enega ali dva dviga. Ekipa je napovedala, da njena pot ostane pod določeno mejo, kar se je zgodilo, a zato, ker je bila meja visoko, ne zato, ker bi bila banka mehka. Skupaj je ekipa po 22 ocenjenih napovedih še vedno približno enako dobra kot preprosto ugibanje »nič se ne spremeni«.",
     "kratica": "IA",
     "agent": "independent-analyst",
     "opis": "Neodvisni analitik",
     "naslov": "IA-ocene.md",
     "razdelek": "Povzetek za stran",
-    "povzetek": "- Ocenjeni napovedi: J1 (USDJPY pod 160,68 ob 7. 12. 22:00 CET) = 1 in N4 (Nasdaq 100 pod 26.895 v ponedeljek) = 1.\n- Brier teh dveh: sistem 0,152, naivna osnova 0,292. Skupaj z ocenami do 5. 12. (n = 19, približno) je sistem 0,216, naivna osnova 0,214, torej sta izenačena.\n- J1: smer drži, mehanizem ne. EURJPY je bil +0,18 %, padec je prišel od šibkega dolarja (DXY −0,28 %), ne od jena.\n- N4: vrzel ob odprtju −1,2 %, zaprtje −1,64 %. To se sklada z razlogom »novica še ni v ceni«, vzrok pa ni preverjen.\n- Kaj bi spremenilo oceno: nič, ker sta oba izida mehanska (Twelve Data in Yahoo zaprtji).\n| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| — ocene napovedi | — | — |",
-    "datoteka": "/forexai/_agenti/2026-12-08/IA-ocene.md"
+    "povzetek": "Ocenjene so 3 napovedi s potečenim horizontom. Integriteta: SHA-1 vseh treh izvornih datotek se ujema z `_ZAKLEPI.txt`.\n- AUDUSD odboj na 0,6670 (P-05): **0**. Vrh 0,66618, 8 pipov pod pragom. Ni bilo niti zaprtja pod 0,6560.\n- Terminska SOFR jun. 2027 ≥ 4,55 % (V2-02): **1**. Zaprtje 8. 12. je bilo 4,760 %.\n- RBNZ pot OCR za Q4 2027 < 3,75 % (R1): **1**. Pot 3,42 %, vir Westpac, ker je rbnz.govt.nz vrnil 403. Napoved je zadela, njen razlog (golobja RBNZ) pa ne drži, saj je bil MPS jastrebji.\nBrier za te 3: sistem 0,176 / naivna 0,167. Kumulativno (n = 22): sistem 0,210 / naivna 0,207. Sistem še vedno ne premaga naivne osnove.\nKaj bi spremenilo pogled: FOMC danes zvečer (N1, FA-02, SA-06) odloči naslednji sklop.\n\n| Ideja | Ocena IA | Končni ugovor |\n|---|---|---|\n| P-05 AUDUSD odboj | 0 | Tretji neuspeli »odboj iz gneče kratkih« (P-01, V2-06, P-05). Tudi p0 0,50 je bil previsok, Brown da ≈0,45. |\n| V2-02 SOFR M27 | 1 | Zadetek, a p (0,65) < p0 (0,70). Sistem je spet podcenil status quo. |\n| R1 RBNZ | 1 | Zadetek iz tujega razloga: pot se je dvignila za 27 bt. p0 je bil vzet iz trga, za projekcijo CB pa bi moral biti iz zadnje projekcije (≈0,85+). |",
+    "datoteka": "/forexai/_agenti/2026-12-09/IA-ocene.md"
    }
   ],
   "ocene_neodvisnega": [
    {
-    "ideja": "K1 EURUSD ↓ 👀",
-    "ocena": "PODPIRAM Z ZADRŽKI",
-    "ugovor": "EUR je bil 7. 12. najmočnejša valuta (+0,35 % proti košarici), merila obresti EA ni. Zaupanje NIZKA. Do meritve ECB krivulje za 7.–8. 12. ne višje."
+    "ideja": "P-05 AUDUSD odboj",
+    "ocena": "0",
+    "ugovor": "Tretji neuspeli »odboj iz gneče kratkih« (P-01, V2-06, P-05). Tudi p0 0,50 je bil previsok, Brown da ≈0,45."
    },
    {
-    "ideja": "K5 AUDCAD ↓ 💡",
-    "ocena": "PODPIRAM Z ZADRŽKI",
-    "ugovor": "Pogoj RBA ni izpolnjen (RBA ni bila golobja), opora CAD (nafta) slabi, cena je četrtič na istem dnu. Ostane 💡, Dejanu ne kot ideja."
+    "ideja": "V2-02 SOFR M27",
+    "ocena": "1",
+    "ugovor": "Zadetek, a p (0,65) < p0 (0,70). Sistem je spet podcenil status quo."
    },
    {
-    "ideja": "K6 CHFJPY → ⏸️",
-    "ocena": "PODPIRAM",
-    "ugovor": "Test je bil vnaprej zapisan in je padel (JGB 2Y +0,6 bt < +1). Padec para nosi frank."
-   },
-   {
-    "ideja": "Intraday (London, NY)",
-    "ocena": "PODPIRAM (brez ideje)",
-    "ugovor": "Dan pred FOMC, razpon 1,0856–1,0880."
-   },
-   {
-    "ideja": "Bias brez spremembe vrednosti",
-    "ocena": "PODPIRAM Z ZADRŽKI",
-    "ugovor": "Stolpec Sentiment EUR »BEARISH (kratki se zapirajo)« je sam s seboj v nasprotju. Predlagam EUR sentiment → NEVTRALNO, vrednosti dnevnega biasa ne spreminjam."
-   },
-   {
-    "ideja": "— ocene napovedi",
-    "ocena": "—",
-    "ugovor": "—"
+    "ideja": "R1 RBNZ",
+    "ocena": "1",
+    "ugovor": "Zadetek iz tujega razloga: pot se je dvignila za 27 bt. p0 je bil vzet iz trga, za projekcijo CB pa bi moral biti iz zadnje projekcije (≈0,85+)."
    }
   ]
  },
@@ -1908,7 +1875,7 @@
    "modul": "E – Valute in forex fundamenti",
    "datoteka": "/forexai/_lekcije/46-varne-valute-jpy-chf-usd.md",
    "kviz": true,
-   "danes_na_trgu": false
+   "danes_na_trgu": true
   },
   {
    "n": 47,
@@ -2038,8 +2005,41 @@
   }
  ],
  "obresti": {
-  "zajeto_utc": "2026-12-08T13:57:39Z",
-  "vrstice": []
+  "zajeto_utc": "2026-12-09T09:25:32Z",
+  "vrstice": [
+   {
+    "id": "us2y",
+    "opis": "US 2Y nominalni donos",
+    "vrednost": 4.83,
+    "datum": "2026-12-08",
+    "sprem_5d_bp": -1.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y",
+    "opis": "US 10Y nominalni donos",
+    "vrednost": 5.01,
+    "datum": "2026-12-08",
+    "sprem_5d_bp": -5.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y_real",
+    "opis": "US 10Y REALNI donos (TIPS)",
+    "vrednost": 2.88,
+    "datum": "2026-12-08",
+    "sprem_5d_bp": 0.0,
+    "kakovost": "IZMERJENO"
+   },
+   {
+    "id": "us10y_bei",
+    "opis": "US 10Y inflacijska pričakovanja (breakeven)",
+    "vrednost": 2.13,
+    "datum": "2026-12-08",
+    "sprem_5d_bp": -5.0,
+    "kakovost": "IZMERJENO"
+   }
+  ]
  },
  "koledar": [
   {
@@ -2447,6 +2447,16 @@
    "country": "NZD",
    "date": "2026-12-09",
    "time": "03:00",
+   "impact": "High",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
+   "title": "BoJ Governor Ueda speech",
+   "country": "JPY",
+   "date": "2026-12-09",
+   "time": "07:20",
    "impact": "High",
    "estimate": null,
    "previous": null,
@@ -5234,116 +5244,36 @@
  },
  "novice_pomembne": [
   {
-   "cas_slo": "2026-12-08 11:30",
-   "vir": "google_cb",
-   "naslov": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmhXM0tQMVNfbXpuWW9JQnMzR3JISS01bEVNM19qaUJuQTZxSVRKcVU1c0JiQnZFTnNpNTBmSU5SOE1BLTVhdnNtR3hPT0o3NUJUVEtIM1lKYkJnZmtRQUFWdzZBRmdOV2Z1MmFaV2g2akRuMHVuY0U0Rk5TbnpBdV81YWF6ajFyQnZlckx6NGNVTUY0R0Y4LWJzYzNpMVpnLW9EN1pINEg2MlNMWEtHVHh2OXVhRkM4V05ENVVlcw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 11:18",
-   "vir": "fxstreet",
-   "naslov": "New Zealand Dollar: Cautious RBNZ hike may weigh on Kiwi - ING",
-   "link": "https://www.fxstreet.com/news/new-zealand-dollar-cautious-rbnz-hike-may-weigh-on-kiwi-ing-202612081018",
-   "valute": [
-    "EUR",
-    "NZD",
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 11:00",
-   "vir": "google_cb",
-   "naslov": "Fed Expected To Hike Interest Rates Despite Trump’s Latest Call for a ‘Giant’ Cut - Realtor.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUVvUTdCc0VpVWxBeUktNG1VSktJNnNwMExWdjlHRTh6S25iSWNBdVdIdHdTUzI4RTdjeXJfVWwxUk9MZlZ3NzVKZldsc2pIajdIWFpRbG1iZlVRdFIwLVNDeUhZZDFPUEFzQ2hna1NEOS1RNkVrU2xCdFM5c0RxRm1sUmo4V2hxeGRHaTE1RERuVTNxS1UwV3pXOU9yUEhBTUE?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 10:57",
-   "vir": "google_cb",
-   "naslov": "Inflation Expectations Defy Fed’s Concerns - Real Investment Advice",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnRsTGI0Z3RvZE85eGI1M0V1RFBRNzlPLWotS1A4Y1huQ2VCTUd5OFkyQXZtaU4zMDNmdllLamw2aTdncmJNRGR4UXVYYkxEcVg4MDRnSUFndmUwdVBIQ2lHMXNUUkduMS12a0VydHM3WXBQT2dtMWhxX0xkLXRmQ3lSTlhRMlcwb0d6OXpVbFdoSlBV?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 10:55",
-   "vir": "google_cb",
-   "naslov": "ECB Chief Economist Lane: A December Rate Hike Would Still Be Moderate; Intervention Only if French Bond Panic Erupts - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fN05Qb0F6WWhQYncta2FzZXdLR2d6Ylh6TTVuSEFuS3VfRHFKRVdPOVQ1Z2QtYXllVVZqdWlFVXFhNHVKVnIzcnh1YWpVWnRucGZjZkFPN1dfaHd5bWxzQzd6VGtxeEo2aENpUGYxZWJfcUhzemc?oc=5",
-   "valute": [
-    "EUR",
-    "JPY"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 10:46",
-   "vir": "google_cb",
-   "naslov": "Fed expected to raise rates while Trump insists on lowering them - EL PAÍS English",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcVdzVTdJdHZ5V2J1RUNrZHFsRzZIMmdSaDkweEF4N1RUWTBsdjQxVEY3bWxZS21VSkpTTGZsZ3BkTWxnRDFGNjhLclBncDZGQlRuRTR4dUE5Wjgxel9OOVVkZURyMHJHRnJpSTZ5MDhDTzNPeFQzNHJRUkZGUE4wMlpyVnRPR2U5UUcyNHBMQWlhNDNybG1IUzRWa29uVDJqdmQzWVJsc25tMC1qV25GOUg4b1dnUnpna2JvZ1MyTWxsanp3ZHdv0gHbAUFVX3lxTFB1dFZkRGVydUJQSGt4WnItMXg1a1pweGZHaWMtcGdIcDROV2pFN2w0ZzRjeVhDSDFpMGR4WHJESng1SkxfbFh6eUxhVFZVMFF2OEx3QmhmbTY3aFlmNFZIRGp5WUx5MFhsanVHNEV4UjRPQlp0ZTdiNlduZERhcTNEZjlLeWFMaGdnWmFwLVowS283TW1zZjd3M05TLTFQU1Z3czFqdFQxMnpINVN0NEoxZkJ5WTZRZ3pWUDJMc0pyQXlNaGhpTjF2Y3ZZLTRfejRQS2pvYlVxT1pNRQ?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 10:08",
-   "vir": "fxstreet",
-   "naslov": "Euro: Consumption supports growth as wage pressures remain stable - Danske Bank",
-   "link": "https://www.fxstreet.com/news/euro-consumption-supports-growth-as-wage-pressures-remain-stable-danske-bank-202612080908",
-   "valute": [
-    "EUR",
-    "USD"
-   ],
-   "teme": [
-    "rast",
-    "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 10:02",
+   "cas_slo": "2026-12-09 10:24",
    "vir": "investing_ekonomija",
-   "naslov": "Nvidia filing uncertainty, Fed decision and oil prices - What’s moving markets",
-   "link": "https://www.investing.com/news/economy-news/nvidia-filing-uncertainty-fed-decision-and-oil-prices--whats-moving-markets-5072833",
+   "naslov": "Dollar holds firm ahead of expected Fed hike, rate outlook takes centre stage",
+   "link": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190",
    "valute": [
     "USD"
    ],
    "teme": [
-    "inflacija",
-    "energija",
-    "podjetja"
+    "obresti"
    ]
   },
   {
-   "cas_slo": "2026-12-08 09:57",
+   "cas_slo": "2026-12-09 10:24",
+   "vir": "google_cb",
+   "naslov": "Trump Sends Message To Fed Ahead Of Interest Rate Decision - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkx6S2IzbVN4eUZVLXl4N2w4MXROdEItOEZ5OUtZcm5UMnlfQWFoM05yeUdxclUxUlA4YXZBcWp3TDVYdFdEdWItdFFMaHduUHRmcEZ2RE5id013U3ZGbUpta0hlUkJiY1FsVzRqYkFmazRPSUh0Sy02bFREcFJ2QXc2eEUtN0owaEZSM0twTHlQblktcVB3?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 10:23",
    "vir": "fxstreet",
-   "naslov": "Swiss Franc languishes near 20-month lows hammered by monetary policy divergence",
-   "link": "https://www.fxstreet.com/news/swiss-franc-languishes-near-20-month-lows-hammered-by-monetary-policy-divergence-202612080857",
+   "naslov": "Canadian Dollar: Downside risks against US Dollar ahead of BoC - MUFG",
+   "link": "https://www.fxstreet.com/news/canadian-dollar-downside-risks-against-us-dollar-ahead-of-boc-mufg-202612090923",
    "valute": [
-    "CHF",
+    "CAD",
     "USD"
    ],
    "teme": [
@@ -5351,390 +5281,156 @@
    ]
   },
   {
-   "cas_slo": "2026-12-08 09:56",
+   "cas_slo": "2026-12-09 10:06",
    "vir": "google_cb",
-   "naslov": "Gold traders seem noncommitted below $3,800 ahead of Wednesday's Fed rate decision - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc19HVDdJR3g5UG5qbWc0OXVYLTlSbGpMSFRENWZVWUFTNjV3Q01aNXBobGJ4bWROdzgwZkdDWFZzNXB3T0VKMkd1M1ZpOVdqYmEwLUtVYk1DMXI1eHJwNmlsdm9YOVktWjBmY3AwMlBqUldqdFpNUEVzbzB4MDZMVWttcm5Ib1dneGJWUnZlTFhBZkVjOTFHcVlwYUdVSkYwNFptVUtWQmdTakJ4RzNyWWpSbjFLQmxvSkNxVzVaYkkyVkk?oc=5",
+   "naslov": "Trump Blames The Fed For A \"Dead\" Housing Market And Demands A \"Giant\" Rate Cut, Before His Own Fed Chair Kevin Warsh Is Expected To Raise Rates - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdzRLRjdzVEVWTjdUcVFNN0R0U2lFenFzVXBEWV9uVmJyMC1zbUx1dS1HYXc4cUQxbXF2a2dXU01IeFJ1aXRMT0ZtWm9oRWxqNjA2ekVlcWFYVzdBV2swVHluLXZqZHU2TWJfRWFQUjhodEcyYVZ4RE52WlBwQld2TlkxQ2NEWW5CdDl2Q2lTZk5kMFB6azA3WVptX0Y2Z2pmdFdxYVZ1R2FTZE9DcWt2aHY4bzRnRUgxQmRpRDl3eDBpdDZSMjVuRmJjZ3RPR0d0aDhnZnJxU3R5bENrbDRCLVFwZzdBbjVJa1hKZHEzOTlfb2tEY0NSZDdDaXJfQnZjLU9PUy1GMm0wTzl4NVY1cA?oc=5",
    "valute": [
-    "USD",
-    "XAU"
+    "USD"
    ],
    "teme": [
     "obresti"
    ]
   },
   {
-   "cas_slo": "2026-12-08 09:41",
+   "cas_slo": "2026-12-09 09:56",
    "vir": "google_cb",
-   "naslov": "Fed Hike Selloff Speeds Chinese Gold Buying as Low-Cost Miners Keep Margin - Crux Investor",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWw4ZmRBLVNmaDBvUmF3OXBsTXhkeldFZW1sMlVPem1TbHgxWFlDSUNwb0R5R0dSN2RZdUxLdERWMWp1Ul9YX002VUw0TG1mRTJaSU1QNzhwR0tscVZoWVBLbktLRHdsY2pDTy05RUlQRHMyU3JlenJNWkkyTTFZeG9ISGZLQ19MbzZFYkJuMjJHXzVaVTlKdVFtLVdTOHpabWZtY3dyRlRwckE3VkE?oc=5",
+   "naslov": "Trump aide emailed Fed governors urging rate cuts ahead of decision: Report - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVhLZ2U4ZlFZVkdkcG1mU21ITmlQMkxyWHl5ZnJqWEgxTHpUSVhremRYQ3NZUk5YRjVzZFd1RG5MU2swVVFRU0RSV1hxZTNCX3U5bjVuTGFpM253LVNOVkJPb2VyTUpfM3Vkai1jU21FWUNVSkJuYVBHSlhNRl9vV0ZabVo0U21GWHRwejlPNGotcnN0dnMwdW1lTzJ2RmJHV2dLQnRqNTk3NHE0dzhZOXJ3VnBNUQ?oc=5",
    "valute": [
-    "USD",
-    "XAU"
+    "USD"
    ],
    "teme": [
     "obresti"
    ]
   },
   {
-   "cas_slo": "2026-12-08 09:40",
-   "vir": "google_cb",
-   "naslov": "Gold steady ahead of Fed rate call, US inflation data - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 09:37",
-   "vir": "google_cb",
-   "naslov": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGZJTmVad0xmd2tIeHFOVGs1cjRVTzd5RnJsZHU0TWNZUG43cG5hMW43R1NYNWROQ2pJUTliQWFoZ3JIOEZDRExNb2M0NFlObW5yWjhnUmozYVRrc3U2dmctTE5ydEhQd2s1LVZLcmlMNWtjUENCdUxabWxnR2lNZGo5YkRKZmhJVEUwMEoyV184Z2xNZWYtQklCQVV0SkU0b21xZkN1Y2ZtRVQ3bFNHUGpDcEoxaHVZWUJ5V295OA?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 09:16",
-   "vir": "google_cb",
-   "naslov": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3B3XzZCaVdfZEdtcDVEZXNNRzE5Q29mLVFwc1o4NW90Zl94M3RvLUlkUnBvcXkxcWljZXNidlFRWGRMSURDaFZoSTBMeVdyQ3V3VVFGS0ZiVVhtUUpoRmZMOXAwRkppSWlpQ1kxZDVVWmRlQlo4VVdjd1lRSVpoYzlWWWltc3hlYmlzTG5MbENKcUlJMmJuRg?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 09:11",
+   "cas_slo": "2026-12-09 09:51",
    "vir": "fxstreet",
-   "naslov": "Australian Dollar: Rate cut repricing could offer support - Commerzbank",
-   "link": "https://www.fxstreet.com/news/australian-dollar-rate-cut-repricing-could-offer-support-commerzbank-202612080811",
-   "valute": [
-    "AUD",
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "inflacija",
-    "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 09:03",
-   "vir": "google_cb",
-   "naslov": "Indian Rupee Gains On Lower Oil Prices, Fed Policy Awaited - InsuranceNewsNet",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3Mwdkc2TkwtWGlVS3NBOV9vS3I2R2YxaTJZMUM1Umw2NGgxREZlN3NOV0xsUVp6NzBYR0hWOTlqRHpaQVNKUFN5cDdTX2F0NlRvb3JCbG1nZzNJOUhTXy12cGRtRTRSN2M0T0IxYk5FaV9Jd1JiMV9RdjZ4NUp2amNPUmFsMFE4SFhoX3JRa3Q1RWtrZVVLV3ZRaw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "inflacija",
-    "energija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:55",
-   "vir": "google_cb",
-   "naslov": "ECB Hike This Month Would Be Proportionate Response, Lane Says - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFZkYjBIdlBYNV9qc21tcUpxdXFuZnA5SWRJU01MVHNfd2FYc1h2OWhhTVdUR08tTW9JTXZuX2hsRFNsVnBhTkRUVlR1MjhYY21nc2xoMjJoZWw4eGp1c29KSHdHZ2t0TV9MejNJNW9ZNjRoQlJRekNHU3V4di1XdGUyMlhlNUtVOF9kcmUwQlU3UTlmVUFqakZxN3NNeTNrMzNNdXBSbFFwMWxIV3B1UzR3?oc=5",
-   "valute": [
-    "EUR"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:51",
-   "vir": "google_cb",
-   "naslov": "United States Dollar Index trades steadily near 104.50 as anticipated Fed rate hike approaches - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU2hsRXB2Y0gxbkl0WHFlOW5mSmlhcU1wQld0cHE1Q1RLNTBXS0xSVWcwSGVJWGVsemFRakRqLU5CVlhrRlhEYXoyRDI1WkZWUEtzS1FOTjRmOXBjOWl6bXQwZHBOTl9LSUtXRWdsNFE4NTZfUEpjTDVVa0hwY0JjZWVqMFQ1TnI3MnBGMGZHMEJRVFZzeF9YWjliWlNaZkMxR0J2cVZjSFZsTnE2TUpVSTVocVdBVzlqQ01jdVc3MmpSZ3NrVXhvVk15MGk4TFVrVHRBeE1GSUdCYWlDdXdTemRWWjhkZw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:44",
-   "vir": "google_cb",
-   "naslov": "Gold prices steady as US Fed begins final policy meeting of 2026 - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdnNGeFpOM3dyV0xXU2pVcmk4VFJXRG1FeU9BRzlPS0xFX0FKb08zNmNWT2ZBMzNVS2R2NkxIdzlMbW02TDJiTDFObnZ6TXpLbWZObkcxanFyQWsxM1cxRkdBaXNDYWtoRzNRYnJBZDJkMGdYSmdUQWM2Q1FEcVN6d0ZTQmpDTjdVTFNLb2FuODRCckFXTHZGV0RSR3J3UlFRRjRF?oc=5",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:40",
-   "vir": "fxstreet",
-   "naslov": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike",
-   "link": "https://www.fxstreet.com/news/united-states-dollar-index-holds-steady-near-10450-ahead-of-expected-fed-rate-hike-202612080740",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:36",
-   "vir": "google_cb",
-   "naslov": "What time is the Fed announcement on December 9? 2 p.m. ET, and a hike, not a cut, is expected - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjJMYUtNVGl4cFoxRHZDOUhGbVFyUUpvRjBoTjdUX2Z6alhCYnRQeGEwb29kUExnSFNrTnFOdmdWM3p5M09FcWtGT1hyUFdoRW41MUVKSk4wdzhuV1IyNWpBaEtOQVpKYjk1cWxzZHJDc1Z0VVJoeGhUczNtXzl3c0piLVM5ZTdfN0JXQ1g2U0o1bTRmYjMwSXY2RHZFd3puODlyVlFPN1Jzejkwajg5ZHB2ZkZLRzQ?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:32",
-   "vir": "google_cb",
-   "naslov": "FOMC Meeting Today: FED Expected to Raise Interest Rates by 25 BPS - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0RueDVrTDQteTJEY05MWXY5dEtOZ3BnSWpIZmdHVDVlUXgwd2ZaajBRRG0ybVJHUkdNejItVmU3cFNWRVNoRWZjQjZpNHZKRGFYQ1BwSGNkNE1UREdjblRieDQxYURRc3dvSTB0cko4bnNzTkdTNUEybFJkYU1KQlEwa05zcnZNQUN3T0J4bEg5dlVSSHhSMdIBngFBVV95cUxOMk9Dc0lyVnRGVWlfZFZBeDJzWVA0UjJJWEJlcmttVWxjYTlrVnFLdkNyMlJsNnNBdGdCbno3dExtdGlxOHBldEZuNC0zWl9VMURZS2Njb3pmQjAxbTJkX29Ma0sxSEM2Si1sQnc0aGZMakpSRnNhYnkxc3Y5bmZCRUxEaktuUm1vcEJVc0N6UUx4MUNvSHNGQk5DQnhuUQ?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:27",
-   "vir": "fxstreet",
-   "naslov": "Gold: Recovery toward $5,000 expected in late 2027 - TD Securities",
-   "link": "https://www.fxstreet.com/news/gold-recovery-toward-5-000-expected-in-late-2027-td-securities-202612080727",
-   "valute": [
-    "USD",
-    "XAU"
-   ],
-   "teme": [
-    "obresti",
-    "inflacija",
-    "rast",
-    "energija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:09",
-   "vir": "google_cb",
-   "naslov": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 08:07",
-   "vir": "google_cb",
-   "naslov": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - LancasterOnline",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaE5wZ3AzeWd2REVVNWdJYlVoNHVWVmhrN0pYTGRmLVgzUWd5TWgwd3NqVTdoZDJOX0tXWlkxaVhJeWZpYTh1UGE1UVBEc3R6bk1vVTBXWGJYZDZ5OWVGa0VBNGhyZVlKTHo1d2lwWHMtUmoxblcxY0pqUHI0T3N4ajBBT1ZnbUxtVjVsWHlrS004LXR6UmZyTUI4R094RFAyb3pyRnZQa1lKS1Z3S016QnVJUl9odmFkQnFBUkQtQldHdGZMTFNuSHBRS1ktSmNJZ2FONkJJUTQwcUpXd2hnM0daUjBNTGlHOVhnUGplY3NsWFZHb09rTGlZd0o2YUJwWWxlYXBkLTJfdEtKLVE?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 07:55",
-   "vir": "fxstreet",
-   "naslov": "Swiss Franc: Evidence of SNB intervention remains inconclusive - Commerzbank",
-   "link": "https://www.fxstreet.com/news/swiss-franc-evidence-of-snb-intervention-remains-inconclusive-commerzbank-202612080655",
-   "valute": [
-    "CHF",
-    "EUR",
-    "JPY"
-   ],
-   "teme": [
-    "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 07:48",
-   "vir": "fxstreet",
-   "naslov": "New Zealand Dollar strengthens above 0.5400 as traders brace for RBNZ, Fed rate decisions",
-   "link": "https://www.fxstreet.com/news/new-zealand-dollar-strengthens-above-05400-as-traders-brace-for-rbnz-fed-rate-decisions-202612080648",
+   "naslov": "New Zealand Dollar: Policy support underpins outlook – Standard Chartered",
+   "link": "https://www.fxstreet.com/news/new-zealand-dollar-policy-support-underpins-outlook-standard-chartered-202612090851",
    "valute": [
     "NZD",
     "USD"
    ],
    "teme": [
     "obresti",
-    "trg_dela"
+    "banke_kredit"
    ]
   },
   {
-   "cas_slo": "2026-12-08 07:33",
+   "cas_slo": "2026-12-09 09:46",
    "vir": "google_cb",
-   "naslov": "Fed December Decision: David Rosenberg Warns Rate Hike Would Come Amid Weakest Job Growth In 30 Years, While James Thorne Backs Trump’s Call For A Cut - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPOHFIZ2N1TklCNEhscENXamdqRlRhTWtfN2hLc3FxVjRHNFVKNlR5aEUxay15XzN1YmVjR19vZXZPSXpESS1zSEp5YW5TcG80MGRWeTVXbmdFZjZYc3MzbVA4WGNwN0xlZlk3NDRSRTRyWURoZGFyek00S3NDdFJxUkZXTGxkWEFSMjc1YVpBRFlTQ2t0VzBucm5nNTBEUng3NUsycFdhYk9WdFdFLVgxbTFOSjFSVXRHR0NyX3hISTlOb0ZJc3dhODVDT245WmZaek9vX3gxd2s1SHhmUVVrRnRudEZhSWh1NlVKYks5dktjbTRfbTNMVkhPZXlQZXZsYlV5cFB1aTdCOTlaSlNpR2xTekI2bjlUejZ2d2ROV244a3VRU3A0b1Bpcm9sMFJRMDRz?oc=5",
+   "naslov": "Dow Jones futures decline as traders brace for Fed rate decision - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVBielhkc2txaDJMWDU3WlhQQUIzLVpWX3hWLVE3dXlVSklXRmF0eHBNa1UyTTcyYXFDaS1mWDZoYktoYVFjSVBhblRWbFFWNGVUWDZKU3NiaE42akZVV0c4bW1XRWd1d3dCc25SNFBDUHY4dVVRS19mZWJxYW5sZnFMRVV1RmphRDBaVlhPUldOMk1RbFBWT0FueTVZdThyemJPN1ZKR0tGblU?oc=5",
    "valute": [
     "USD"
    ],
    "teme": [
-    "obresti",
-    "rast"
+    "obresti"
    ]
   },
   {
-   "cas_slo": "2026-12-08 07:26",
+   "cas_slo": "2026-12-09 09:46",
+   "vir": "fxstreet",
+   "naslov": "Dow Jones futures decline as traders brace for Fed rate decision",
+   "link": "https://www.fxstreet.com/news/dow-jones-futures-decline-as-traders-brace-for-fed-rate-decision-202612090846",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 09:39",
    "vir": "google_cb",
-   "naslov": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting By Investing.com - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTzZaeEIya2M1QW5OelZOMFlCTkhDUGFfMi05WXNjcm1rS3Q2QXJWWnBkTXRYajJyVGtLY1hMTHlyUmYwUV9paUVnY3BQUDRzMHBoSldGUXp1aVczbE1PZFNic1BzSms4Y0Jyc3Vveld6amQ4VXg5dWQwaGpib01qWmhWN0hCZ2ozRnhrbXlBa0p5d3BVUThsMWYxeGxaSXZEMlprZ2xyQ05CWHBCVk5xeWItN3djVlFsY09GT1UwMjd2QW00alpz?oc=5",
+   "naslov": "Gold Trades Steady as Investors Await Fed Rate Decision - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeE5ZYzBPSmNsWnV3eWxaYmJDTGZLc2xTalBOdmJFVGp3WjhDZWRrNThKN2JZb1BzSC1mai1BZTBmblNQSm0ta0FQZDdUbVhqYW9BVGFTOC1JSlJqdVNVZ0tMWmJzby1ZRW1LRTlGRkdNNDdTMEhQaldSMkJQZXdmSWdNMGRxaThEM3UwcjZ3R3dYTGJORXprRmZDbF8?oc=5",
    "valute": [
     "USD",
     "XAU"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 09:28",
+   "vir": "google_cb",
+   "naslov": "Trump Aide Sends Rare Email Pressuring Fed Board to Cut Rates Ahead of Rate Hike Decision - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xMk5FeTJGcGxDY3hfdzI2S1dPZ214R29oOWxTbngxbEdrVVQ2dXJLSWhvSW1GSW1DRFluUHlOYmFXVEprN2dxX05PQjBjSVVQbXYtZzBidjY0Q2tVNW8yZTRIeUFxSHBEc2tjdmJ5WTRaNERKTmc?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 09:27",
+   "vir": "google_cb",
+   "naslov": "EUR/JPY Stalls as Intervention Risk and BoJ Bets Weigh - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN09uVk1vWFcxSVVUejVaeXRzTTZuSUQxRHNoOFNSMTFMWURIczc4Wnp0Z05yTWUyTUdSOG9lZmc1YzJFYVgweFFDZlVSWUdrcE1yUmZpRkNUZHBWVnpPSjhfXzBwOFQ2cFVvTFRJOC1LazZNZ0hRVS1PNGFNZGdSbnNKLWd3NDFRLXRrWFR0TTR3ZlVaTV9QQTN4Yw?oc=5",
+   "valute": [
+    "EUR",
+    "JPY"
+   ],
+   "teme": []
+  },
+  {
+   "cas_slo": "2026-12-09 09:15",
+   "vir": "google_cb",
+   "naslov": "Watch: Fed Chairman Kevin Warsh Speaks After Rate Decision - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjFHaGItZWp1aGpsLVlXaTZqMWVYZjhFRnprb3NFRUd0WjF3T3p2YTBYM3J5SWpGVmNWWlFpd3c4bWUxQW8wYmxOVXI0b19FRmxUVjVPbGJCRmwtajl2aHUxUElXMGlBa1p1Y1pRaWIxM21Tc2IxMTZDdEFjSHVYRGk4LThoUnRCeHV0d0VZQUNpNUVHS3J6SFlfWEh0R3ZGUzl5WkZYeTVld21qRjZ4Y24xd0h0N0NRZ2FBaw?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 09:14",
+   "vir": "google_cb",
+   "naslov": "BOJ's Ueda vows to keep raising rates, focus on inflation risks - アラブニュース",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWg4YWl3bUdHdDF0dF9FLVBiVXNObDhsTDBUeW5Ba3lLQkJPTzRkRkVUdkFlUmdmajRKYV9YRGdSd2VyZUJPOEQ1S0E2X2Ffc2w5d19MWWgtYzhWMzhKZUpQUkNBRXNXSURneFBtMjF6a3Q3TlJJWHlna1pDTm5ZR19COEdJOGEyNEtHZ0d4TERGYndvYUUtR19ock5pRU5ZX1lNVXRFN3A?oc=5",
+   "valute": [
+    "JPY"
    ],
    "teme": [
     "inflacija"
    ]
   },
   {
-   "cas_slo": "2026-12-08 06:51",
-   "vir": "fxstreet",
-   "naslov": "Indian Rupee rises further on lower oil prices ahead of Fed's policy",
-   "link": "https://www.fxstreet.com/news/indian-rupee-gains-on-lower-oil-prices-fed-policy-awaited-202612080551",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "inflacija",
-    "energija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:38",
-   "vir": "fxstreet",
-   "naslov": "AUD/USD Price Forecast: Hangs near one-year low; seems vulnerable below 0.6600 post-RBA",
-   "link": "https://www.fxstreet.com/news/aud-usd-price-forecast-hangs-near-one-year-low-seems-vulnerable-below-06600-post-rba-202612080538",
-   "valute": [
-    "AUD",
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "banke_kredit"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:36",
+   "cas_slo": "2026-12-09 09:07",
    "vir": "google_cb",
-   "naslov": "Fed's December Rate Hike Is Priced In. Projections for 2027 Are the Real Test - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbjVkVHBrMVNzczY5cHZHYjBzMGFMc3djWmRkVmVZOGdUczNBS3pHSXg3aFJqS1FCWHpIWXpaUlhHSW1DaFVZd202YVE0eGY1aXEtWklqWlE4SG5XVTRRWWZjNnhRM1JVbGU5dVNyR2E4VE5hYV9OZ0ViTHA2M3k1SnQzZFJXb19BWjhsXzhhQTRud0tZMkxjYjRPYktudw?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:31",
-   "vir": "google_cb",
-   "naslov": "ECB chief economist Philip Lane: 'Intervention is not justified if France does not have a sound budgetary plan' - Le Monde.fr",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1dFVVE2dkl2R3I4c01XNGVpZzhadm9KdzZQbmEzbjlHZFZNZW5qd0NpZUFFd1poMXpLd1ZSZnRoR0FQOXBkNWlua2hWVG5GVnRaQ3pEanlyeE5mVVQ2Uk1uNUhpWmcwMDFFZjRqZU80d0NkMzJUWm03VzUwcFdNSzRJaURKa00wX2tiSUFpbHhpaWppazhwTVBacnppREprV0hCNnIwbjNiXzVJRDVYdFFocnVFUTFaakZQMWRrRVk3Z1BhZGl1YVZZemY1bF90WlNPeFJya1JfZjJqU3F3Qm96cVUzNHZmWVRHclRTM0FxUFljZzVtZ09IWUJJaHFGS0t5MW02OXM?oc=5",
-   "valute": [
-    "EUR",
-    "JPY"
-   ],
-   "teme": [
-    "fiskalno_politika"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:28",
-   "vir": "google_cb",
-   "naslov": "Japan Q3 GDP contraction revised to 0.8%; BOJ rate hike still on track - ICIS",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPelZjdEVpd0p3cDYzelZySnVGVDdDZU9NemdOd0xZTVNkWkxIY3Vvd2tRS0FGcF9ZWkRuNTYwdjk0SUpsd2M5VzltdzhTOXZydVNHeWpOb3VHZzlVZ01qVHAxVzBkdU1qV1czb25OdENTaTV0aVBEUTY2QzlsN2otM0pKZkdRNHpzWUpsWVV3bWEyWDhKQ0FnZEZ5QmphVVRqTXh0VE03bkFabTFodHZEN2pNeUdiSk1fUk5fY2lYdG8zVzdPVWVwYURYUDM?oc=5",
-   "valute": [
-    "JPY"
-   ],
-   "teme": [
-    "obresti",
-    "rast"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:17",
-   "vir": "fxstreet",
-   "naslov": "EUR/USD Price Forecast: Loses ground to near 1.0850, bearish outlook prevails below 100-day SMA",
-   "link": "https://www.fxstreet.com/news/eur-usd-price-forecast-loses-ground-to-near-10850-bearish-outlook-prevails-below-100-day-sma-202612080517",
-   "valute": [
-    "EUR",
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:15",
-   "vir": "google_cb",
-   "naslov": "+68% since launch: AI’s health-care strategy keeps climbing as a Fed hike looms - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTFTVUFnVnFMeWFyNmk2akhfNGpQN0VBNWFvWnVpQUNuRXU3R1luRno5NDdtby03MnczM0tBSkstRGpKU2ZuZFpfT3p2ZUxsQlBQa01VZDVqcmtDcmk3VHMxNDlhbEZUMEZNbzJvcldaYlMtTUxfVmNWNXoxMXhfNHI3Znp0STdwT1ozSDBXUkdxVDBhb1A0ZWUwUDhxS043V3EyOUh0eEM5M052RlRqZG9EWklBQUlnVEU2Y2hOcGMyYmVxYkV5bmhKTQ?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti",
-    "podjetja"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:09",
-   "vir": "google_cb",
-   "naslov": "BOJ seen hiking quarterly through March, could reach 2% by July 2027: Economist - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjd3WTJpQkRxT3hHeGJYQWtiWUt3TDExaEJBWmFIOTFFcEF6RGsxdVRjbV9ZVVZEVmFkR2dMZ0l6QXFkQ1Z0V0VjaHBVSzlsN01UOTlPUVJILVhXcWNmcGtEZHZvLU1aZ0xVT0VVSDV0c1ViV0JzZmVSOFhra0xjbmttR0FyWndMUVF4OW1YUUl1QkF1Z1hqaFUxa3MtX09Ea01TOFdpUEVrSmotdXZ2N3BuQlhBM1BP?oc=5",
-   "valute": [
-    "JPY"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-08 06:07",
-   "vir": "fxstreet",
-   "naslov": "Japanese Yen pulls back from one-week high amid BoJ uncertainty, reviving USD demand",
-   "link": "https://www.fxstreet.com/news/japanese-yen-pulls-back-from-one-week-high-amid-boj-uncertainty-reviving-usd-demand-202612080507",
+   "naslov": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
    "valute": [
     "JPY",
     "USD"
    ],
+   "teme": []
+  },
+  {
+   "cas_slo": "2026-12-09 09:03",
+   "vir": "google_cb",
+   "naslov": "Fed expected to raise interest rates again as inflation persists - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVjlKUjRvU1d4QU1UWjRGeHpHRmh3UVdUSFY5T1RUNk5LSHRqVVJ3ZXdfSTQ2NE15a21fVWszdWRJZHFjVm9jQ2lCUVYxQjZHZ0FHdDNHN2J1Tkl5Q1hNY3pGNFgxV3EzSWV1eUc0a1BTV2p2bzBsTldFWl9yQ2JuaVFYV09Nb3c1WG0zTkZaVDZZd0QxZ0ttZ2doazhSX3c?oc=5",
+   "valute": [
+    "USD"
+   ],
    "teme": [
     "inflacija"
    ]
   },
   {
-   "cas_slo": "2026-12-08 05:59",
-   "vir": "investing_svet",
-   "naslov": "Aussie dollar near 1-yr low after RBA hold; ANZ flags earlier easing risks",
-   "link": "https://www.investing.com/news/forex-news/aussie-dollar-near-1yr-low-after-rba-hold-anz-flags-earlier-easing-risks-5072488",
+   "cas_slo": "2026-12-09 08:45",
+   "vir": "google_cb",
+   "naslov": "Forex Today: Markets brace for volatility on final Fed rate decision of 2026 - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0N1MzdrV3g2czQtaktJZjRibDNMTXRHWlh4bEFzNkR0MllkSFdhVTB1THRfTEJtWjdScVJLUmxJNklFbUVORVhmQ3JELUd4TVpzVjZxNy1YWm9BWmtuTGlwUUxzZ2tydFlBT2lfUDRrYXZ6Z24yMVd4a1R2MDRLZmdBRENnNDVDNE03cWs4dTNMMGxhSWxodWZLa2VKN3ZuY3lvc09ubkF6TWlubmlBcC0wZXBvT2tUa0E?oc=5",
    "valute": [
-    "AUD",
     "USD"
    ],
    "teme": [
@@ -5742,12 +5438,304 @@
    ]
   },
   {
-   "cas_slo": "2026-12-08 05:35",
+   "cas_slo": "2026-12-09 08:30",
+   "vir": "investing_ekonomija",
+   "naslov": "BOJ’s Ueda vows to keep raising rates, focus on inflation risks",
+   "link": "https://www.investing.com/news/economy-news/bojs-ueda-vows-to-keep-raising-rates-to-hit-2-inflation-target-5075466",
+   "valute": [
+    "JPY"
+   ],
+   "teme": [
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 08:27",
    "vir": "google_cb",
-   "naslov": "Fed preview: Three things to watch beyond the rate decision - Saxo",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGZxV2k1UWlVLUhzSl8tQUh6bWNTMVNRVFZNQ1RpcEJVTVpMM3l4eFg2Q0FVVFNYeW9pVUVKRHBuYVZUcXVjUms1LWZYVzZoTEpDdVhHd0Y1LXd1akxWaFpINy1KalhGMmVsb0RRZXBxUXRuQ2VzQUlXd3hKR2VJS3JrRUtQYjdRS2swRk5GNTJhTDl0Z1BCZFBGS3NVS2VaSDh6WGVDYUNZU2c3YlBlVGln?oc=5",
+   "naslov": "BOJ's Ueda vows to keep raising rates, focus on inflation risks - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQU9ObmtTbnBIb1VCbkJhOUYxVTZ5ZXRPYThzbkdZeDJEemFWTGFqcVBDaGdaMHYxRjZaajl6SDRfTFZ2YXE1REN1RkpONXJlZ3dEdXRMbnN1blh6X2dUUVlETldpWGNkcHFBTmJBeTZDeTBQWklpV05KTXFteDlpa2RSdi1xMjA5Um1HaDZtOGllZjI4RW5tbk05amtHNVNRcF9NZDhaeXlmcmVkeHFjbFdaYkhkeW9laW9qMzZiUHBoZ0wtZm45dFdrcDVXQWtVb2xqY0R5WnM0RExhS1JfWjA3LVBuZXV1Qlg5OU43Rk80Tms?oc=5",
+   "valute": [
+    "JPY"
+   ],
+   "teme": [
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 08:16",
+   "vir": "google_cb",
+   "naslov": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHlzS0lBSUc2MTczRjMtbXdzV05oNXY2bXotY1ZEQ2tBSFZVQUZHYmpEWk4yRFB1ZEl5Vnc2VGQwU25RemhxNTM3YnNHbWxnTXI0aFNKRGhNRkdrTkxIQ0pVVmdhOFEycHBNSHBwQ0pjNWhwU05VMXUyWkdsd0g3dm5fbkduNmZZWlNub3ZSZG1GWkxBellrd3BWZHhZUUZ4VHRXTmpzNnFUMHVCMXhF?oc=5",
    "valute": [
     "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 08:15",
+   "vir": "google_cb",
+   "naslov": "Trump reportedly urges Fed governors to cut rates ahead of expected hike - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXRfWkI0cDdnVGgzRXVLWGdyZ2pGN09mWGFRYTlaMmJpeGdpNGdiMXhVRnNId1RhSjAxYXF6MVlIbmduR2JfNHdQUlFYVE15QnA4c1h4WlRzUmhIVThiZW1JWTdmaE1YSTNTOGNJM1pkQjdZU1FHWUIyOG1XV1J4YzZ3UEY0SkRXWFk5Vld1eG52aWs5ZkhRd1hjVlp4QTFnemxkNGVXcWtJVmZK?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 08:15",
+   "vir": "google_cb",
+   "naslov": "Trump reportedly urges Fed to cut rates ahead of expected hike - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXRfWkI0cDdnVGgzRXVLWGdyZ2pGN09mWGFRYTlaMmJpeGdpNGdiMXhVRnNId1RhSjAxYXF6MVlIbmduR2JfNHdQUlFYVE15QnA4c1h4WlRzUmhIVThiZW1JWTdmaE1YSTNTOGNJM1pkQjdZU1FHWUIyOG1XV1J4YzZ3UEY0SkRXWFk5Vld1eG52aWs5ZkhRd1hjVlp4QTFnemxkNGVXcWtJVmZK?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 08:14",
+   "vir": "fxstreet",
+   "naslov": "Euro extends gains against Japanese Yen as Japan reiterates intervention warnings",
+   "link": "https://www.fxstreet.com/news/euro-extends-gains-against-japanese-yen-as-japan-reiterates-intervention-warnings-202612090714",
+   "valute": [
+    "EUR",
+    "JPY"
+   ],
+   "teme": []
+  },
+  {
+   "cas_slo": "2026-12-09 08:07",
+   "vir": "google_cb",
+   "naslov": "Euro FX futures hold near 1.0870 ahead of Fed rate decision. - CME Group",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclR3TFdnYm1ldHVhR0hzOTZfU1JrVkladGItT2dmYTg1enpETGt1ZHpqYzU5bG9sSGR2cS1MSy1nd2ZSMkhEUkR5ZUphMkE5eTJfMHByUVBLRXczVGtQWmFyTUZ5TU92Ni13eDZEN0d3eDhva21rT19HTWFYTUZVVHJhN3BSV3JOYXB0c29oWHZXalFwRW1sV1Itcjhwcm5iRnZxOFZBOTA2THM3d0diZA?oc=5",
+   "valute": [
+    "EUR",
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 08:01",
+   "vir": "google_cb",
+   "naslov": "MARKETS LIVE: London faces cautious open ahead of Fed rate decision - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcE5LMXVISy0zeWw0TUgzSV9NVWhPSnNwaHF1YnJFeVI1TW1jN1dfRkxSRkdPcjhjUmhnenA4WHVXS1NKa09FcERSZHdRekpHMlZLWWtndUNTTy1INXR6eWFjWUJDYXc4V0gxeDE2X19abWZuQlk1UEFyc3lZRExFa1lfMi1XMkVnUmhF?oc=5",
+   "valute": [
+    "GBP",
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:59",
+   "vir": "fxstreet",
+   "naslov": "Canadian Dollar: Rate hike bets support CAD against US Dollar - ING",
+   "link": "https://www.fxstreet.com/news/canadian-dollar-rate-hike-bets-support-cad-against-us-dollar-ing-202612090659",
+   "valute": [
+    "CAD",
+    "EUR",
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "banke_kredit"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:55",
+   "vir": "fxstreet",
+   "naslov": "New Zealand Dollar gathers strength above 0.5400 as RBNZ hikes rate to 3.0%",
+   "link": "https://www.fxstreet.com/news/new-zealand-dollar-gathers-strength-above-05400-as-rbnz-hikes-rate-to-30-202612090655",
+   "valute": [
+    "NZD",
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "banke_kredit"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:54",
+   "vir": "google_cb",
+   "naslov": "U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "banke_kredit"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:49",
+   "vir": "google_cb",
+   "naslov": "US Fed expected to raise rates in battle against sustained inflation - RFI",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTkIyNGZ6cWNWZW9oVFpRUHowekZEdDl5TW1ZMGh5OWhiSVpoNm80c3hPczNuUUZtSE1GcTVKNXcwZWtnYXo4MHdqODJqRzYtdFNxM2ZXTWRKd0ppa2V1VUJzeHdrXzNLMHR1WEloWGE0czg0WVhoTkdvVENLNTRCcERRdkFBVGVjc3dVUFMwV3hfZ3prV19GVDFDSElMOWVBUDRIdWROZmMtYXYtRDlielZJeGNIRzVtTUE?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:48",
+   "vir": "fxstreet",
+   "naslov": "BoJ’s Ueda: 25 bps hike will increase interest costs on bank reserves by 1 trillion yen per year",
+   "link": "https://www.fxstreet.com/news/bojs-ueda-25-bps-hike-will-increase-interest-costs-on-bank-reserves-by-1-trillion-yen-per-year-202612090648",
+   "valute": [
+    "JPY"
+   ],
+   "teme": [
+    "obresti",
+    "banke_kredit"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:48",
+   "vir": "google_cb",
+   "naslov": "BOJ's Ueda vows to keep raising rates, focus on inflation risks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMkdVOGw1VnZOWWlvaGRqbEM3eGxsZWRMeFV4LXRwck9EdDZiVGQzVFNVT1JEd2JIcnF6VEhxUFlaeWRBN1NsOXp1b3Uyc0tSbW9vVnNiQVp3aGk4Wm90elEyaGI0MlEzVjBPdlhkb0FiRHZxcUxTNXhuRkpuN1NyWEVMaGtFcU40WmRCRGtSb3ZhN2ZMMXNn?oc=5",
+   "valute": [
+    "JPY"
+   ],
+   "teme": [
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:45",
+   "vir": "google_cb",
+   "naslov": "US Fed expected to raise rates in battle against sustained inflation - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFZoV0ZUY2VwNU9RV0UyOV9hZW1HOVNtZ3hmTkFPZjhFZklOelN0MXIwc0ZraDB6WUdfMDJ6Z1NDeGZvdXY3eTRDT21OQmFDWjZiS2VHZFFSNzN5Q2V5T3JiZFRPc1MyWUZIMkdPNTMwUzFtRl8zaER3MUlkTFdSa21LcG1abE9TSVpoX3o3eE5sRGRtU3Q4?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:39",
+   "vir": "google_cb",
+   "naslov": "Gold subdued with Fed rate decision on tap - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+   "valute": [
+    "USD",
+    "XAU"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:37",
+   "vir": "google_cb",
+   "naslov": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:36",
+   "vir": "google_cb",
+   "naslov": "BOJ's Ueda vows to keep raising rates to hit 2% inflation target - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDZwa0pydUhtODRDanlGRXFOVDVTT1lINXEwaDJERkI4eC1uYy1CWHYxdzJfWFRlOTVlcjRyeVpSNkVBM2VnOWZEckkxYWdLZklsby1ZYmpKVTh0T2dyRVJCWWR3YWlLTmVWVTdWUnRFRWJoNndOM2JPRHNVWmw5U2ZhcHdLeFRSZjlIczhqTW0tbElxdVdjMUV2enpZd1VDMFczV3NtUDE?oc=5",
+   "valute": [
+    "JPY"
+   ],
+   "teme": [
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:30",
+   "vir": "google_cb",
+   "naslov": "Fed interest rate hike anticipated as inflation remains concern - TelegraphHerald.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemlLcEYwSHZfVnlkUGFubHd4aTByaWZDaS1qWnhWNmFIYU56d3gxbEVwRmZJaWhpX01yMllLb2x5dUhEeUdtRzNZQ0dfZU5BTUs0SnNWUFo2ZUw3S0NVOUlRNnVYWEI1cU10LVMwNEVDc254NFhTaUxGd2xaMVZHT0tHYUdzV1FRM09BcHZHUzBrTTNEbmczYw?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:22",
+   "vir": "google_cb",
+   "naslov": "Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6% - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmdGd0ItcnRzajhUc1JZSVFRdFVJVHdUVTJ5NjdwRXZJTDRLcXlOWlJZUm11NUthMVZIZWtYWkNEMm1ZY2wxdTluNXVmQUlnTjYxNzJjbW9HanB4X2RpTzB2NEVCMkl4M0NOZi1wWUJUeFFFUkFKOUt6X3AwZllpSTg2dWZqVFQ4alV1ckZZTnJYN3lTXzZ6TDdZeUJfRTYtVUhBTGEzS1QxMHk1TGh5X1M1TQ?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "inflacija",
+    "geopolitika"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:19",
+   "vir": "google_cb",
+   "naslov": "ES: S&P 500 Futures Slip as Wall Street Braces for Fed Rate Decision. Priced In? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWlZPQzJpc1ZiUGNtZ1hJSU04aUxSb24xSFNlVm16RmVuVlRaZGZVWFlSUzVCdkFvei1zNE43UWZ0cHNnbU5nZ1hPZ2xLbVVfaTZqWWJ2NDlLeEZibjhFbUtPQ0JQRWliLVRIaFhWSE9uRFpnblBvS1dCWkhYSEREelBjOGx0NUlvUFJiVXBjRXIyaS1PUk9MbTVCSENjS2QyWDFUdkxLc2ZGZTRXTHNrRmZfRV9acHFwZUE1T1lXbVB5VDJ5dHFrdnh2eTRoNldzODh5VUh3?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:16",
+   "vir": "investing_svet",
+   "naslov": "Asian currencies mixed as kiwi extends gains after RBNZ hike; yen weakens",
+   "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
+   "valute": [
+    "JPY",
+    "NZD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:08",
+   "vir": "google_cb",
+   "naslov": "Fed prepares to raise rates as debate intensifies over how high they need to go - wtvcfox",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTDFmSFd3VE1jOHI4eXZqZUFqZkRYVHY1S2tCZk9FeG5Cb3hKa29HSUZwcGVsXzRuYXNhOGpULVpVTlkySlRMeVI3X29yMEcxSGozWHJJTTFxMGNpWGI5amxEMHBOU2w4TWRyYjF6UzZVUTFuejg4MWpPWjE0aDRfcWlUMktYYWdjMndtMV9CbkNkbk1zN2VNWnJmdERHR19QbXZNS0ZjZlFYeVFTLUFkU1h0QnM0eUdpczl1Y1FsLVQzSFgyeWU0aHFsMGpYM0hndDllX0liNTRUNmRxRF9nLXBvdVZZTTA3ZjJyeWRRMEtVenl2STF2a0tqbm8?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 07:07",
+   "vir": "google_cb",
+   "naslov": "Gold ticks up with Fed rate decision on tap - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi16NjV1MTg2dUd2ZFBTZGJoS3ZUV3RGRnlQSnc4dmJ6eUx5NnZ1SUFCelVmZGpWSHBDbDZRRFZHdE1XTDdJVmZ5S2Z3aXFQMkVTaXczZTJoRFI4N1NtNnVZczI5cENNc1B6UmJiNktxSEJZMDl2cEstNlFqaWhtdtIBgAFBVV95cUxNdi16NjV1MTg2dUd2ZFBTZGJoS3ZUV3RGRnlQSnc4dmJ6eUx5NnZ1SUFCelVmZGpWSHBDbDZRRFZHdE1XTDdJVmZ5S2Z3aXFQMkVTaXczZTJoRFI4N1NtNnVZczI5cENNc1B6UmJiNktxSEJZMDl2cEstNlFqaWhtdg?oc=5",
+   "valute": [
+    "USD",
+    "XAU"
    ],
    "teme": [
     "obresti"
