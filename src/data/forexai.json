@@ -1,5 +1,5 @@
 {
- "izvozeno": "2026-12-09 12:03",
+ "izvozeno": "2026-12-10 08:38",
  "nacin": "SENČNI NAČIN – raziskovalne hipoteze, ne signali; to ni finančno svetovanje.",
  "priloznosti": {
   "mapa": "2026-12-09",
@@ -781,6 +781,26 @@
  },
  "straza": [
   {
+   "cas": "2026-12-10 08:35",
+   "besedilo": "AUDCAD-K5: približevanje coni plitva, dvakrat preizkušena; 15M nad 0,9405 = pade 0,93800–0,93960 (oddaljenost 0,00120, 0,18 ATR)"
+  },
+  {
+   "cas": "2026-12-10 08:35",
+   "besedilo": "USDJPY-teden: približevanje coni odpor - test JPY po FOMC (nad 161,5 = jen brez podpore) 161,040–161,480 (oddaljenost 0,012, 0,01 ATR)"
+  },
+  {
+   "cas": "2026-12-10 08:35",
+   "besedilo": "XAUUSD-AU: približevanje coni manjši odpor 7.–8. 12. 3795,0–3799,0 (oddaljenost 15,3, 0,14 ATR)"
+  },
+  {
+   "cas": "2026-12-10 08:35",
+   "besedilo": "EURUSD-K1: približevanje coni odpor pred cono (dno 23. 11. + D1 30. 11.) 1,08800–1,08880 (oddaljenost 0,00068, 0,11 ATR)"
+  },
+  {
+   "cas": "2026-12-10 08:35",
+   "besedilo": "Vir fxstreet nedosegljiv: vir nedosegljiv"
+  },
+  {
    "cas": "2026-12-09 10:23",
    "besedilo": "EURUSD-K1: približevanje coni odpor pred cono (dno 23. 11. + D1 30. 11.) 1,08800–1,08880 (oddaljenost 0,00149, 0,25 ATR)"
   },
@@ -919,26 +939,6 @@
   {
    "cas": "2026-12-08 03:27",
    "besedilo": "USDCAD ↑ +0,16 % v 60 min (3,8× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-08 03:27",
-   "besedilo": "JPY Gross Domestic Product (QoQ): -0,2% (pričak. 0,0, prej. 0,0)"
-  },
-  {
-   "cas": "2026-12-08 00:26",
-   "besedilo": "DXY: podatki zastareli (17 min, vir yahoo) – premikov ne ocenjujem"
-  },
-  {
-   "cas": "2026-12-07 23:50",
-   "besedilo": "EURUSD ↓ -0,03 % v 15 min (4,1× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 23:50",
-   "besedilo": "DXY ↑ +0,03 % v 15 min (7,7× običajno za to uro)"
-  },
-  {
-   "cas": "2026-12-07 23:25",
-   "besedilo": "CHF močnejši od košarice (+4,0σ v 60 min) brez objave – možna nova zgodba, preveri novice"
   }
  ],
  "backtest": null,
@@ -2555,6 +2555,16 @@
    "actual": null
   },
   {
+   "title": "ECB's Nagel speech",
+   "country": "EUR",
+   "date": "2026-12-09",
+   "time": "12:35",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": null,
+   "actual": null
+  },
+  {
    "title": "Headline Inflation",
    "country": "MXN",
    "date": "2026-12-09",
@@ -2562,7 +2572,7 @@
    "impact": "Medium",
    "estimate": "0.82%",
    "previous": "0.65%",
-   "actual": null
+   "actual": "0.78%"
   },
   {
    "title": "ECB's Lane speech",
@@ -2592,7 +2602,7 @@
    "impact": "High",
    "estimate": "2.75%",
    "previous": "2.5%",
-   "actual": null
+   "actual": "2.75%"
   },
   {
    "title": "BoC Monetary Policy Statement",
@@ -2612,7 +2622,7 @@
    "impact": "Medium",
    "estimate": null,
    "previous": "-5.5%",
-   "actual": null
+   "actual": "-6.2%"
   },
   {
    "title": "BoC Press Conference",
@@ -2662,7 +2672,7 @@
    "impact": "High",
    "estimate": "4.25%",
    "previous": "4.0%",
-   "actual": null
+   "actual": "4.25%"
   },
   {
    "title": "Fed Monetary Policy Statement",
@@ -2692,7 +2702,7 @@
    "impact": "High",
    "estimate": null,
    "previous": "4.1%",
-   "actual": null
+   "actual": "4.6%"
   },
   {
    "title": "Interest Rate Projections - 2nd year",
@@ -2702,7 +2712,7 @@
    "impact": "High",
    "estimate": null,
    "previous": "3.9%",
-   "actual": null
+   "actual": "4.1%"
   },
   {
    "title": "Interest Rate Projections - 3rd year",
@@ -2712,7 +2722,7 @@
    "impact": "High",
    "estimate": null,
    "previous": "3.6%",
-   "actual": null
+   "actual": "3.6%"
   },
   {
    "title": "Interest Rate Projections - Current",
@@ -2722,7 +2732,7 @@
    "impact": "High",
    "estimate": null,
    "previous": "4.1%",
-   "actual": null
+   "actual": "4.1%"
   },
   {
    "title": "Interest Rate Projections - Longer",
@@ -2732,7 +2742,7 @@
    "impact": "High",
    "estimate": null,
    "previous": "3.2%",
-   "actual": null
+   "actual": "3.4%"
   },
   {
    "title": "FOMC Press Conference",
@@ -2745,16 +2755,6 @@
    "actual": null
   },
   {
-   "title": "Consumer Inflation Expectations",
-   "country": "AUD",
-   "date": "2026-12-10",
-   "time": "01:00",
-   "impact": "Medium",
-   "estimate": null,
-   "previous": "5.3%",
-   "actual": null
-  },
-  {
    "title": "Harmonized Index of Consumer Prices (MoM)",
    "country": "EUR",
    "date": "2026-12-10",
@@ -2762,7 +2762,7 @@
    "impact": "Medium",
    "estimate": "-0.6%",
    "previous": "-0.6%",
-   "actual": null
+   "actual": "-0.6%"
   },
   {
    "title": "Harmonized Index of Consumer Prices (YoY)",
@@ -2772,7 +2772,7 @@
    "impact": "High",
    "estimate": "2.7%",
    "previous": "2.7%",
-   "actual": null
+   "actual": "2.7%"
   },
   {
    "title": "SNB Interest Rate Decision",
@@ -3762,6 +3762,16 @@
    "impact": "High",
    "estimate": null,
    "previous": "2.6%",
+   "actual": null
+  },
+  {
+   "title": "Consumer Inflation Expectations",
+   "country": "AUD",
+   "date": "2026-12-17",
+   "time": "01:00",
+   "impact": "Medium",
+   "estimate": null,
+   "previous": "5.3%",
    "actual": null
   },
   {
@@ -5314,6 +5324,79 @@
  },
  "novice_pomembne": [
   {
+   "cas_slo": "2026-12-09 12:21",
+   "vir": "google_cb",
+   "naslov": "Fed poised to unveil rate hike, updated policymaker projections - KELO-AM",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR2dZRmQ1MmNVdlVOLUpkZWpBX21QU3JXd0REVElnWnVWb25Va0FwVWJiWG9SYXYzRURmeDAtNTY3bFVLQ1A3SWNIZU0tT3FwSmd0ZFM2dEVlX2ltSmRHT2o4czZtVmk5ZlFYTFIwbWdGUzh1RFl3bUZIa1Zub1ZzQnhVZkN5LVFYUkRnb2YzLUdlMTh5dmc?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 12:16",
+   "vir": "google_cb",
+   "naslov": "Fed poised to unveil rate hike, updated policymaker projections - The Mighty 790 KFGO",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVDFPTUpkQWF2YWNEUHlTQVJlbWgzUExSQzFKQVNqZGtUeTZnSDMxckpzR0Jyb3k5VlZVR3hPamRZbTNWSVNCVWc2WjlZa1RIaDZsU090SlJSbVBKVEVpSEE2VXRTTVR0d2hNOWdiUFBwZkVpZkw3bkFhNmpNa0hlTXNOTjJqdDVJcGQ2QUZCUXhScVJFYmc?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 12:15",
+   "vir": "google_cb",
+   "naslov": "How the Fed rate hike can affect mortgages and affordable lenders to help you save - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9USklFRlIzWVZ1b09pZkZFcExQMEZ4UmEwZjYwODYtQkJYanlFMF8tTWNxSjIwVGktSlVVYmtZRWJwWGJyOWxrU3V4Wi1tYTh4OFZ0bUNQcHJZb2xzNHZsdmZBbk4zUmlPTGZFcnQ5NDMtWnozZWfSAXtBVV95cUxNbTI0NWRzWHo1ZmQzR2lHUlltOGdYYURjbjRaSmIxWEFuUEtDYzlhVEVkRER3NmRiY0F6dXE4aWVvNjJxanVLakF2WDhxaC1aak5aV05UZDhEUEtZTkY3UnNjMk9IY012d0lDbER0NUxXRmNVdHlFTUo0WUU?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 12:13",
+   "vir": "investing_ekonomija",
+   "naslov": "Fed poised to unveil rate hike, updated policymaker projections",
+   "link": "https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 12:09",
+   "vir": "google_cb",
+   "naslov": "Fed poised to unveil rate hike, updated policymaker projections - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 12:05",
+   "vir": "google_cb",
+   "naslov": "Buy Gold Before The Fed Hike Or Wait? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSk5Xd3drUGpfN19jTGh1WEhpZkh2MjV0bklPb1hpakZzQWlHWVN5VnBRbmhTTnJHOExreVNVbEQwc3dhaGE4TUdwY2tod2V4NHVDQ3doN3JxVUQ1REdyaXpIQ1AtRW5oRlFZMExFSEd4OGoza25NWGZpdlIwZXV2cTZOUGZfNTRBNW5CTG1MRkcycHdHM0t0ZzRqWkg?oc=5",
+   "valute": [
+    "USD",
+    "XAU"
+   ],
+   "teme": [
+    "obresti"
+   ]
+  },
+  {
    "cas_slo": "2026-12-09 12:00",
    "vir": "google_cb",
    "naslov": "Trump berates Fed governors ahead of likely interest-rate hike - The Washington Post",
@@ -5418,6 +5501,20 @@
    ]
   },
   {
+   "cas_slo": "2026-12-09 11:17",
+   "vir": "google_cb",
+   "naslov": "Wall Street Futures Slip as Nvidia Reporting Deadline and Fed Rate Decision Approach: Dow Jones, S&P, Nasdaq - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRG5uYjlrWGNIRjh4MThZYVU3dXZJeGh2TEo4MTZSNlZSSGduMktPYV8wQ2tRTUFLQl9qQnl4YzREYnNyNzAzNzNoeFhUNFJaQ2tFemdhUk1MRDZweEllTjlPME5DY3lvUjhadi0zRkhleHd3TTFhSVhybHBIZFNXck95dGN3OEk?oc=5",
+   "valute": [
+    "GBP",
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "podjetja"
+   ]
+  },
+  {
    "cas_slo": "2026-12-09 11:15",
    "vir": "google_cb",
    "naslov": "A Crucial Question Hangs over the Fed Meeting: What If Oil Prices Plunge Next Year? - Barron's",
@@ -5465,6 +5562,19 @@
    ],
    "teme": [
     "obresti"
+   ]
+  },
+  {
+   "cas_slo": "2026-12-09 10:49",
+   "vir": "google_cb",
+   "naslov": "Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8% - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNajZ1RUg0NmVzMG54cXNPZjhzT3ZmYUtHd2RFX2M2bzFjRDZEdndFVWdDOGtYV3ptR0ZZT21qNjdWa0xvNm5NYnpBV1V0S1BhUjd2ZDlVcVQtcHdRZGVqT0FvZmRjSHZ2MTlXc1BXb1J4Z2tTaGQyWEwyQVRRVlplbnFfVjhERjBFZ0dIa3NubURLLUxONXBHVlg1SXI?oc=5",
+   "valute": [
+    "USD"
+   ],
+   "teme": [
+    "obresti",
+    "fiskalno_politika"
    ]
   },
   {
@@ -5712,102 +5822,6 @@
     "USD"
    ],
    "teme": []
-  },
-  {
-   "cas_slo": "2026-12-09 09:03",
-   "vir": "google_cb",
-   "naslov": "Fed expected to raise interest rates again as inflation persists - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVjlKUjRvU1d4QU1UWjRGeHpHRmh3UVdUSFY5T1RUNk5LSHRqVVJ3ZXdfSTQ2NE15a21fVWszdWRJZHFjVm9jQ2lCUVYxQjZHZ0FHdDNHN2J1Tkl5Q1hNY3pGNFgxV3EzSWV1eUc0a1BTV2p2bzBsTldFWl9yQ2JuaVFYV09Nb3c1WG0zTkZaVDZZd0QxZ0ttZ2doazhSX3c?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-09 08:45",
-   "vir": "google_cb",
-   "naslov": "Forex Today: Markets brace for volatility on final Fed rate decision of 2026 - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0N1MzdrV3g2czQtaktJZjRibDNMTXRHWlh4bEFzNkR0MllkSFdhVTB1THRfTEJtWjdScVJLUmxJNklFbUVORVhmQ3JELUd4TVpzVjZxNy1YWm9BWmtuTGlwUUxzZ2tydFlBT2lfUDRrYXZ6Z24yMVd4a1R2MDRLZmdBRENnNDVDNE03cWs4dTNMMGxhSWxodWZLa2VKN3ZuY3lvc09ubkF6TWlubmlBcC0wZXBvT2tUa0E?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-09 08:30",
-   "vir": "investing_ekonomija",
-   "naslov": "BOJ’s Ueda vows to keep raising rates, focus on inflation risks",
-   "link": "https://www.investing.com/news/economy-news/bojs-ueda-vows-to-keep-raising-rates-to-hit-2-inflation-target-5075466",
-   "valute": [
-    "JPY"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-09 08:27",
-   "vir": "google_cb",
-   "naslov": "BOJ's Ueda vows to keep raising rates, focus on inflation risks - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQU9ObmtTbnBIb1VCbkJhOUYxVTZ5ZXRPYThzbkdZeDJEemFWTGFqcVBDaGdaMHYxRjZaajl6SDRfTFZ2YXE1REN1RkpONXJlZ3dEdXRMbnN1blh6X2dUUVlETldpWGNkcHFBTmJBeTZDeTBQWklpV05KTXFteDlpa2RSdi1xMjA5Um1HaDZtOGllZjI4RW5tbk05amtHNVNRcF9NZDhaeXlmcmVkeHFjbFdaYkhkeW9laW9qMzZiUHBoZ0wtZm45dFdrcDVXQWtVb2xqY0R5WnM0RExhS1JfWjA3LVBuZXV1Qlg5OU43Rk80Tms?oc=5",
-   "valute": [
-    "JPY"
-   ],
-   "teme": [
-    "inflacija"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-09 08:16",
-   "vir": "google_cb",
-   "naslov": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHlzS0lBSUc2MTczRjMtbXdzV05oNXY2bXotY1ZEQ2tBSFZVQUZHYmpEWk4yRFB1ZEl5Vnc2VGQwU25RemhxNTM3YnNHbWxnTXI0aFNKRGhNRkdrTkxIQ0pVVmdhOFEycHBNSHBwQ0pjNWhwU05VMXUyWkdsd0g3dm5fbkduNmZZWlNub3ZSZG1GWkxBellrd3BWZHhZUUZ4VHRXTmpzNnFUMHVCMXhF?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-09 08:16",
-   "vir": "google_cb",
-   "naslov": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHlzS0lBSUc2MTczRjMtbXdzV05oNXY2bXotY1ZEQ2tBSFZVQUZHYmpEWk4yRFB1ZEl5Vnc2VGQwU25RemhxNTM3YnNHbWxnTXI0aFNKRGhNRkdrTkxIQ0pVVmdhOFEycHBNSHBwQ0pjNWhwU05VMXUyWkdsd0g3dm5fbkduNmZZWlNub3ZSZG1GWkxBellrd3BWZHhZUUZ4VHRXTmpzNnFUMHVCMXhF?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-09 08:15",
-   "vir": "google_cb",
-   "naslov": "Trump reportedly urges Fed governors to cut rates ahead of expected hike - Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXRfWkI0cDdnVGgzRXVLWGdyZ2pGN09mWGFRYTlaMmJpeGdpNGdiMXhVRnNId1RhSjAxYXF6MVlIbmduR2JfNHdQUlFYVE15QnA4c1h4WlRzUmhIVThiZW1JWTdmaE1YSTNTOGNJM1pkQjdZU1FHWUIyOG1XV1J4YzZ3UEY0SkRXWFk5Vld1eG52aWs5ZkhRd1hjVlp4QTFnemxkNGVXcWtJVmZK?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
-  },
-  {
-   "cas_slo": "2026-12-09 08:15",
-   "vir": "google_cb",
-   "naslov": "Trump reportedly urges Fed to cut rates ahead of expected hike - Euronews.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXRfWkI0cDdnVGgzRXVLWGdyZ2pGN09mWGFRYTlaMmJpeGdpNGdiMXhVRnNId1RhSjAxYXF6MVlIbmduR2JfNHdQUlFYVE15QnA4c1h4WlRzUmhIVThiZW1JWTdmaE1YSTNTOGNJM1pkQjdZU1FHWUIyOG1XV1J4YzZ3UEY0SkRXWFk5Vld1eG52aWs5ZkhRd1hjVlp4QTFnemxkNGVXcWtJVmZK?oc=5",
-   "valute": [
-    "USD"
-   ],
-   "teme": [
-    "obresti"
-   ]
   }
  ]
 }
